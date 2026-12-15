@@ -1,0 +1,11 @@
+{
+ "ad": "ad01",
+ "brand": "Old Spice",
+ "recall_options": [
+  "Old Spice",
+  "Axe",
+  "Dove Men+Care",
+  "Nivea Men"
+ ],
+ "recall_frame_s": null
+}

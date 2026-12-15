@@ -1,17 +1,21 @@
 # Allowlist: ignore everything, then un-ignore only what belongs in this repo.
-# Keeps participant EEG recordings, ad videos, the venv, and unrelated
-# reconstruction work from ever being committed by accident.
+# Since 2026-12-15 the ad videos, coded EEG recordings and all study data are
+# included on purpose. Still kept out: the venv, scratch data, old archive,
+# personal notes and the 113 MB phase-one epochs file (over GitHub's 100 MB
+# limit; rebuild it with pipeline/download_and_epoch.py).
 /*
+!/poster/
+!/submission/
 !/.gitignore
 !/README.md
 !/requirements.txt
-!/NEUROMARKETING_PROJECT_GUIDE.md
-!/Review2_Neuromarketing_EEG.pptx
+!/requirements-tested.txt
+!/install.bat
+!/start_app.bat
+!/INSTALL.md
 !/Neuromarketing_EEG_Project_Report.docx
 !/Neuromarketing_EEG_Project_Report.pdf
 !/IndustryPanel_Neuromarketing_EEG.pptx
-!/IndustryPanel_Neuromarketing_EEG_v2.pptx
-!/UI_REDESIGN_BRIEF.md
 
 # Local web app (Ad Copilot): code, pages, bundled open-licence fonts. No data lives here.
 !/app/
@@ -33,6 +37,9 @@
 !/pipeline/scene_detector.py
 !/pipeline/ad_audio.py
 !/pipeline/make_ad_profiles.py
+!/pipeline/download_and_epoch.py
+!/pipeline/decode_lda.py
+!/pipeline/decode_eegnet.py
 
 !/lab_task/
 /lab_task/*
@@ -43,14 +50,8 @@
 !/data/
 /data/*
 !/data/lab_session/
-/data/lab_session/*
-!/data/lab_session/pilot01_ads_ratings.csv
-!/data/lab_session/pilot01_ads_raw_engagement_timeline.png
-!/data/lab_session/test1_ratings.csv
-!/data/lab_session/test1_raw_engagement_timeline.png
-!/data/lab_session/ads/
-/data/lab_session/ads/*
-!/data/lab_session/ads/ad_name_map.csv
+!/data/processed/
+/data/processed/eeg_epochs_compact.npz
 
 __pycache__/
 *.pyc

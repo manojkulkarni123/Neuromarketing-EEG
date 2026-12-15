@@ -1,0 +1,711 @@
+{
+ "video": "ad02.mp4",
+ "fps": 23.976,
+ "n_frames": 1477,
+ "duration_s": 61.603,
+ "status": "reviewed",
+ "created": "2026-11-13T10:39:23",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Volkswagen",
+  "product": "2012 Passat",
+  "summary": "A child dressed as Darth Vader walks through a house trying to use \u201cthe Force\u201d on household objects, a dog, a doll, and food, with no visible effect. A silver Volkswagen Passat arrives in the driveway. The child tries the Force on the car, and the car suddenly responds with lights/engine activity, while the parents watch from inside. The ad ends with text for the all-new 2012 Passat and a Volkswagen logo/tagline end card.",
+  "audio_summary": "Mostly wordless, dramatic orchestral music in a Star Wars style begins after a silent opening and continues under the child\u2019s attempts. A louder accent occurs when the Passat responds to the child near the climax. The ending is quiet with no clear spoken copy, aside from an uncertain ASR fragment near the end.",
+  "brand_spoken_forms": [
+   "Volkswagen",
+   "VW",
+   "Passat",
+   "Volkswagen Passat"
+  ]
+ },
+ "audio_file": "ad02.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 362,
+   "start_s": 0.0,
+   "end_s": 15.098,
+   "dur_s": 15.098,
+   "label": "Mini Darth Vader enters the hallway",
+   "description": "After a black opening, a small child in a Darth Vader costume slowly walks down a dark hallway toward a brighter room, cape trailing behind.",
+   "audio": "Starts silent, then dramatic low orchestral music rises with no spoken words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -39.2,
+    "loudness_db_max": -18.4,
+    "loud_jumps": [
+     1.558
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 362,
+   "end_frame": 539,
+   "start_s": 15.098,
+   "end_s": 22.481,
+   "dur_s": 7.383,
+   "label": "More attempts on household objects",
+   "description": "The child tries the Force on a front-loading washing machine, then enters a pink bedroom and gestures toward a baby doll sitting on a bed. The doll remains still.",
+   "audio": "The same orchestral music continues, with no spoken words.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -24.8,
+    "loudness_db_max": -19,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 539,
+   "end_frame": 712,
+   "start_s": 22.481,
+   "end_s": 29.696,
+   "dur_s": 7.215,
+   "label": "Kitchen and sandwich moment",
+   "description": "A dog moves through the hallway, and the child follows into the kitchen. At the counter, the child makes Force gestures while a woman places a plate of food in front of the child.",
+   "audio": "Music continues under the quiet household action; no dialogue is heard.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -23.9,
+    "loudness_db_max": -18.2,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 712,
+   "end_frame": 878,
+   "start_s": 29.696,
+   "end_s": 36.62,
+   "dur_s": 6.924,
+   "label": "The silver Passat arrives",
+   "description": "A silver Volkswagen sedan drives up the curved driveway and stops outside the house. Inside, the child sits at the kitchen counter with a hand to the helmet, then the car is shown parked in profile as an adult man gets out nearby.",
+   "audio": "The dramatic music continues without words.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -24.3,
+    "loudness_db_max": -13.5,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 878,
+   "end_frame": 1041,
+   "start_s": 36.62,
+   "end_s": 43.418,
+   "dur_s": 6.798,
+   "label": "Child goes outside to face the car",
+   "description": "The child runs out toward the driveway as the adult with a briefcase heads toward the house. The Volkswagen interior and steering wheel are shown, then the child stands in front of the parked Passat and raises both hands toward it.",
+   "audio": "Wordless music continues, building anticipation.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -24.5,
+    "loudness_db_max": -18.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 1041,
+   "end_frame": 1196,
+   "start_s": 43.418,
+   "end_s": 49.883,
+   "dur_s": 6.465,
+   "label": "The Passat responds to the Force gesture",
+   "description": "Close-ups show the child concentrating with both hands aimed at the car. The Passat\u2019s front end and Volkswagen grille emblem are visible; the car\u2019s lights/engine respond, and the child reacts in surprise.",
+   "audio": "The music continues with a sudden louder accent around the moment the car responds; no dialogue.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -26.2,
+    "loudness_db_max": -12.3,
+    "loud_jumps": [
+     47.258
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 1196,
+   "end_frame": 1336,
+   "start_s": 49.883,
+   "end_s": 55.722,
+   "dur_s": 5.839,
+   "label": "Parents watch the result",
+   "description": "Inside the kitchen, the man and woman look out the window. Outside, the child stands beside the silver Passat and lifts an arm as if amazed by what just happened.",
+   "audio": "The orchestral music settles after the accent; no spoken words.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -23.8,
+    "loudness_db_max": -18.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 1336,
+   "end_frame": 1477,
+   "start_s": 55.722,
+   "end_s": 61.603,
+   "dur_s": 5.881,
+   "label": "Passat and Volkswagen end cards",
+   "description": "Black title cards read \u201cThe all-new 2012 Passat.\u201d and \u201cComing soon. Starting around $20,000.\u201d The final card shows the Volkswagen roundel above \u201cDas Auto.\u201d and \u201cvw.com,\u201d then fades to black.",
+   "audio": "Quiet ending with no clear spoken copy; an uncertain ASR fragment appears near 59 seconds, followed by near silence.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -34.3,
+    "loudness_db_max": -20.6,
+    "loud_jumps": [],
+    "n_words": 1,
+    "text": "You"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 715,
+   "end_frame": 772,
+   "kind": "product",
+   "what": "Silver Volkswagen Passat driving up the driveway; front grille visible.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 29.821,
+   "end_s": 32.199
+  },
+  {
+   "start_frame": 731,
+   "end_frame": 772,
+   "kind": "logo",
+   "what": "Volkswagen emblem visible on the Passat front grille.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 30.489,
+   "end_s": 32.199
+  },
+  {
+   "start_frame": 811,
+   "end_frame": 876,
+   "kind": "product",
+   "what": "Silver Passat shown parked in side profile in the driveway.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 33.825,
+   "end_s": 36.537
+  },
+  {
+   "start_frame": 927,
+   "end_frame": 976,
+   "kind": "product",
+   "what": "Passat interior dashboard and steering wheel shown.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 38.664,
+   "end_s": 40.707
+  },
+  {
+   "start_frame": 927,
+   "end_frame": 976,
+   "kind": "logo",
+   "what": "Volkswagen emblem visible on the steering wheel.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 38.664,
+   "end_s": 40.707
+  },
+  {
+   "start_frame": 979,
+   "end_frame": 1175,
+   "kind": "product",
+   "what": "Passat shown in the driveway as the child faces the front of the car.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 40.832,
+   "end_s": 49.007
+  },
+  {
+   "start_frame": 987,
+   "end_frame": 1159,
+   "kind": "logo",
+   "what": "Volkswagen grille badge visible on the front of the Passat.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 41.166,
+   "end_s": 48.34
+  },
+  {
+   "start_frame": 1294,
+   "end_frame": 1336,
+   "kind": "product",
+   "what": "Wide shot of the silver Passat parked beside the child in the driveway.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 53.971,
+   "end_s": 55.722
+  },
+  {
+   "start_frame": 1339,
+   "end_frame": 1371,
+   "kind": "brand_text",
+   "what": "Text on black: \u201cThe all-new 2012 Passat.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 55.848,
+   "end_s": 57.182
+  },
+  {
+   "start_frame": 1378,
+   "end_frame": 1414,
+   "kind": "brand_text",
+   "what": "Text on black: \u201cComing soon. Starting around $20,000.\u201d with fine-print pricing details.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 57.474,
+   "end_s": 58.976
+  },
+  {
+   "start_frame": 1417,
+   "end_frame": 1461,
+   "kind": "logo",
+   "what": "Large Volkswagen roundel on the final end card.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 59.101,
+   "end_s": 60.936
+  },
+  {
+   "start_frame": 1425,
+   "end_frame": 1461,
+   "kind": "tagline",
+   "what": "Text on final card: \u201cDas Auto.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 59.434,
+   "end_s": 60.936
+  },
+  {
+   "start_frame": 1429,
+   "end_frame": 1457,
+   "kind": "brand_text",
+   "what": "Text on final card: \u201cvw.com.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 59.601,
+   "end_s": 60.769
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 62,
+   "reply": {
+    "brand": "Volkswagen",
+    "product": "2012 Passat",
+    "summary": "A child dressed as Darth Vader walks through a house trying to use \u201cthe Force\u201d on household objects, a dog, a doll, and food, with no visible effect. A silver Volkswagen Passat arrives in the driveway. The child tries the Force on the car, and the car suddenly responds with lights/engine activity, while the parents watch from inside. The ad ends with text for the all-new 2012 Passat and a Volkswagen logo/tagline end card.",
+    "audio_summary": "Mostly wordless, dramatic orchestral music in a Star Wars style begins after a silent opening and continues under the child\u2019s attempts. A louder accent occurs when the Passat responds to the child near the climax. The ending is quiet with no clear spoken copy, aside from an uncertain ASR fragment near the end.",
+    "brand_spoken_forms": [
+     "Volkswagen",
+     "VW",
+     "Passat",
+     "Volkswagen Passat"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.8,
+      "label": "Mini Darth Vader enters the hallway",
+      "description": "After a black opening, a small child in a Darth Vader costume slowly walks down a dark hallway toward a brighter room, cape trailing behind.",
+      "audio": "Starts silent, then dramatic low orchestral music rises with no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 6.8,
+      "end_s": 16,
+      "label": "Failed Force attempts in the living area",
+      "description": "The child stands in a bright room and gestures toward an exercise bike, then tries the same Force-like hand motion toward a sleeping dog in the living room. Nothing visibly happens.",
+      "audio": "Wordless dramatic music continues quietly; no dialogue.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 16,
+      "end_s": 23,
+      "label": "More attempts on household objects",
+      "description": "The child tries the Force on a front-loading washing machine, then enters a pink bedroom and gestures toward a baby doll sitting on a bed. The doll remains still.",
+      "audio": "The same orchestral music continues, with no spoken words.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 23,
+      "end_s": 29.8,
+      "label": "Kitchen and sandwich moment",
+      "description": "A dog moves through the hallway, and the child follows into the kitchen. At the counter, the child makes Force gestures while a woman places a plate of food in front of the child.",
+      "audio": "Music continues under the quiet household action; no dialogue is heard.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 29.8,
+      "end_s": 36.5,
+      "label": "The silver Passat arrives",
+      "description": "A silver Volkswagen sedan drives up the curved driveway and stops outside the house. Inside, the child sits at the kitchen counter with a hand to the helmet, then the car is shown parked in profile as an adult man gets out nearby.",
+      "audio": "The dramatic music continues without words.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 36.5,
+      "end_s": 43.5,
+      "label": "Child goes outside to face the car",
+      "description": "The child runs out toward the driveway as the adult with a briefcase heads toward the house. The Volkswagen interior and steering wheel are shown, then the child stands in front of the parked Passat and raises both hands toward it.",
+      "audio": "Wordless music continues, building anticipation.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 43.5,
+      "end_s": 49.8,
+      "label": "The Passat responds to the Force gesture",
+      "description": "Close-ups show the child concentrating with both hands aimed at the car. The Passat\u2019s front end and Volkswagen grille emblem are visible; the car\u2019s lights/engine respond, and the child reacts in surprise.",
+      "audio": "The music continues with a sudden louder accent around the moment the car responds; no dialogue.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 49.8,
+      "end_s": 55.7,
+      "label": "Parents watch the result",
+      "description": "Inside the kitchen, the man and woman look out the window. Outside, the child stands beside the silver Passat and lifts an arm as if amazed by what just happened.",
+      "audio": "The orchestral music settles after the accent; no spoken words.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 55.7,
+      "end_s": 61.6,
+      "label": "Passat and Volkswagen end cards",
+      "description": "Black title cards read \u201cThe all-new 2012 Passat.\u201d and \u201cComing soon. Starting around $20,000.\u201d The final card shows the Volkswagen roundel above \u201cDas Auto.\u201d and \u201cvw.com,\u201d then fades to black.",
+      "audio": "Quiet ending with no clear spoken copy; an uncertain ASR fragment appears near 59 seconds, followed by near silence.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 30,
+      "end_s": 32.5,
+      "kind": "product",
+      "what": "Silver Volkswagen Passat driving up the driveway; front grille visible."
+     },
+     {
+      "start_s": 30,
+      "end_s": 32.5,
+      "kind": "logo",
+      "what": "Volkswagen emblem visible on the Passat front grille."
+     },
+     {
+      "start_s": 34,
+      "end_s": 36.5,
+      "kind": "product",
+      "what": "Silver Passat shown parked in side profile in the driveway."
+     },
+     {
+      "start_s": 39,
+      "end_s": 40.5,
+      "kind": "product",
+      "what": "Passat interior dashboard and steering wheel shown."
+     },
+     {
+      "start_s": 39,
+      "end_s": 40.5,
+      "kind": "logo",
+      "what": "Volkswagen emblem visible on the steering wheel."
+     },
+     {
+      "start_s": 41,
+      "end_s": 49.5,
+      "kind": "product",
+      "what": "Passat shown in the driveway as the child faces the front of the car."
+     },
+     {
+      "start_s": 41,
+      "end_s": 48.5,
+      "kind": "logo",
+      "what": "Volkswagen grille badge visible on the front of the Passat."
+     },
+     {
+      "start_s": 54,
+      "end_s": 55.7,
+      "kind": "product",
+      "what": "Wide shot of the silver Passat parked beside the child in the driveway."
+     },
+     {
+      "start_s": 55.7,
+      "end_s": 58,
+      "kind": "brand_text",
+      "what": "Text on black: \u201cThe all-new 2012 Passat.\u201d"
+     },
+     {
+      "start_s": 58,
+      "end_s": 59.6,
+      "kind": "brand_text",
+      "what": "Text on black: \u201cComing soon. Starting around $20,000.\u201d with fine-print pricing details."
+     },
+     {
+      "start_s": 59.6,
+      "end_s": 60.6,
+      "kind": "logo",
+      "what": "Large Volkswagen roundel on the final end card."
+     },
+     {
+      "start_s": 59.6,
+      "end_s": 60.6,
+      "kind": "tagline",
+      "what": "Text on final card: \u201cDas Auto.\u201d"
+     },
+     {
+      "start_s": 59.6,
+      "end_s": 60.6,
+      "kind": "brand_text",
+      "what": "Text on final card: \u201cvw.com.\u201d"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 7963,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2421,
+    "output_tokens_details": {
+     "reasoning_tokens": 1034
+    },
+    "total_tokens": 10384
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 24,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "Cuts from the hallway entry shot to the living area where the child starts trying the Force on the exercise bike."
+     },
+     {
+      "boundary": 2,
+      "option": 1,
+      "reason": "Cuts from the living room/dog attempt to the laundry room attempt, starting the next set of household-object attempts."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "Cuts from the bedroom household-object attempt to the hallway/kitchen lead-in."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "Cuts from the kitchen sandwich moment to the exterior shot of the silver Passat arriving."
+     },
+     {
+      "boundary": 5,
+      "option": 0,
+      "reason": "Cuts from the arrived Passat with the adult outside to the child running out to confront the car."
+     },
+     {
+      "boundary": 6,
+      "option": 0,
+      "reason": "Cuts from the child positioned facing the car to the close-up Force gesture sequence toward the Passat."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "Cuts from the key fob action that triggers the car to the parents watching from inside."
+     },
+     {
+      "boundary": 8,
+      "option": 0,
+      "reason": "Cuts from the final exterior Passat/child result shot to the black Passat end card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 2291,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1602,
+    "output_tokens_details": {
+     "reasoning_tokens": 1346
+    },
+    "total_tokens": 3893
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 477,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 715,
+      "last_frame": 771
+     },
+     {
+      "event": 1,
+      "first_frame": 731,
+      "last_frame": 771
+     },
+     {
+      "event": 2,
+      "first_frame": 811,
+      "last_frame": 875
+     },
+     {
+      "event": 3,
+      "first_frame": 927,
+      "last_frame": 975
+     },
+     {
+      "event": 4,
+      "first_frame": 927,
+      "last_frame": 975
+     },
+     {
+      "event": 5,
+      "first_frame": 979,
+      "last_frame": 1174
+     },
+     {
+      "event": 6,
+      "first_frame": 987,
+      "last_frame": 1158
+     },
+     {
+      "event": 7,
+      "first_frame": 1294,
+      "last_frame": 1335
+     },
+     {
+      "event": 8,
+      "first_frame": 1339,
+      "last_frame": 1370
+     },
+     {
+      "event": 9,
+      "first_frame": 1378,
+      "last_frame": 1413
+     },
+     {
+      "event": 10,
+      "first_frame": 1417,
+      "last_frame": 1460
+     },
+     {
+      "event": 11,
+      "first_frame": 1425,
+      "last_frame": 1460
+     },
+     {
+      "event": 12,
+      "first_frame": 1429,
+      "last_frame": 1456
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 25589,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 3834,
+    "output_tokens_details": {
+     "reasoning_tokens": 3624
+    },
+    "total_tokens": 29423
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-13T22:49:07",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-13T22:49:19",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:35:18",
+   "approve": true
+  },
+  {
+   "saved": "2026-11-14T01:35:20",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-14T01:35:20"
+}

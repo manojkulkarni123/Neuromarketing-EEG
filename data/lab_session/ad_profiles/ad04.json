@@ -1,0 +1,11 @@
+{
+ "ad": "ad04",
+ "brand": "Budweiser",
+ "recall_options": [
+  "Budweiser",
+  "Heineken",
+  "Coors",
+  "Corona"
+ ],
+ "recall_frame_s": null
+}

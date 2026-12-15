@@ -1,0 +1,504 @@
+{
+ "video": "ad01.mp4",
+ "fps": 24.0,
+ "n_frames": 770,
+ "duration_s": 32.083,
+ "status": "draft",
+ "created": "2026-11-13T10:37:02",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Old Spice",
+  "product": "Old Spice body wash",
+  "summary": "A shirtless man in a bathroom addresses women directly, telling them their man could smell like him if he switched from \u201clady scented body wash\u201d to Old Spice. Holding a red Old Spice body wash bottle, he magically transitions onto a boat, produces an oyster with tickets, turns the tickets into diamonds, then reveals he is on a horse. The ad ends with the Old Spice logo and the tagline \u201cSMELL LIKE A MAN, MAN.\u201d",
+  "audio_summary": "Mostly fast, direct spoken monologue by the man with comic magical-transition sound effects and water/setting ambience. The ad opens and closes with brief silence; the final end card includes the spoken punchline \u201cI\u2019m on a horse.\u201d",
+  "brand_spoken_forms": [
+   "Old Spice"
+  ]
+ },
+ "audio_file": "ad01.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 150,
+   "start_s": 0.0,
+   "end_s": 6.25,
+   "dur_s": 6.25,
+   "label": "Bathroom direct address",
+   "description": "After a brief black opening, a shirtless man wearing a towel stands in a tiled bathroom under a running shower, facing the camera and addressing the viewer.",
+   "audio": "Silence at first, then he says: \u201cHello ladies. Look at your man. Now back to me. Now back at your man. Now back to me. Sadly, he isn\u2019t me.\u201d",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -29.2,
+    "loudness_db_max": -5.8,
+    "loud_jumps": [
+     1.158,
+     1.708,
+     2.308,
+     3.858,
+     4.908
+    ],
+    "n_words": 19,
+    "text": "Hello ladies Look at your man Now back to me Now back at your man Now back to me"
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 150,
+   "end_frame": 302,
+   "start_s": 6.25,
+   "end_s": 12.583,
+   "dur_s": 6.333,
+   "label": "Old Spice bottle introduced",
+   "description": "The man continues in the bathroom and raises a red Old Spice body wash bottle beside his face while explaining that switching to Old Spice could make a man smell like him. He cues the viewer to look down and back up.",
+   "audio": "He says: \u201cBut if he stopped using lady scented body wash and switched to Old Spice he could smell like he\u2019s me. Look down. Back up.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -16.6,
+    "loudness_db_max": -5.3,
+    "loud_jumps": [
+     6.058,
+     6.758,
+     7.608,
+     8.158
+    ],
+    "n_words": 26,
+    "text": "Sadly he isn't me But if he stopped using lady scented body wash and switched to Old Spice he could smell like he's me Look down"
+   },
+   "boundary_method": "manual",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 302,
+   "end_frame": 452,
+   "start_s": 12.583,
+   "end_s": 18.833,
+   "dur_s": 6.25,
+   "label": "Sudden boat transformation",
+   "description": "The bathroom transforms into an open-air boat scene on the ocean. The man is now dressed in white pants with a striped sweater draped over his shoulders, still holding the red Old Spice body wash bottle.",
+   "audio": "He says: \u201cWhere are you? You\u2019re on a boat with the man your man could smell like. What\u2019s in your hand? Back at me.\u201d",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -10.3,
+    "loudness_db_max": -4.5,
+    "loud_jumps": [],
+    "n_words": 19,
+    "text": "Back up Where are you You're on a boat with the man your man could smell like What's in"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 452,
+   "end_frame": 587,
+   "start_s": 18.833,
+   "end_s": 24.458,
+   "dur_s": 5.625,
+   "label": "Oyster, tickets, and diamonds",
+   "description": "On the boat with the ocean behind him, the man presents an oyster shell containing tickets, then the tickets transform into sparkling diamonds pouring through his hand.",
+   "audio": "He says: \u201cI have it. It\u2019s an oyster with two tickets to that thing you love. Look again. The tickets are now diamonds.\u201d Comic magical-change sounds accompany the transformations.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -15.7,
+    "loudness_db_max": -4.5,
+    "loud_jumps": [
+     18.458,
+     19.208
+    ],
+    "n_words": 26,
+    "text": "your hand Back at me I have it It's an oyster with two tickets to that thing you love Look again The tickets are now diamonds"
+   },
+   "boundary_method": "manual",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 587,
+   "end_frame": 648,
+   "start_s": 24.458,
+   "end_s": 27.0,
+   "dur_s": 2.542,
+   "label": "Anything is possible and horse reveal",
+   "description": "The Old Spice body wash bottle appears on the diamonds in his hand. As he continues speaking, the camera widens and reveals he is sitting on a white horse by the beach.",
+   "audio": "He says: \u201cAnything is possible when your man smells like Old Spice and not a lady. I\u2019m on a horse.\u201d",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -15.1,
+    "loudness_db_max": -8.7,
+    "loud_jumps": [],
+    "n_words": 10,
+    "text": "Anything is possible when your man smells like Old Spice"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "no detector cut within 1.5 s (in-shot change?)",
+    "short (2.54 s < 3 s): keep only if it is a real story beat"
+   ],
+   "human_checked": false
+  },
+  {
+   "idx": 5,
+   "start_frame": 648,
+   "end_frame": 770,
+   "start_s": 27.0,
+   "end_s": 32.083,
+   "dur_s": 5.083,
+   "label": "Beach end card with tagline",
+   "description": "The man poses on the white horse at the beach, holding the Old Spice body wash. Red text appears beside him: \u201cSMELL LIKE A MAN, MAN.\u201d with the Old Spice logo underneath. The image then cuts to black near the end.",
+   "audio": "Brief pause, then he repeats: \u201cI\u2019m on a horse.\u201d The final second is silent.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -36.9,
+    "loudness_db_max": -8.6,
+    "loud_jumps": [],
+    "n_words": 12,
+    "text": "and not a lady I'm on a horse I'm on a horse"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [
+    "no detector cut within 1.5 s (in-shot change?)"
+   ],
+   "human_checked": false
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 241,
+   "end_frame": 252,
+   "kind": "spoken_brand",
+   "what": "\"Old Spice\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 10.042,
+   "end_s": 10.5
+  },
+  {
+   "start_frame": 244,
+   "end_frame": 297,
+   "kind": "product",
+   "what": "Red Old Spice body wash bottle held up in the bathroom; Old Spice label visible.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 10.167,
+   "end_s": 12.375
+  },
+  {
+   "start_frame": 300,
+   "end_frame": 397,
+   "kind": "product",
+   "what": "Red Old Spice body wash bottle held while the man is on the boat.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 12.5,
+   "end_s": 16.542
+  },
+  {
+   "start_frame": 604,
+   "end_frame": 721,
+   "kind": "product",
+   "what": "Old Spice body wash bottle appears on the diamonds and is held up as the horse reveal begins.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 25.167,
+   "end_s": 30.042
+  },
+  {
+   "start_frame": 640,
+   "end_frame": 650,
+   "kind": "spoken_brand",
+   "what": "\"Old Spice\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 26.667,
+   "end_s": 27.083
+  },
+  {
+   "start_frame": 660,
+   "end_frame": 743,
+   "kind": "product",
+   "what": "Old Spice body wash bottle held while the man sits on the horse.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 27.5,
+   "end_s": 30.958
+  },
+  {
+   "start_frame": 688,
+   "end_frame": 743,
+   "kind": "tagline",
+   "what": "On-screen text: \u201cSMELL LIKE A MAN, MAN.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 28.667,
+   "end_s": 30.958
+  },
+  {
+   "start_frame": 688,
+   "end_frame": 743,
+   "kind": "logo",
+   "what": "Old Spice script logo shown under the tagline.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 28.667,
+   "end_s": 30.958
+  },
+  {
+   "start_frame": 688,
+   "end_frame": 743,
+   "kind": "brand_text",
+   "what": "On-screen brand name: \u201cOld Spice.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 28.667,
+   "end_s": 30.958
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 33,
+   "reply": {
+    "brand": "Old Spice",
+    "product": "Old Spice body wash",
+    "summary": "A shirtless man in a bathroom addresses women directly, telling them their man could smell like him if he switched from \u201clady scented body wash\u201d to Old Spice. Holding a red Old Spice body wash bottle, he magically transitions onto a boat, produces an oyster with tickets, turns the tickets into diamonds, then reveals he is on a horse. The ad ends with the Old Spice logo and the tagline \u201cSMELL LIKE A MAN, MAN.\u201d",
+    "audio_summary": "Mostly fast, direct spoken monologue by the man with comic magical-transition sound effects and water/setting ambience. The ad opens and closes with brief silence; the final end card includes the spoken punchline \u201cI\u2019m on a horse.\u201d",
+    "brand_spoken_forms": [
+     "Old Spice"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 7,
+      "label": "Bathroom direct address",
+      "description": "After a brief black opening, a shirtless man wearing a towel stands in a tiled bathroom under a running shower, facing the camera and addressing the viewer.",
+      "audio": "Silence at first, then he says: \u201cHello ladies. Look at your man. Now back to me. Now back at your man. Now back to me. Sadly, he isn\u2019t me.\u201d",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 7,
+      "end_s": 12.5,
+      "label": "Old Spice bottle introduced",
+      "description": "The man continues in the bathroom and raises a red Old Spice body wash bottle beside his face while explaining that switching to Old Spice could make a man smell like him. He cues the viewer to look down and back up.",
+      "audio": "He says: \u201cBut if he stopped using lady scented body wash and switched to Old Spice he could smell like he\u2019s me. Look down. Back up.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 12.5,
+      "end_s": 17.5,
+      "label": "Sudden boat transformation",
+      "description": "The bathroom transforms into an open-air boat scene on the ocean. The man is now dressed in white pants with a striped sweater draped over his shoulders, still holding the red Old Spice body wash bottle.",
+      "audio": "He says: \u201cWhere are you? You\u2019re on a boat with the man your man could smell like. What\u2019s in your hand? Back at me.\u201d",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 17.5,
+      "end_s": 24.5,
+      "label": "Oyster, tickets, and diamonds",
+      "description": "On the boat with the ocean behind him, the man presents an oyster shell containing tickets, then the tickets transform into sparkling diamonds pouring through his hand.",
+      "audio": "He says: \u201cI have it. It\u2019s an oyster with two tickets to that thing you love. Look again. The tickets are now diamonds.\u201d Comic magical-change sounds accompany the transformations.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 24.5,
+      "end_s": 28.5,
+      "label": "Anything is possible and horse reveal",
+      "description": "The Old Spice body wash bottle appears on the diamonds in his hand. As he continues speaking, the camera widens and reveals he is sitting on a white horse by the beach.",
+      "audio": "He says: \u201cAnything is possible when your man smells like Old Spice and not a lady. I\u2019m on a horse.\u201d",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 28.5,
+      "end_s": 32.08,
+      "label": "Beach end card with tagline",
+      "description": "The man poses on the white horse at the beach, holding the Old Spice body wash. Red text appears beside him: \u201cSMELL LIKE A MAN, MAN.\u201d with the Old Spice logo underneath. The image then cuts to black near the end.",
+      "audio": "Brief pause, then he repeats: \u201cI\u2019m on a horse.\u201d The final second is silent.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 10,
+      "end_s": 12.5,
+      "kind": "product",
+      "what": "Red Old Spice body wash bottle held up in the bathroom; Old Spice label visible."
+     },
+     {
+      "start_s": 13,
+      "end_s": 17,
+      "kind": "product",
+      "what": "Red Old Spice body wash bottle held while the man is on the boat."
+     },
+     {
+      "start_s": 25,
+      "end_s": 28.5,
+      "kind": "product",
+      "what": "Old Spice body wash bottle appears on the diamonds and is held up as the horse reveal begins."
+     },
+     {
+      "start_s": 29,
+      "end_s": 31.1,
+      "kind": "product",
+      "what": "Old Spice body wash bottle held while the man sits on the horse."
+     },
+     {
+      "start_s": 29,
+      "end_s": 31.1,
+      "kind": "tagline",
+      "what": "On-screen text: \u201cSMELL LIKE A MAN, MAN.\u201d"
+     },
+     {
+      "start_s": 29,
+      "end_s": 31.1,
+      "kind": "logo",
+      "what": "Old Spice script logo shown under the tagline."
+     },
+     {
+      "start_s": 29,
+      "end_s": 31.1,
+      "kind": "brand_text",
+      "what": "On-screen brand name: \u201cOld Spice.\u201d"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4771,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1535,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 6306
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 2,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "The before frame still shows the man presenting the Old Spice bottle in the bathroom, while the after frame is the first moment the background begins shifting/blurring into the boat transformation."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 364,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 575,
+    "output_tokens_details": {
+     "reasoning_tokens": 515
+    },
+    "total_tokens": 939
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 250,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 244,
+      "last_frame": 296
+     },
+     {
+      "event": 1,
+      "first_frame": 300,
+      "last_frame": 396
+     },
+     {
+      "event": 2,
+      "first_frame": 604,
+      "last_frame": 720
+     },
+     {
+      "event": 3,
+      "first_frame": 660,
+      "last_frame": 742
+     },
+     {
+      "event": 4,
+      "first_frame": 688,
+      "last_frame": 742
+     },
+     {
+      "event": 5,
+      "first_frame": 688,
+      "last_frame": 742
+     },
+     {
+      "event": 6,
+      "first_frame": 688,
+      "last_frame": 742
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 13361,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 4174,
+    "output_tokens_details": {
+     "reasoning_tokens": 4062
+    },
+    "total_tokens": 17535
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-13T22:42:01",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-13T22:42:08",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:33:20",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-17T14:30:25",
+   "approve": false
+  }
+ ]
+}

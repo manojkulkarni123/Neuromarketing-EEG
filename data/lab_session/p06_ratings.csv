@@ -1,0 +1,5 @@
+order,ad,viewing,duration_s,liking,liking_rt_s,purchase_intent,purchase_intent_rt_s
+1,ad12.mp4,1,30.123,9,7.293,9,3.983
+2,ad13.mp4,1,30.018,1,7.859,4,6.775
+3,ad12.mp4,2,30.015,,,,
+4,ad13.mp4,2,30.015,,,,

@@ -1,0 +1,16 @@
+# Exact versions the project was developed and tested with (Python 3.11.9, Windows 11).
+# Used by install.bat. If one of these fails to install on a newer Python,
+# install from requirements.txt instead (no versions pinned).
+psychopy==2026.2.4
+pylsl==1.18.5
+pyxdf==1.17.5
+mne==1.13.2
+numpy==2.3.5
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pandas==3.0.6
+opencv-python==5.0.0.93
+av==18.1.0
+pillow==11.3.0
+openai==3.50.0

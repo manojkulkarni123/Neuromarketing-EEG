@@ -1,0 +1,87 @@
+Dropping flat channel(s): ['FLAT27']
+REFERENCE: shared noise detected (channels 0.98 alike) -> re-referenced to the average of 15 usable channels ['Fp1', 'Fp2', 'F7', 'T3', 'C3', 'Cz', 'C4', 'T4', 'T5', 'P3', 'Pz', 'P4', 'T6', 'O1', 'O2']; now 0.16 alike
+Electrode quality check (1-40Hz):
+  Fp1      20.5uV  r_aux=0.64  ok
+  Fp2      22.8uV  r_aux=0.65  ok
+  F7       15.8uV  r_aux=0.32  ok
+  F3       12.9uV  r_aux=0.43  ok
+  Fz       13.0uV  r_aux=0.55  ok
+  F4       12.1uV  r_aux=0.56  ok
+  F8       57.8uV  r_aux=0.82  BAD: matches unconnected input
+  T3       16.9uV  r_aux=0.09  ok
+  C3       10.8uV  r_aux=0.22  ok
+  Cz       14.6uV  r_aux=0.25  ok
+  C4       18.8uV  r_aux=0.25  ok
+  T4       14.2uV  r_aux=0.15  ok
+  T5       17.2uV  r_aux=0.09  ok
+  P3       11.1uV  r_aux=0.13  ok
+  Pz       11.9uV  r_aux=0.11  ok
+  P4       24.4uV  r_aux=0.06  ok
+  T6       14.2uV  r_aux=0.12  ok
+  O1      104.8uV  r_aux=0.42  ok
+  O2       23.7uV  r_aux=0.14  ok
+p05: posterior eyes-closed alpha ratios {'O1': 0.6, 'O2': 4.24, 'Pz': 4.3, 'P3': 5.58, 'P4': 3.29} -> attention uses ['O2', 'Pz', 'P3', 'P4']
+ICA: blink proxy = mean of ['Fp1', 'Fp2'] (<4Hz), component correlations [-0.89, -0.392, 0.087, -0.089, -0.08, 0.183, -0.044, -0.039, -0.029, 0.034, 0.001, 0.071, -0.02], flagged [np.int64(0)] (|corr| > 0.5) as blink-related.
+FRONTAL THETA SKIPPED: none of Fz / F3+F4 usable (bad: ['F3', 'F4', 'F8', 'Fz', 'O1']).
+p05: electrodes not used = ['F3', 'F4', 'F8', 'Fz', 'O1'] (no scalp contact before the reference fix: ['F3', 'Fz', 'F4'])
+  Visual attention (posterior alpha suppression) from ['O2', 'Pz']
+  Alertness (beta/alpha engagement index)       from ['Cz']
+  Mental effort (frontal-midline theta)         NOT MEASURABLE this session (no usable electrode)
+  Approach (frontal alpha asymmetry) -- experimental from ['Fp1', 'Fp2']
+p05/ad11: 13 scenes, timing = frame_log, on screen 97.27 s (file 97.04 s)
+p05/ad11 (viewing 2): 13 scenes, timing = frame_log
+p05/ad11: reliability -> attention: brand no clear difference, alertness: brand confirmed for this viewer, effort: brand measure failed this viewer's quality check
+database updated for p05 -> C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\neuro.db
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 000001416a82a2c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure
+[h264 @ 0000014168c867c0] mmco: unref short failure

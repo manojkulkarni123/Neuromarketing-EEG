@@ -55,7 +55,7 @@ def _ads():
         status = None
         if os.path.exists(sp):
             try:
-                status = json.load(open(sp)).get("status")
+                status = json.load(open(sp, encoding="utf-8")).get("status")
             except Exception:
                 status = "unreadable"
         out.append({"ad": base, "file": f, "scenes_status": status})
@@ -374,15 +374,23 @@ def _proc_status():
     if p is None:
         return {"state": "idle"}
     code = p.poll()
-    tail = []
+    lines = []
     try:
         with open(PROC["log"], encoding="utf-8", errors="replace") as fh:
-            tail = [l.rstrip() for l in fh if l.strip() and "warn" not in l.lower()][-15:]
+            # drop warnings and the video decoder's chatter ("[h264 @ 0000...] mmco: ..."),
+            # which is harmless but used to be shown as the reason for a failure
+            lines = [l.rstrip() for l in fh if l.strip() and "warn" not in l.lower()
+                     and not re.match(r"^\s*\[\w+ @ [0-9a-fA-Fx]+\]", l)]
     except OSError:
         pass
+    tail = lines[-15:]
+    # the real reason: the exception line of the last traceback ("RuntimeError: ...")
+    err = next((l.strip() for l in reversed(lines) if re.match(r"^\s*[A-Za-z_.]*(Error|Exception|Interrupt)\b", l)), None)
+    skipped = [l.strip() for l in lines if "NOT MEASURABLE" in l or " SKIPPED --" in l or l.startswith("ICA SKIPPED")]
     sess = next((r for r in _db_sessions() if r["session"] == PROC["pid"]), None)
     return {"state": "running" if code is None else ("finished" if code == 0 else "failed"),
-            "participant_id": PROC["pid"], "log": tail, "ads": (sess or {}).get("ads", [])}
+            "participant_id": PROC["pid"], "log": tail, "error": err, "skipped": skipped,
+            "ads": (sess or {}).get("ads", [])}
 
 
 def _eeg_check():
@@ -577,7 +585,7 @@ class Handler(BaseHTTPRequestHandler):
             cp = os.path.join(SCENES_DIR, ad + ".cuts.json")
             if not os.path.exists(sp):
                 return self._json({"error": f"{ad} has no scenes yet -- run pipeline/label_scenes.py {ad}"}, 404)
-            doc = json.load(open(sp))
+            doc = json.load(open(sp, encoding="utf-8"))
             doc.pop("model_log", None)  # big and not needed by the editor; kept on disk
             cuts = json.load(open(cp))["candidates"] if os.path.exists(cp) else []
             ap = os.path.join(SCENES_DIR, ad + ".audio.json")
@@ -746,7 +754,7 @@ class Handler(BaseHTTPRequestHandler):
         sp = os.path.join(SCENES_DIR, ad + ".scenes.json")
         if not os.path.exists(sp):
             return self._json({"error": "no scenes file"}, 404)
-        disk = json.load(open(sp))
+        disk = json.load(open(sp, encoding="utf-8"))
         edit = self._body()
         # Only the editable parts come from the browser; everything else (model
         # log, fps, frame count, provenance) is kept from disk.
@@ -772,8 +780,11 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
+    # A fresh install has no data yet: create the folders the pages read from.
+    for d in (ADS_DIR, SCENES_DIR, SC.SESS_DIR):
+        os.makedirs(d, exist_ok=True)
     srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    url = f"http://127.0.0.1:{PORT}/setup"
+    url = f"http://127.0.0.1:{PORT}/home"
     print(f"Neuromarketing app running at {url}  (Ctrl+C to stop)")
     if "--no-browser" not in sys.argv:
         webbrowser.open(url)

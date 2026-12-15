@@ -1,0 +1,108 @@
+{
+ "ad": "ad07",
+ "brand": "Bosch",
+ "recall_options": [
+  "Bosch",
+  "IFB",
+  "LG",
+  "Whirlpool"
+ ],
+ "title": "Indian Kitchen ka Dishwasher (15 s film)",
+ "company": "BSH Home Appliances India (Bosch)",
+ "year": 2020,
+ "recall_note": "The Bosch logo is visible from about 10.9 s; the recall still frame is taken from before that.",
+ "profile": {
+  "documented": [
+   {
+    "field": "Campaign",
+    "value": "\"Indian Kitchen ka Dishwasher\" -- Bosch India's first-ever dishwasher campaign, six short digital films; conceptualised by MissMalini Entertainment, directed by Shaun Kolah",
+    "source": "https://www.afaqs.com/news/advertising/bosch-out-with-6-dishwasher-spots-with-husbands-wives-maids-in-laws"
+   },
+   {
+    "field": "Launched",
+    "value": "August 2020; Google Display Network, Facebook, Instagram, then YouTube / Hotstar",
+    "source": "https://bestmediainfo.com/2020/08/bosch-india-unveils-first-ever-dishwasher-campaign-busts-common-myths"
+   },
+   {
+    "field": "Objective",
+    "value": "\"address and mitigate myths and assumptions regarding dishwashers\" -- that they don't suit Indian kitchens, utensils, stains or cooking habits",
+    "source": "https://bestmediainfo.com/2020/08/bosch-india-unveils-first-ever-dishwasher-campaign-busts-common-myths"
+   },
+   {
+    "field": "Target audience",
+    "value": "Indian households who assume a dishwasher is not made for Indian kitchens",
+    "source": "https://bestmediainfo.com/2020/08/bosch-india-unveils-first-ever-dishwasher-campaign-busts-common-myths"
+   },
+   {
+    "field": "Product claims in the campaign",
+    "value": "Water heated up to 70 deg C (99% germ-free), up to 85% less water than hand washing",
+    "source": "https://bestmediainfo.com/2020/08/bosch-india-unveils-first-ever-dishwasher-campaign-busts-common-myths"
+   },
+   {
+    "field": "Sign-off line (campaign)",
+    "value": "\"Hope is doubt ko Bosch ne clear kiya\"",
+    "source": "https://www.afaqs.com/news/advertising/bosch-out-with-6-dishwasher-spots-with-husbands-wives-maids-in-laws"
+   },
+   {
+    "field": "One film's theme",
+    "value": "The domestic helper's fear of being made redundant, handled 'with grace and wit' (agency); a critic called it 'flat and superficial'",
+    "source": "https://www.afaqs.com/news/advertising/bosch-out-with-6-dishwasher-spots-with-husbands-wives-maids-in-laws"
+   }
+  ],
+  "assumed": [
+   {
+    "field": "This film",
+    "value": "A 15 s cut: a house help doubts the machine, the dishwasher is shown with 'Pre-wash. Wash. Dry.', Bosch logo + #IndianKitchenKaDishwasher at the end (from watching the video; which of the six films it is was not confirmed)"
+   },
+   {
+    "field": "Intended response",
+    "value": "'A dishwasher does work for Indian utensils' -- doubt removed, consideration raised"
+   },
+   {
+    "field": "Main risk",
+    "value": "Brand and product only in the last ~4 s of a 15 s film -- the doubt is shown, the answer is very brief"
+   }
+  ],
+  "public_evidence": [
+   {
+    "metric": "Business context reported at launch (Aug 2020)",
+    "value": "Bosch India: 20% YTD growth vs 2019; dishwasher category demand +250% (MD's statement)",
+    "source": "https://www.afaqs.com/news/advertising/bosch-out-with-6-dishwasher-spots-with-husbands-wives-maids-in-laws",
+    "note": "Company statements about the market during Covid -- NOT results of this ad, and not our viewers."
+   },
+   {
+    "metric": "Published results of this campaign",
+    "value": "None found (searched 13 Nov 2026)",
+    "source": null,
+    "note": "No external outcome to compare against."
+   }
+  ],
+  "objectives": [
+   {
+    "objective": "Remove doubts about whether a dishwasher works for Indian utensils (product understanding)",
+    "basis": "documented",
+    "eeg": "Processing (frontal theta, exploratory) and attention during the scenes where the offer is said or shown (transcript + scene labels)",
+    "questions": [
+     "purchase_intent / consideration"
+    ]
+   },
+   {
+    "objective": "Link the message to Bosch (brand linkage) despite the late logo",
+    "basis": "assumed",
+    "eeg": "Attention while the brand is on screen vs the rest of the ad (brand-moment test, label-shuffle p-value, checked on the second viewing)",
+    "questions": [
+     "brand_recall (end of session, multiple choice)"
+    ]
+   },
+   {
+    "objective": "Hold attention through a 15 s story",
+    "basis": "assumed",
+    "eeg": "Attention and alertness over the ad, scene by scene, vs the viewer's rest range; repeat reliability between viewing 1 and 2",
+    "questions": [
+     "liking"
+    ]
+   }
+  ]
+ },
+ "recall_frame_s": null
+}

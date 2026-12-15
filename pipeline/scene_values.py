@@ -155,7 +155,7 @@ class Measurer:
                                               / _bp(seg[self.eng], self.sf, F.ALPHA_BAND).mean()))
         else:
             out["alertness"] = np.nan
-        out["effort"] = float(np.log10(_bp(seg[self.mid], self.sf, F.THETA_BAND).mean()))
+        out["effort"] = float(np.log10(_bp(seg[self.mid], self.sf, F.THETA_BAND).mean())) if self.mid else np.nan
         if self.faa:
             out["wanting"] = float(np.log(_bp(seg[self.faa[1]], self.sf, F.ALPHA_BAND).mean())
                                    - np.log(_bp(seg[self.faa[0]], self.sf, F.ALPHA_BAND).mean()))
@@ -164,6 +164,8 @@ class Measurer:
         return out
 
     def noisy_fraction(self, t0, t1):
+        if not self.used:
+            return None
         seg = self.span(t0, t1)[self.used] * 1e6
         blk = int(0.5 * self.sf)
         n = seg.shape[1] // blk
@@ -309,6 +311,9 @@ CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT);
 """
 
 
+NOT_MEASURABLE = "not measurable (no usable electrode)"
+
+
 def verdict(v, lo, hi, noisy=None):
     if noisy is not None and noisy > NOISY_MAX:
         return "too noisy to judge"
@@ -418,6 +423,11 @@ def process_session(db, session, scenes_by_ad, lag):
     tl_off = F.sliding_window_features(cleaned)
     _, ref_off = F.baseline_reference(tl_off, segs)
     meas = Measurer(cleaned)
+    floating = ref_info.get("floating_before_fix", [])
+    print(f"{session}: electrodes not used = {raw.info['bads'] or 'none'}"
+          + (f" (no scalp contact before the reference fix: {floating})" if floating else ""))
+    for m, chs in meas.channels.items():
+        print(f"  {MEASURES[m][0]:45s} " + (f"from {chs}" if chs else "NOT MEASURABLE this session (no usable electrode)"))
     rest = RestRange(meas, segs["EO"])
     # Cap check = eyes-closed/eyes-open alpha on the attention electrodes actually used,
     # median-averaged spectrum (the older mean-based check read 0.17 on p01 because a few
@@ -432,79 +442,107 @@ def process_session(db, session, scenes_by_ad, lag):
                 "compare scenes within an ad with vs_ad_median", json.dumps(ref_info), json.dumps(post_check)))
     per_ad = {}      # ad -> {viewing: {"tl": [...], "scenes": rows}} for the reliability tests
     for ad_file, a_start, a_end in ads_seen:
-        base_file, _, vtag = ad_file.partition("#")          # repeat viewings are 'ad06.mp4#2'
-        viewing = int(vtag) if vtag.isdigit() else 1
-        ad = os.path.splitext(base_file)[0]
-        d = scenes_by_ad.get(ad)
-        if d is None:
-            print(f"{session}/{ad}: no scenes file -- run label_scenes.py {ad}")
-            continue
-        n, fps = d["n_frames"], d["fps"]
-        fmap, timing = frame_mapper(session, ad_file, a_start, a_end, n)
-        if viewing > 1:
+        try:
+            base_file, _, vtag = ad_file.partition("#")          # repeat viewings are 'ad06.mp4#2'
+            viewing = int(vtag) if vtag.isdigit() else 1
+            ad = os.path.splitext(base_file)[0]
+            d = scenes_by_ad.get(ad)
+            if d is None:
+                print(f"{session}/{ad}: no scenes file -- run label_scenes.py {ad}")
+                continue
+            n, fps = d["n_frames"], d["fps"]
+            fmap, timing = frame_mapper(session, ad_file, a_start, a_end, n)
+            if viewing > 1:
+                rows = scene_rows(session, ad, d, fmap, meas, rest, lag, timing)
+                db.executemany("INSERT INTO scene_values_repeat VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                               [r[:2] + [viewing] + r[2:] for r in rows])
+                tl = ad_timeline(meas, rest.ref, fmap, n, fps, lag)
+                db.executemany("INSERT INTO timeline_repeat VALUES(?,?,?,?,?,?,?)",
+                               [(session, ad, viewing, t, m, v[m], nf) for t, v, nf in tl for m in MEASURES])
+                per_ad.setdefault(ad, {})[viewing] = {"tl": tl, "scenes": rows}
+                print(f"{session}/{ad} (viewing {viewing}): {len(d['scenes'])} scenes, timing = {timing}")
+                continue
+            # whole ad: the OFFICIAL numbers -- exactly the report / replay method
+            # (3 s windows, median over windows inside AD_START..AD_END vs the
+            # eyes-open baseline), so copilot, report and slides always agree.
+            # A 60 s ad has no rest range: the baseline itself is only ~60 s long.
+            off = F.relative_to_baseline(F.summary_features(tl_off, a_start, a_end), ref_off)
+            key = {"attention": "alpha_suppression_pct", "alertness": "engagement_change_pct",
+                   "effort": "theta_change_db", "wanting": "faa_change"}
+            ad_noisy = meas.noisy_fraction(fmap(0) + lag, fmap(n) + lag)
+            for m in MEASURES:
+                v = off.get(key[m])
+                vd = (NOT_MEASURABLE if not meas.channels[m] else
+                      "too noisy to judge" if ad_noisy is not None and ad_noisy > NOISY_MAX
+                      else "no range (ad longer than half the rest block)")
+                db.execute("INSERT INTO ad_values VALUES(?,?,?,?,?,?,?,?,?,?)",
+                           (session, ad, m, v, None, None, vd,
+                            "report method: 3 s windows, median", round(a_end - a_start, 3), ad_noisy))
+            # scenes
             rows = scene_rows(session, ad, d, fmap, meas, rest, lag, timing)
-            db.executemany("INSERT INTO scene_values_repeat VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                           [r[:2] + [viewing] + r[2:] for r in rows])
+            db.executemany("INSERT INTO scene_values VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)", rows)
+            # timeline (video time), 2 s windows every 0.5 s, centred
             tl = ad_timeline(meas, rest.ref, fmap, n, fps, lag)
-            db.executemany("INSERT INTO timeline_repeat VALUES(?,?,?,?,?,?,?)",
-                           [(session, ad, viewing, t, m, v[m], nf) for t, v, nf in tl for m in MEASURES])
-            per_ad.setdefault(ad, {})[viewing] = {"tl": tl, "scenes": rows}
-            print(f"{session}/{ad} (viewing {viewing}): {len(d['scenes'])} scenes, timing = {timing}")
-            continue
-        # whole ad: the OFFICIAL numbers -- exactly the report / replay method
-        # (3 s windows, median over windows inside AD_START..AD_END vs the
-        # eyes-open baseline), so copilot, report and slides always agree.
-        # A 60 s ad has no rest range: the baseline itself is only ~60 s long.
-        off = F.relative_to_baseline(F.summary_features(tl_off, a_start, a_end), ref_off)
-        key = {"attention": "alpha_suppression_pct", "alertness": "engagement_change_pct",
-               "effort": "theta_change_db", "wanting": "faa_change"}
-        ad_noisy = meas.noisy_fraction(fmap(0) + lag, fmap(n) + lag)
-        for m in MEASURES:
-            v = off.get(key[m])
-            vd = ("too noisy to judge" if ad_noisy is not None and ad_noisy > NOISY_MAX
-                  else "no range (ad longer than half the rest block)")
-            db.execute("INSERT INTO ad_values VALUES(?,?,?,?,?,?,?,?,?,?)",
-                       (session, ad, m, v, None, None, vd,
-                        "report method: 3 s windows, median", round(a_end - a_start, 3), ad_noisy))
-        # scenes
-        rows = scene_rows(session, ad, d, fmap, meas, rest, lag, timing)
-        db.executemany("INSERT INTO scene_values VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)", rows)
-        # timeline (video time), 2 s windows every 0.5 s, centred
-        tl = ad_timeline(meas, rest.ref, fmap, n, fps, lag)
-        db.executemany("INSERT INTO timeline VALUES(?,?,?,?,?,?)",
-                       [(session, ad, t, m, v[m], nf) for t, v, nf in tl for m in MEASURES])
-        per_ad.setdefault(ad, {})[1] = {"tl": tl, "scenes": rows}
-        print(f"{session}/{ad}: {len(d['scenes'])} scenes, timing = {timing}, on screen {a_end - a_start:.2f} s "
-              f"(file {n / fps:.2f} s)")
+            db.executemany("INSERT INTO timeline VALUES(?,?,?,?,?,?)",
+                           [(session, ad, t, m, v[m], nf) for t, v, nf in tl for m in MEASURES])
+            per_ad.setdefault(ad, {})[1] = {"tl": tl, "scenes": rows}
+            print(f"{session}/{ad}: {len(d['scenes'])} scenes, timing = {timing}, on screen {a_end - a_start:.2f} s "
+                  f"(file {n / fps:.2f} s)")
+        except Exception as e:          # one broken ad must not lose the others
+            ad_k, vw = _drop_partial(db, session, ad_file)
+            per_ad.get(ad_k, {}).pop(vw, None)
+            if ad_k in per_ad and not per_ad[ad_k]:
+                del per_ad[ad_k]
+            print(f"{session}/{ad_file}: SKIPPED -- {type(e).__name__}: {e}")
 
     # ---- single-viewer reliability: brand-moment test, repeat reliability, scene confirmation
     ok = measure_ok(meas, cap)
     for ad, views in per_ad.items():
-        d = scenes_by_ad[ad]
-        brand_iv = [(b["start_s"], b["end_s"]) for b in d.get("brand_events", []) if b["kind"] in VISUAL_BRAND]
-        for m in TEST_MEASURES:
-            res = {v: brand_test(views[v]["tl"], m, brand_iv, d["duration_s"]) for v in sorted(views)}
-            st = brand_status(res, ok[m])
-            for v, r in res.items():
-                db.execute("INSERT INTO brand_test VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                           (session, ad, v, m, r["n_brand"], r["n_other"], r["brand_median"], r["other_median"],
-                            r["diff"], r["p"], r["n_shifts"], r["brand_late"], st if v == 1 else None, r["note"]))
-            if 1 in views and 2 in views:
-                rel = repeat_reliability(views[1], views[2], m)
-                verdict_r = ("measure failed this viewer's quality check" if not ok[m] else
-                             "repeats" if rel["p"] is not None and rel["p"] < P_LIMIT and rel["r"] > 0 else
-                             "does not repeat" if rel["r"] is not None else "not testable")
-                db.execute("INSERT INTO reliability VALUES(?,?,?,?,?,?,?,?,?,?,?)",
-                           (session, ad, m, rel["n"], rel["r"], rel["p"], rel["same"], rel["both"], int(ok[m]),
-                            verdict_r, "timeline correlation between viewing 1 and 2, circular-shift p (one-sided)"))
-                db.executemany("INSERT INTO scene_replication VALUES(?,?,?,?,?,?,?,?,?)",
-                               scene_replication(session, ad, views[1]["scenes"], views[2]["scenes"], m, ok[m]))
-        print(f"{session}/{ad}: reliability -> " + ", ".join(
-            f"{m}: brand {db.execute('SELECT status FROM brand_test WHERE session=? AND ad=? AND measure=? AND viewing=1', (session, ad, m)).fetchone()[0]}"
-            for m in TEST_MEASURES if 1 in views))
+        try:
+            d = scenes_by_ad[ad]
+            brand_iv = [(b["start_s"], b["end_s"]) for b in d.get("brand_events", []) if b["kind"] in VISUAL_BRAND]
+            for m in TEST_MEASURES:
+                res = {v: brand_test(views[v]["tl"], m, brand_iv, d["duration_s"]) for v in sorted(views)}
+                st = brand_status(res, ok[m])
+                for v, r in res.items():
+                    db.execute("INSERT INTO brand_test VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                               (session, ad, v, m, r["n_brand"], r["n_other"], r["brand_median"], r["other_median"],
+                                r["diff"], r["p"], r["n_shifts"], r["brand_late"], st if v == 1 else None, r["note"]))
+                if 1 in views and 2 in views:
+                    rel = repeat_reliability(views[1], views[2], m)
+                    verdict_r = ("measure failed this viewer's quality check" if not ok[m] else
+                                 "repeats" if rel["p"] is not None and rel["p"] < P_LIMIT and rel["r"] > 0 else
+                                 "does not repeat" if rel["r"] is not None else "not testable")
+                    db.execute("INSERT INTO reliability VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+                               (session, ad, m, rel["n"], rel["r"], rel["p"], rel["same"], rel["both"], int(ok[m]),
+                                verdict_r, "timeline correlation between viewing 1 and 2, circular-shift p (one-sided)"))
+                    db.executemany("INSERT INTO scene_replication VALUES(?,?,?,?,?,?,?,?,?)",
+                                   scene_replication(session, ad, views[1]["scenes"], views[2]["scenes"], m, ok[m]))
+            print(f"{session}/{ad}: reliability -> " + ", ".join(
+                f"{m}: brand {db.execute('SELECT status FROM brand_test WHERE session=? AND ad=? AND measure=? AND viewing=1', (session, ad, m)).fetchone()[0]}"
+                for m in TEST_MEASURES if 1 in views))
+        except Exception as e:
+            for t in ("brand_test", "reliability", "scene_replication"):
+                db.execute(f"DELETE FROM {t} WHERE session=? AND ad=?", (session, ad))
+            print(f"{session}/{ad}: reliability tests SKIPPED -- {type(e).__name__}: {e}")
 
 
 # ----------------------------------------------------------------------------- shared pieces
+def _drop_partial(db, session, ad_file):
+    """Remove whatever one failed ad viewing had already written, so a half-processed
+    ad never shows up. Returns (ad, viewing)."""
+    base_file, _, vtag = ad_file.partition("#")
+    viewing = int(vtag) if vtag.isdigit() else 1
+    ad = os.path.splitext(base_file)[0]
+    if viewing > 1:
+        for t in ("scene_values_repeat", "timeline_repeat"):
+            db.execute(f"DELETE FROM {t} WHERE session=? AND ad=? AND viewing=?", (session, ad, viewing))
+    else:
+        for t in ("ad_values", "scene_values", "timeline"):
+            db.execute(f"DELETE FROM {t} WHERE session=? AND ad=?", (session, ad))
+    return ad, viewing
+
+
 def scene_rows(session, ad, d, fmap, meas, rest, lag, timing):
     rows = []
     for s in d["scenes"]:
@@ -515,7 +553,8 @@ def scene_rows(session, ad, d, fmap, meas, rest, lag, timing):
         for m in MEASURES:
             v = change(m, lg[m], rest.ref[m])
             lo, hi, nch = rng[m]
-            rows.append([session, ad, s["idx"], m, v, lo, hi, nch, verdict(v, lo, hi, nf), None,
+            vd = NOT_MEASURABLE if not meas.channels[m] else verdict(v, lo, hi, nf)
+            rows.append([session, ad, s["idx"], m, v, lo, hi, nch, vd, None,
                          round(t0, 3), round(t1, 3), nf, timing])
     for m in MEASURES:   # within-ad comparison: vs the median of this ad's CLEAN scenes
         vals = [r[4] for r in rows if r[3] == m and r[4] is not None and (r[12] is None or r[12] <= NOISY_MAX)]
@@ -701,8 +740,18 @@ def build(sessions=None, lag=LAG_S):
     if sessions is None:
         sessions = sorted(os.path.basename(p)[:-len("_raw.fif")] for p in glob.glob(os.path.join(LAB, "*_raw.fif")))
         sessions = [s for s in sessions if s not in SKIP_SESSIONS and not s.startswith("zz_test")]
+    failed = []
     for s in sessions:
-        process_session(db, s, scenes_by_ad, lag)
+        try:                            # one unreadable recording must not stop the rebuild
+            process_session(db, s, scenes_by_ad, lag)
+        except Exception as e:
+            for t in ("sessions", "ratings", "scene_values", "ad_values", "timeline", "scene_values_repeat",
+                      "timeline_repeat", "reliability", "brand_test", "scene_replication", "answers_text"):
+                db.execute(f"DELETE FROM {t} WHERE session=?", (s,))
+            failed.append(s)
+            print(f"{s}: SKIPPED -- {type(e).__name__}: {e}")
+    if failed:
+        print(f"viewers skipped in this rebuild: {failed}")
     db.commit()
     db.close()
     print(f"database -> {DB_PATH}")

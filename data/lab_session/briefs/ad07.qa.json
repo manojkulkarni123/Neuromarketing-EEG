@@ -1,0 +1,36 @@
+{
+ "stamp": {
+  "sessions": [
+   "p02",
+   "p04"
+  ],
+  "instructions": "5cb4746dcf",
+  "scenes_status": "draft",
+  "db_built": "2026-11-14T14:23:44"
+ },
+ "qa": {
+  "What held viewers in this ad?": {
+   "answer": "“Explaining the convenience” held viewers: Engagement was above this ad’s typical scene in 4 of 4 clean viewings, averaging 38.6 points above the ad’s typical scene [t=3.12] (2 viewers, 4 clean viewings). The end card did not hold them the same way: Bosch product end card was below the ad’s typical scene for Approach in both clean viewings.",
+   "tool_calls": [
+    {
+     "tool": "get_insights",
+     "args": {
+      "ad": "ad07"
+     },
+     "result_chars": 2628
+    },
+    {
+     "tool": "get_ad_overview",
+     "args": {
+      "ad": "ad07"
+     },
+     "result_chars": 2548
+    }
+   ],
+   "actions": [],
+   "unverified_numbers": [],
+   "seconds": 5.1,
+   "model": "gpt-5.4-mini"
+  }
+ }
+}

@@ -1,0 +1,496 @@
+{
+ "video": "ad06.mp4",
+ "fps": 23.976,
+ "n_frames": 720,
+ "duration_s": 30.03,
+ "status": "reviewed",
+ "created": "2026-11-13T17:32:00",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "SAP",
+  "product": "SAP Grow",
+  "summary": "In a cramped, low-ceiling office/caf\u00e9, employees crawl, duck, and squeeze around each other as the business tries to function. A woman in the kitchenette triggers or considers an \u201cExpand operation\u201d prompt while the voice-over says that when a business expands, its technology needs to expand too. The space grows busier and more open as people move furniture and walls, while the voice-over introduces SAP Grow as AI cloud ERP that lets a business scale seamlessly. The ad ends in a bright, full workspace with the line \u201cBring it with SAP GROW,\u201d followed by a purple SAP Grow end card.",
+  "audio_summary": "The ad uses upbeat, building music and office movement sounds under a clear voice-over. The voice-over says: \u201cWhen it\u2019s time for your business to expand, your technology needs to expand too. SAP Grow is AI Cloud ERP that lets you scale seamlessly. Bring it with SAP Grow.\u201d Music continues through the brand end cards and then softens at the end.",
+  "brand_spoken_forms": [
+   "SAP",
+   "SAP Grow"
+  ]
+ },
+ "audio_file": "ad06.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 30,
+   "start_s": 0.0,
+   "end_s": 1.251,
+   "dur_s": 1.251,
+   "label": "Purple opening transition",
+   "description": "A blue-purple gradient fills the screen, setting up the visual style before the office story appears.",
+   "audio": "Low music begins; no spoken words.",
+   "story_role": "other",
+   "audio_measures": {
+    "loudness_db_mean": -31.8,
+    "loudness_db_max": -9.9,
+    "loud_jumps": [
+     1.05
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "short (1.25 s < 3 s): keep only if it is a real story beat"
+   ],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 30,
+   "end_frame": 155,
+   "start_s": 1.251,
+   "end_s": 6.465,
+   "dur_s": 5.214,
+   "label": "Cramped workplace operations",
+   "description": "Inside a low-ceiling office and caf\u00e9-like workspace, people crouch and crawl under beams and desks. A woman works intensely at a small laptop while others squeeze around tables, chairs, and cleaning equipment, emphasizing a business operating in tight quarters.",
+   "audio": "Upbeat music and movement sounds; no spoken words until the end of this scene.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -19.3,
+    "loudness_db_max": -11.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 155,
+   "end_frame": 359,
+   "start_s": 6.465,
+   "end_s": 14.973,
+   "dur_s": 8.508,
+   "label": "Expansion need is introduced",
+   "description": "A woman in a yellow shirt sits on a counter making tea or coffee. The camera shows the busy, compressed space around her. A small digital prompt reading \u201cExpand operation\u201d appears beside her, and she looks around as the office continues to feel crowded.",
+   "audio": "Voice-over begins: \u201cWhen it\u2019s time for your business to expand, your technology needs to expand too.\u201d Music continues underneath.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -17.5,
+    "loudness_db_max": -8.6,
+    "loud_jumps": [
+     11.8
+    ],
+    "n_words": 12,
+    "text": "When it's time for your business to expand your technology needs to"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 359,
+   "end_frame": 519,
+   "start_s": 14.973,
+   "end_s": 21.647,
+   "dur_s": 6.674,
+   "label": "The workplace starts to scale",
+   "description": "People shift furniture, duck under the low ceiling, crawl across tables, and move through doors as the workspace appears to reconfigure and grow. The activity becomes more energetic, with employees making room for the expanding operation.",
+   "audio": "Voice-over: \u201cSAP Grow is AI Cloud ERP that lets you scale seamlessly.\u201d Music swells and office movement continues.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -14.4,
+    "loudness_db_max": -8.5,
+    "loud_jumps": [],
+    "n_words": 11,
+    "text": "expand too SAP Grow is AI Cloud ERP that lets you"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 519,
+   "end_frame": 578,
+   "start_s": 21.647,
+   "end_s": 24.107,
+   "dur_s": 2.46,
+   "label": "Expanded office settles into place",
+   "description": "The workspace opens up into a brighter caf\u00e9/office area. People who were squeezed in before are now moving more normally around the central counter and seating area as the operation looks larger and more functional.",
+   "audio": "Music continues. Voice-over begins the closing line: \u201cBring it with SAP\u2026\u201d",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -13.1,
+    "loudness_db_max": -8.8,
+    "loud_jumps": [],
+    "n_words": 2,
+    "text": "scale seamlessly"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [
+    "short (2.46 s < 3 s): keep only if it is a real story beat"
+   ],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 578,
+   "end_frame": 646,
+   "start_s": 24.107,
+   "end_s": 26.944,
+   "dur_s": 2.837,
+   "label": "Brand message over busy expanded space",
+   "description": "A large, bright, open office/caf\u00e9 is filled with people working and talking. White on-screen text reads \u201cBring it with SAP GROW\u201d over the scene.",
+   "audio": "Voice-over completes: \u201cBring it with SAP Grow.\u201d Music continues.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -15.4,
+    "loudness_db_max": -8.9,
+    "loud_jumps": [],
+    "n_words": 5,
+    "text": "Bring it with SAP Grow"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 646,
+   "end_frame": 720,
+   "start_s": 26.944,
+   "end_s": 30.03,
+   "dur_s": 3.086,
+   "label": "SAP Grow end card",
+   "description": "The screen returns to the blue-purple gradient. Large white text reads \u201cSAP GROW,\u201d then the SAP logo appears above it with the line \u201cAI cloud ERP for any size business.\u201d",
+   "audio": "Music continues and fades softer; no spoken words.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -23.9,
+    "loudness_db_max": -13.1,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 447,
+   "end_frame": 461,
+   "kind": "spoken_brand",
+   "what": "\"SAP Grow\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 18.644,
+   "end_s": 19.228
+  },
+  {
+   "start_frame": 591,
+   "end_frame": 644,
+   "kind": "brand_text",
+   "what": "On-screen text: \u201cSAP GROW\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 24.65,
+   "end_s": 26.86
+  },
+  {
+   "start_frame": 591,
+   "end_frame": 644,
+   "kind": "tagline",
+   "what": "On-screen text: \u201cBring it with SAP GROW\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 24.65,
+   "end_s": 26.86
+  },
+  {
+   "start_frame": 619,
+   "end_frame": 638,
+   "kind": "spoken_brand",
+   "what": "\"SAP Grow\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 25.817,
+   "end_s": 26.61
+  },
+  {
+   "start_frame": 647,
+   "end_frame": 720,
+   "kind": "brand_text",
+   "what": "End-card text: \u201cSAP GROW\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 26.985,
+   "end_s": 30.03
+  },
+  {
+   "start_frame": 655,
+   "end_frame": 720,
+   "kind": "logo",
+   "what": "SAP logo above the SAP GROW product name",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 27.319,
+   "end_s": 30.03
+  },
+  {
+   "start_frame": 663,
+   "end_frame": 720,
+   "kind": "tagline",
+   "what": "End-card line: \u201cAI cloud ERP for any size business.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 27.653,
+   "end_s": 30.03
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 30,
+   "reply": {
+    "brand": "SAP",
+    "product": "SAP Grow",
+    "summary": "In a cramped, low-ceiling office/caf\u00e9, employees crawl, duck, and squeeze around each other as the business tries to function. A woman in the kitchenette triggers or considers an \u201cExpand operation\u201d prompt while the voice-over says that when a business expands, its technology needs to expand too. The space grows busier and more open as people move furniture and walls, while the voice-over introduces SAP Grow as AI cloud ERP that lets a business scale seamlessly. The ad ends in a bright, full workspace with the line \u201cBring it with SAP GROW,\u201d followed by a purple SAP Grow end card.",
+    "audio_summary": "The ad uses upbeat, building music and office movement sounds under a clear voice-over. The voice-over says: \u201cWhen it\u2019s time for your business to expand, your technology needs to expand too. SAP Grow is AI Cloud ERP that lets you scale seamlessly. Bring it with SAP Grow.\u201d Music continues through the brand end cards and then softens at the end.",
+    "brand_spoken_forms": [
+     "SAP",
+     "SAP Grow"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 1,
+      "label": "Purple opening transition",
+      "description": "A blue-purple gradient fills the screen, setting up the visual style before the office story appears.",
+      "audio": "Low music begins; no spoken words.",
+      "story_role": "other"
+     },
+     {
+      "start_s": 1,
+      "end_s": 7,
+      "label": "Cramped workplace operations",
+      "description": "Inside a low-ceiling office and caf\u00e9-like workspace, people crouch and crawl under beams and desks. A woman works intensely at a small laptop while others squeeze around tables, chairs, and cleaning equipment, emphasizing a business operating in tight quarters.",
+      "audio": "Upbeat music and movement sounds; no spoken words until the end of this scene.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 7,
+      "end_s": 15,
+      "label": "Expansion need is introduced",
+      "description": "A woman in a yellow shirt sits on a counter making tea or coffee. The camera shows the busy, compressed space around her. A small digital prompt reading \u201cExpand operation\u201d appears beside her, and she looks around as the office continues to feel crowded.",
+      "audio": "Voice-over begins: \u201cWhen it\u2019s time for your business to expand, your technology needs to expand too.\u201d Music continues underneath.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "label": "The workplace starts to scale",
+      "description": "People shift furniture, duck under the low ceiling, crawl across tables, and move through doors as the workspace appears to reconfigure and grow. The activity becomes more energetic, with employees making room for the expanding operation.",
+      "audio": "Voice-over: \u201cSAP Grow is AI Cloud ERP that lets you scale seamlessly.\u201d Music swells and office movement continues.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 22,
+      "end_s": 25,
+      "label": "Expanded office settles into place",
+      "description": "The workspace opens up into a brighter caf\u00e9/office area. People who were squeezed in before are now moving more normally around the central counter and seating area as the operation looks larger and more functional.",
+      "audio": "Music continues. Voice-over begins the closing line: \u201cBring it with SAP\u2026\u201d",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 25,
+      "end_s": 27,
+      "label": "Brand message over busy expanded space",
+      "description": "A large, bright, open office/caf\u00e9 is filled with people working and talking. White on-screen text reads \u201cBring it with SAP GROW\u201d over the scene.",
+      "audio": "Voice-over completes: \u201cBring it with SAP Grow.\u201d Music continues.",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 27,
+      "end_s": 30.03,
+      "label": "SAP Grow end card",
+      "description": "The screen returns to the blue-purple gradient. Large white text reads \u201cSAP GROW,\u201d then the SAP logo appears above it with the line \u201cAI cloud ERP for any size business.\u201d",
+      "audio": "Music continues and fades softer; no spoken words.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 25,
+      "end_s": 27,
+      "kind": "brand_text",
+      "what": "On-screen text: \u201cSAP GROW\u201d"
+     },
+     {
+      "start_s": 25,
+      "end_s": 27,
+      "kind": "tagline",
+      "what": "On-screen text: \u201cBring it with SAP GROW\u201d"
+     },
+     {
+      "start_s": 27,
+      "end_s": 30.03,
+      "kind": "brand_text",
+      "what": "End-card text: \u201cSAP GROW\u201d"
+     },
+     {
+      "start_s": 28,
+      "end_s": 30.03,
+      "kind": "logo",
+      "what": "SAP logo above the SAP GROW product name"
+     },
+     {
+      "start_s": 28,
+      "end_s": 30.03,
+      "kind": "tagline",
+      "what": "End-card line: \u201cAI cloud ERP for any size business.\u201d"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4230,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1481,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 5711
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 24,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "This is the cut from the opening typing/transition imagery into the cramped workplace shot with the woman at the desk; option 1 remains within the purple graphic transition."
+     },
+     {
+      "boundary": 2,
+      "option": 1,
+      "reason": "The cramped operations montage ends on the floor-cleaning shot, then cuts to the woman at the counter, introducing the need for expansion."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "The setup/need scene ends with the woman pushing at the cramped cabinetry, then the scaling action begins with the man lifting the ceiling/panel."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "The office-expansion activity ends on the busy construction/moving shot, then cuts to the more settled workspace with the woman back at her laptop."
+     },
+     {
+      "boundary": 5,
+      "option": 0,
+      "reason": "The settled expanded office scene cuts to the busy expanded space shot used for the brand-message section."
+     },
+     {
+      "boundary": 6,
+      "option": 0,
+      "reason": "The brand-message graphic with the office visible in the diamond cuts to the clean SAP GROW end card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 2224,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1675,
+    "output_tokens_details": {
+     "reasoning_tokens": 1437
+    },
+    "total_tokens": 3899
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 160,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 591,
+      "last_frame": 643
+     },
+     {
+      "event": 1,
+      "first_frame": 591,
+      "last_frame": 643
+     },
+     {
+      "event": 2,
+      "first_frame": 647,
+      "last_frame": 716
+     },
+     {
+      "event": 3,
+      "first_frame": 655,
+      "last_frame": 716
+     },
+     {
+      "event": 4,
+      "first_frame": 663,
+      "last_frame": 716
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 8606,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1118,
+    "output_tokens_details": {
+     "reasoning_tokens": 1034
+    },
+    "total_tokens": 9724
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-23T09:39:01",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-23T09:39:01"
+}

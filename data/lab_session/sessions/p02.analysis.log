@@ -1,0 +1,31 @@
+Dropping flat channel(s): ['FLAT27']
+Electrode quality check (1-40Hz):
+  Fp1     226.4uV  r_aux=0.20  BAD: amplitude far too high
+  Fp2     109.1uV  r_aux=0.39  ok
+  F7      108.3uV  r_aux=0.39  ok
+  F3       27.2uV  r_aux=0.98  BAD: matches unconnected input
+  Fz      105.9uV  r_aux=0.39  ok
+  F4      105.8uV  r_aux=0.40  ok
+  F8       56.7uV  r_aux=0.83  BAD: matches unconnected input
+  T3      108.1uV  r_aux=0.39  ok
+  C3      107.0uV  r_aux=0.39  ok
+  Cz       79.0uV  r_aux=0.39  ok
+  C4      771.6uV  r_aux=0.49  BAD: amplitude far too high
+  T4      107.7uV  r_aux=0.39  ok
+  T5      108.5uV  r_aux=0.39  ok
+  P3      104.9uV  r_aux=0.39  ok
+  Pz      100.2uV  r_aux=0.38  ok
+  P4      659.5uV  r_aux=0.46  BAD: amplitude far too high
+  T6      109.0uV  r_aux=0.39  ok
+  O1      226.2uV  r_aux=0.21  BAD: amplitude far too high
+  O2     9302.7uV  r_aux=0.29  BAD: amplitude far too high
+p02: posterior eyes-closed alpha ratios {'Pz': 1.12, 'P3': 1.48} -> attention uses ['P3']
+ICA: blink proxy = mean of ['Fp2'] (<4Hz), component correlations [-0.975, 0.077, -0.198, -0.04, 0.01, 0.008, 0.01, 0.02, -0.035, -0.025], flagged [np.int64(0)] (|corr| > 0.5) as blink-related.
+FAA SKIPPED: No usable FAA pair among [('F3', 'F4'), ('F7', 'F8'), ('Fp1', 'Fp2')] (bad: ['C4', 'F3', 'F8', 'Fp1', 'O1', 'O2', 'P4', 'Pz']). Channels available: ['Fp1', 'Fp2', 'F7', 'F3', 'Fz', 'F4', 'F8', 'T3', 'C3', 'Cz', 'C4', 'T4', 'T5', 'P3', 'Pz', 'P4', 'T6', 'O1', 'O2', 'AUX20', 'AUX21', 'AUX22', 'AUX23', 'AUX24', 'AUX25', 'AUX26']
+p02/ad07: 4 scenes, timing = frame_log, on screen 15.08 s (file 15.00 s)
+p02/ad06: 7 scenes, timing = frame_log, on screen 30.05 s (file 30.03 s)
+p02/ad07 (viewing 2): 4 scenes, timing = frame_log
+p02/ad06 (viewing 2): 7 scenes, timing = frame_log
+p02/ad07: reliability -> attention: brand no clear difference, alertness: brand no clear difference, effort: brand no clear difference
+p02/ad06: reliability -> attention: brand confirmed for this viewer, alertness: brand no clear difference, effort: brand no clear difference
+database updated for p02 -> C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\neuro.db

@@ -1,0 +1,600 @@
+{
+ "video": "ad08.mp4",
+ "fps": 25.0,
+ "n_frames": 3424,
+ "duration_s": 136.96,
+ "frame_size": [
+  1920,
+  1080
+ ],
+ "time_convention": "time_s = frame / fps = start of that frame; candidate frame = first frame of the new shot",
+ "detector": {
+  "version": 1,
+  "small_size": [
+   160,
+   90
+  ],
+  "hist_bins": [
+   32,
+   16
+  ],
+  "neigh_frames": 8,
+  "cut_ratio": 2.5,
+  "cut_min_score": 0.2,
+  "cut_abs_score": 0.55,
+  "strong_ratio": 4.0,
+  "strong_score": 0.35,
+  "gradual_half": 6,
+  "gradual_min": 0.45,
+  "black_level": 0.06,
+  "min_gap_frames": 3
+ },
+ "n_candidates": 56,
+ "candidates": [
+  {
+   "frame": 1,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.553,
+   "ratio": 1.81,
+   "hist": 0.105,
+   "edge": 1.0,
+   "time_s": 0.04
+  },
+  {
+   "frame": 11,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.319,
+   "ratio": 5.55,
+   "hist": 0.198,
+   "edge": 0.44,
+   "time_s": 0.44
+  },
+  {
+   "frame": 75,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.316,
+   "ratio": 9.44,
+   "hist": 0.348,
+   "edge": 0.283,
+   "time_s": 3.0
+  },
+  {
+   "frame": 100,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.404,
+   "ratio": 19.33,
+   "hist": 0.612,
+   "edge": 0.195,
+   "time_s": 4.0
+  },
+  {
+   "frame": 117,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.389,
+   "ratio": 17.75,
+   "hist": 0.567,
+   "edge": 0.211,
+   "time_s": 4.68
+  },
+  {
+   "frame": 145,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.522,
+   "ratio": 10.61,
+   "hist": 0.634,
+   "edge": 0.41,
+   "time_s": 5.8
+  },
+  {
+   "frame": 191,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.499,
+   "ratio": 9.32,
+   "hist": 0.538,
+   "edge": 0.46,
+   "time_s": 7.64
+  },
+  {
+   "frame": 218,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.555,
+   "ratio": 9.42,
+   "hist": 0.599,
+   "edge": 0.511,
+   "time_s": 8.72
+  },
+  {
+   "frame": 257,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.282,
+   "ratio": 5.05,
+   "hist": 0.407,
+   "edge": 0.158,
+   "time_s": 10.28
+  },
+  {
+   "frame": 288,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.426,
+   "ratio": 7.2,
+   "hist": 0.495,
+   "edge": 0.356,
+   "time_s": 11.52
+  },
+  {
+   "frame": 323,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.459,
+   "ratio": 7.51,
+   "hist": 0.582,
+   "edge": 0.335,
+   "time_s": 12.92
+  },
+  {
+   "frame": 353,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.448,
+   "ratio": 7.48,
+   "hist": 0.506,
+   "edge": 0.39,
+   "time_s": 14.12
+  },
+  {
+   "frame": 384,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.468,
+   "ratio": 8.58,
+   "hist": 0.482,
+   "edge": 0.453,
+   "time_s": 15.36
+  },
+  {
+   "frame": 418,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.471,
+   "ratio": 12.15,
+   "hist": 0.652,
+   "edge": 0.29,
+   "time_s": 16.72
+  },
+  {
+   "frame": 503,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.557,
+   "ratio": 10.13,
+   "hist": 0.521,
+   "edge": 0.594,
+   "time_s": 20.12
+  },
+  {
+   "frame": 585,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.999,
+   "ratio": 17.54,
+   "hist": 0.998,
+   "edge": 1.0,
+   "time_s": 23.4
+  },
+  {
+   "frame": 591,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.527,
+   "ratio": 8.24,
+   "hist": 0.055,
+   "edge": 1.0,
+   "time_s": 23.64
+  },
+  {
+   "frame": 599,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.529,
+   "ratio": 2.51,
+   "hist": 0.236,
+   "edge": 0.822,
+   "time_s": 23.96
+  },
+  {
+   "frame": 625,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.871,
+   "ratio": 6.15,
+   "hist": 0.803,
+   "edge": 0.94,
+   "time_s": 25.0
+  },
+  {
+   "frame": 708,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.883,
+   "ratio": 10.26,
+   "hist": 0.977,
+   "edge": 0.79,
+   "time_s": 28.32
+  },
+  {
+   "frame": 1101,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.263,
+   "ratio": 5.25,
+   "hist": 0.27,
+   "edge": 0.256,
+   "time_s": 44.04
+  },
+  {
+   "frame": 1133,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.332,
+   "ratio": 5.99,
+   "hist": 0.289,
+   "edge": 0.375,
+   "time_s": 45.32
+  },
+  {
+   "frame": 1255,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.355,
+   "ratio": 10.92,
+   "hist": 0.285,
+   "edge": 0.424,
+   "time_s": 50.2
+  },
+  {
+   "frame": 1290,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.341,
+   "ratio": 7.15,
+   "hist": 0.328,
+   "edge": 0.354,
+   "time_s": 51.6
+  },
+  {
+   "frame": 1353,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.247,
+   "ratio": 5.93,
+   "hist": 0.292,
+   "edge": 0.202,
+   "time_s": 54.12
+  },
+  {
+   "frame": 1468,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.225,
+   "ratio": 4.56,
+   "hist": 0.242,
+   "edge": 0.208,
+   "time_s": 58.72
+  },
+  {
+   "frame": 1502,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.204,
+   "ratio": 3.92,
+   "hist": 0.221,
+   "edge": 0.186,
+   "time_s": 60.08
+  },
+  {
+   "frame": 1527,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.208,
+   "ratio": 4.75,
+   "hist": 0.22,
+   "edge": 0.196,
+   "time_s": 61.08
+  },
+  {
+   "frame": 1559,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.205,
+   "ratio": 4.96,
+   "hist": 0.218,
+   "edge": 0.192,
+   "time_s": 62.36
+  },
+  {
+   "frame": 1609,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.25,
+   "ratio": 4.86,
+   "hist": 0.258,
+   "edge": 0.241,
+   "time_s": 64.36
+  },
+  {
+   "frame": 1706,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.439,
+   "ratio": 7.31,
+   "hist": 0.49,
+   "edge": 0.388,
+   "time_s": 68.24
+  },
+  {
+   "frame": 1744,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.301,
+   "ratio": 7.12,
+   "hist": 0.426,
+   "edge": 0.177,
+   "time_s": 69.76
+  },
+  {
+   "frame": 1797,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.413,
+   "ratio": 6.22,
+   "hist": 0.458,
+   "edge": 0.369,
+   "time_s": 71.88
+  },
+  {
+   "frame": 1848,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.433,
+   "ratio": 7.36,
+   "hist": 0.567,
+   "edge": 0.298,
+   "time_s": 73.92
+  },
+  {
+   "frame": 1896,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.369,
+   "ratio": 6.78,
+   "hist": 0.369,
+   "edge": 0.368,
+   "time_s": 75.84
+  },
+  {
+   "frame": 2319,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.674,
+   "ratio": 13.84,
+   "hist": 0.746,
+   "edge": 0.601,
+   "time_s": 92.76
+  },
+  {
+   "frame": 2601,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.919,
+   "ratio": 7.55,
+   "hist": 0.863,
+   "edge": 0.974,
+   "time_s": 104.04
+  },
+  {
+   "frame": 2708,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.356,
+   "ratio": 9.53,
+   "hist": 0.165,
+   "edge": 0.546,
+   "time_s": 108.32
+  },
+  {
+   "frame": 2711,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.366,
+   "ratio": 9.81,
+   "hist": 0.183,
+   "edge": 0.55,
+   "time_s": 108.44
+  },
+  {
+   "frame": 2729,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.409,
+   "ratio": 19.94,
+   "hist": 0.195,
+   "edge": 0.622,
+   "time_s": 109.16
+  },
+  {
+   "frame": 2732,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.361,
+   "ratio": 16.09,
+   "hist": 0.092,
+   "edge": 0.63,
+   "time_s": 109.28
+  },
+  {
+   "frame": 2745,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.246,
+   "ratio": 3.36,
+   "hist": 0.382,
+   "edge": 0.11,
+   "time_s": 109.8
+  },
+  {
+   "frame": 2847,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.476,
+   "ratio": 23.07,
+   "hist": 0.446,
+   "edge": 0.507,
+   "time_s": 113.88
+  },
+  {
+   "frame": 2870,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.53,
+   "span": [
+    2864,
+    2876
+   ],
+   "time_s": 114.8,
+   "span_s": [
+    114.56,
+    115.04
+   ]
+  },
+  {
+   "frame": 2962,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.524,
+   "ratio": 12.37,
+   "hist": 0.41,
+   "edge": 0.637,
+   "time_s": 118.48
+  },
+  {
+   "frame": 3013,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.793,
+   "ratio": 18.67,
+   "hist": 0.872,
+   "edge": 0.715,
+   "time_s": 120.52
+  },
+  {
+   "frame": 3051,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.306,
+   "ratio": 5.59,
+   "hist": 0.374,
+   "edge": 0.239,
+   "time_s": 122.04
+  },
+  {
+   "frame": 3082,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.636,
+   "ratio": 10.87,
+   "hist": 0.64,
+   "edge": 0.632,
+   "time_s": 123.28
+  },
+  {
+   "frame": 3104,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.538,
+   "ratio": 8.57,
+   "hist": 0.491,
+   "edge": 0.586,
+   "time_s": 124.16
+  },
+  {
+   "frame": 3129,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.389,
+   "ratio": 6.48,
+   "hist": 0.421,
+   "edge": 0.356,
+   "time_s": 125.16
+  },
+  {
+   "frame": 3146,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.353,
+   "ratio": 7.74,
+   "hist": 0.438,
+   "edge": 0.268,
+   "time_s": 125.84
+  },
+  {
+   "frame": 3159,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.418,
+   "ratio": 9.98,
+   "hist": 0.508,
+   "edge": 0.327,
+   "time_s": 126.36
+  },
+  {
+   "frame": 3173,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.567,
+   "ratio": 11.49,
+   "hist": 0.788,
+   "edge": 0.346,
+   "time_s": 126.92
+  },
+  {
+   "frame": 3289,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.999,
+   "ratio": 5.86,
+   "hist": 0.999,
+   "edge": 1.0,
+   "time_s": 131.56
+  },
+  {
+   "frame": 3292,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.657,
+   "ratio": 2.25,
+   "hist": 0.315,
+   "edge": 1.0,
+   "time_s": 131.68
+  },
+  {
+   "frame": 3318,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.885,
+   "ratio": 6.41,
+   "hist": 0.825,
+   "edge": 0.944,
+   "time_s": 132.72
+  }
+ ]
+}

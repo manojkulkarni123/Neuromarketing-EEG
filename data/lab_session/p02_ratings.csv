@@ -1,0 +1,5 @@
+order,ad,viewing,duration_s,liking,liking_rt_s,purchase_intent,purchase_intent_rt_s,seen_before,seen_before_rt_s
+1,ad07.mp4,1,15.113,6,5.931,7,4.825,0,3.791
+2,ad06.mp4,1,30.045,8,5.262,5,3.715,1,2.664
+3,ad07.mp4,2,15.01,,,,,,
+4,ad06.mp4,2,30.034,,,,,,

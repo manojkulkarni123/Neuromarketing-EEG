@@ -1,0 +1,9 @@
+order,ad,viewing,duration_s,liking,liking_rt_s,purchase_intent,purchase_intent_rt_s,seen_before,seen_before_rt_s
+1,ad08.mp4,1,137.08,8,5.94,3,6.519,0,4.148
+2,ad07.mp4,1,15.015,9,3.526,9,3.679,0,1.442
+3,ad09.mp4,1,72.313,9,3.088,9,3.65,0,2.256
+4,ad06.mp4,1,30.035,9,3.207,1,2.007,0,1.512
+5,ad09.mp4,2,72.308,,,,,,
+6,ad06.mp4,2,30.045,,,,,,
+7,ad07.mp4,2,15.014,,,,,,
+8,ad08.mp4,2,137.039,,,,,,

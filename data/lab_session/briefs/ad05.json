@@ -1,0 +1,89 @@
+{
+ "answer": "What the ad is:\nGoogle Search, 52.02 s: a love story told through searches, from studying abroad in France to cafés, romance, jobs, church, and crib assembly.\nScenes are still draft, not human-reviewed.\n\nWhat held attention:\nThe strongest clean attention moment was Arriving in Paris and finding a café [t=7.54]: attention +67.5%, 11.0 points above the ad’s typical scene.\nThe screen showed search results and café/map listings; “Hello”/“Bonjour” and page changes may have helped, but that is a hypothesis.\n\nWhere attention dipped:\nA new family moment [t=42.78] had attention +9.0%, 47.5 points below the ad’s typical scene, but it was within rest range, so the data cannot tell it apart from ordinary resting wobble.\nRelationship turns serious [t=28.73] was attention +47.7%, 8.8 points below the ad’s typical scene, though still above rest.\n\nThe brand moment:\nGoogle Search is visible almost throughout, from product/interface [t=0.03] to the final “Search on.” end card [t=48.15].\nThe end card had attention +59.5%, 3.0 points above the ad’s typical scene; effort -1.2 dB was within rest range.\n\nRatings vs brain:\nThe one viewer rated liking 7.0 and purchase intent 8.0.\nBrain data shows whole-ad attention +36.14%, alertness -13.52%, effort -2.02 dB, and wanting 0.3; wanting is weak evidence.\n\nWhat we would change (hypotheses):\nProtect the café/search-results style moments: they seem to carry visual attention.\nConsider making the emotional crib/search transition [t=42.78] less quiet or more visually active, because the attention drop may reflect the near-silence or sparse screen.\nRomantic research and French culture [t=19.89] had effort -3.9 dB, 2.7 points below the ad’s typical scene and below rest, so simplify or sharpen that middle stretch.\n\nHow sure we are:\nVery unsure: this rests on 1 viewer with EEG, so everything is a hypothesis.\nAlso, scenes are draft, and early scenes 0 and 1 were too noisy to judge.\n\nTo settle this:\nCompare the current cut against a version with a stronger final-family transition, measuring attention and effort in about 30-40 viewers for a reliable group result, per van Diepen et al. 2025.",
+ "actions": [],
+ "tool_calls": [
+  {
+   "tool": "get_ad_overview",
+   "args": {
+    "ad": "ad05"
+   },
+   "result_chars": 2119
+  },
+  {
+   "tool": "get_scenes",
+   "args": {
+    "ad": "ad05",
+    "session": null
+   },
+   "result_chars": 6945
+  },
+  {
+   "tool": "get_brand_moments",
+   "args": {
+    "ad": "ad05",
+    "session": null
+   },
+   "result_chars": 4099
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad05",
+    "measure": "attention",
+    "session": null
+   },
+   "result_chars": 1084
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad05",
+    "measure": "effort",
+    "session": null
+   },
+   "result_chars": 1116
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad05",
+    "start_s": 7.54,
+    "end_s": 12.04,
+    "n": 2
+   },
+   "result_chars": 36
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad05",
+    "start_s": 42.78,
+    "end_s": 48.15,
+    "n": 2
+   },
+   "result_chars": 37
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad05",
+    "start_s": 48.15,
+    "end_s": 52.02,
+    "n": 1
+   },
+   "result_chars": 31
+  }
+ ],
+ "unverified_numbers": [],
+ "model": "gpt-5.5",
+ "seconds": 15.1,
+ "ad": "ad05",
+ "created": "2026-11-13T13:46:32",
+ "stamp": {
+  "sessions": [
+   "p01"
+  ],
+  "scenes_status": "draft",
+  "db_built": "2026-11-13T13:44:36"
+ }
+}

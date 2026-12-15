@@ -707,6 +707,13 @@ $("askForm").addEventListener("submit", e => { e.preventDefault(); askQ($("q").v
 (async () => {
   if (AD) return loadAd(AD);
   const j = await getJ("/api/analysis/ad01");
+  if (!(j.all_ads || []).length) {     // fresh install: say what to do instead of an empty player
+    document.querySelectorAll(".pagehead select, .pagehead .btn").forEach(b => b.classList.add("hidden"));
+    document.querySelector(".page").innerHTML = `<section class="card"><div class="empty"><b>No results yet.</b><br>
+      Add an ad and let the AI find its scenes, then record a viewer and click <i>Analyse &amp; view results</i>.<br><br>
+      <a class="btn primary" href="/ads">Go to ads</a> <a class="btn" href="/record">Record a viewer</a></div></section>`;
+    return;
+  }
   const withData = (j.all_ads || []).filter(a => a.n > 0);
   loadAd((withData.find(a => a.n > 1) || withData[0] || (j.all_ads || [{ ad: "ad01" }])[0]).ad);
 })();

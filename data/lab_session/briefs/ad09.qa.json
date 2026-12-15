@@ -1,0 +1,66 @@
+{
+ "stamp": {
+  "sessions": [
+   "p04"
+  ],
+  "scenes_status": "draft",
+  "db_built": "2026-11-13T19:38:15"
+ },
+ "qa": {
+  "How did the adidas brand moment land?": {
+   "answer": "For the one viewer we have, the adidas brand moment was more “present” than “powerful.” The slogan scene at [t=56.83] (“IMPOSSIBLE IS NOTHING”) had attention 58.1% and alertness 12.3%, both within the normal rest range, and the end card at [t=68.17] was also within rest range on all four measures. On the brand-moment reliability test, the brand-on-screen windows showed no clear difference from the rest of the ad for attention, alertness, or effort in viewing 1, and the end-card pattern did not repeat for attention, alertness, or effort. So: it landed cleanly as a brand cue, but not as a strong EEG standout; that’s a hypothesis, not a firm finding, with 1 viewer.",
+   "tool_calls": [
+    {
+     "tool": "get_scenes",
+     "args": {
+      "ad": "ad09",
+      "session": null
+     },
+     "result_chars": 7702
+    },
+    {
+     "tool": "get_ad_overview",
+     "args": {
+      "ad": "ad09"
+     },
+     "result_chars": 2363
+    },
+    {
+     "tool": "get_brand_moments",
+     "args": {
+      "ad": "ad09",
+      "session": null
+     },
+     "result_chars": 1432
+    },
+    {
+     "tool": "get_reliability",
+     "args": {
+      "ad": "ad09",
+      "session": null
+     },
+     "result_chars": 5171
+    },
+    {
+     "tool": "seek_video",
+     "args": {
+      "ad": "ad09",
+      "t": 57
+     },
+     "result_chars": 12
+    }
+   ],
+   "actions": [
+    {
+     "seek": {
+      "ad": "ad09",
+      "t": 57.0
+     }
+    }
+   ],
+   "unverified_numbers": [],
+   "seconds": 10.6,
+   "model": "gpt-5.4-mini"
+  }
+ }
+}

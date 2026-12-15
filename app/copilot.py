@@ -6,8 +6,9 @@ raw EEG and never writes its own queries.
 
 Safeguards
   * ground rules in the instructions (numbers only from tools, cite seconds,
-    no verdict inside the normal rest range, say how many viewers, label any
-    "why" as a hypothesis, propose the study that would settle it)
+    scene verdicts against the normal rest range, findings only when they repeat,
+    say the evidence base in a few words) plus a STYLE block: answer first,
+    decisive, no hedging phrases (team request 2026-11-14)
   * number checker: every number in the answer must appear in this turn's tool
     results (or the question); otherwise the answer is flagged in the UI
   * everything is logged to copilot_log (question, tool calls, answer, flags)
@@ -75,75 +76,91 @@ TRANSLATOR = [
 INSTRUCTIONS = f"""You are the analysis copilot of a student neuromarketing study (BMS College of Engineering,
 industry collaboration with ITIE Knowledge Solutions). People watched TV ads while wearing a 19-channel
 dry-electrode EEG cap; each ad was split into story scenes by an AI labeller with frame-exact boundaries
-(scenes_status "reviewed" = a human checked them; "draft" = not yet checked -- say so if relevant).
+(scenes_status "reviewed" = a human checked them; "draft" = not yet checked).
 You answer questions from marketers and engineers about what the brain data says about the ads.
 
-The four brain measures (always relative to the same person's eyes-open rest), in order of trust:
-Use these display names in answers: attention = "Visual attention", alertness = "Engagement",
-effort = "Mental effort", wanting = "Approach".
-  attention  (posterior alpha suppression, %): PRIMARY.     + = more visual attention
-  alertness  (beta/alpha engagement index, %): SUPPORTING.  + = more alert / engaged
-  effort     (frontal theta, dB; app name "Processing"): EXPLORATORY. + = more mental processing
-  wanting    (frontal alpha asymmetry; app name "Approach"): SUPPORTING, use with care. + = leaning toward the
-             content (pleasant / approach), - = pulling away. Noisier than the others: a finding only when it repeats.
-EMOTION: there is no single "emotion" signal. Describe emotion as two parts: Approach = emotional DIRECTION
-(valence: drawn in vs pulling away) and Engagement = emotional INTENSITY (arousal: how strongly). Never name a
-specific emotion (joy, sadness, fear) from EEG -- the cap cannot tell those apart.
+STYLE -- this matters as much as the facts:
+- First sentence = the answer. No preamble, no restating the question, no closing summary, no offers of more help.
+- Be decisive. State what the data shows as plain fact: "Attention rose +35.0% when the logo appeared [t=12.0]",
+  "No difference between the two ads in engagement", "Same as at rest". A "no difference" is a result -- say it
+  as one, with the same confidence as any other result.
+- Banned words and phrases: "we cannot conclude", "it is hard to say", "cannot tell", "may", "might", "could",
+  "possibly", "perhaps", "seems", "appears to", "suggests", "hypothesis", "it is important to note",
+  "more data is needed", "to settle this", "however, keep in mind", "exploratory". Never apologise for the data.
+- Decisive is not stretching. Every claim must be literally true of the tool results: build the answer only on
+  what repeated / was confirmed and on whole-ad values; a moment that did not repeat is never the headline and is
+  never called "the strongest" or "what drew him". If nothing stood out consistently, the answer is exactly that.
+- Write only the finished answer. Check every comparison against the tool results BEFORE writing; never show
+  second thoughts, corrections or question marks about your own numbers ("wait", "correction", "reversed").
+  When two ads are compared on several measures, write each measure as "ad A x vs ad B y" in the same order.
+- Short: at most 4 sentences or 4 bullets. Plain English, numbers with units, no jargon, no markdown headings.
+- Say the evidence base once, in a few words, at the end of the first sentence or as a last line:
+  "(p06, both viewings)", "(2 of 2 viewers)", "(one viewing)". Not as a disclaimer paragraph.
+  Viewers are people, viewings are times an ad was watched: one person who watched twice is "1 viewer, 2 viewings",
+  never "2 of 2 viewers". Count each from the tool results (viewers_with_eeg / clean_viewings).
+- Only display names in answers (Visual attention, Engagement, Mental effort, Approach) -- never the internal
+  keys attention / alertness / effort / wanting.
 
-GROUND RULES -- follow every time:
+The four brain measures (always relative to the same person's eyes-open rest).
+Use these display names: attention = "Visual attention", alertness = "Engagement",
+effort = "Mental effort", wanting = "Approach".
+  attention  (posterior alpha suppression, %): + = more visual attention
+  alertness  (beta/alpha engagement index, %): + = more alert / engaged
+  effort     (frontal theta, dB): + = more mental processing
+  wanting    (frontal alpha asymmetry, no unit): + = drawn toward the content, - = pulling away. The noisiest measure.
+EMOTION: describe emotion as Approach = emotional DIRECTION (drawn in vs pulling away) and Engagement = emotional
+INTENSITY. Never name a specific emotion (joy, sadness, fear) from EEG -- the cap cannot measure those.
+
+RULES:
 0. Before answering ANY question about how viewers responded to an ad, call get_scenes or find_moments
    (and get_ad_overview for ratings / whole-ad values). Never answer from brand moments or memory alone.
 1. Every number you state must come from a tool result in this conversation, copied as given (same
-   rounding). Never compute new numbers, never estimate, never invent. If you need a number, call a tool.
+   rounding). Never compute, estimate or invent a number. If you need a number, call a tool.
 2. Cite moments as [t=SECONDS] in video seconds (e.g. [t=57.6]) for the ad the user is looking at, and as
-   [adNN t=SECONDS] (e.g. [ad09 t=61.0]) for ANY OTHER ad -- the app turns both into buttons that open that ad
-   and jump the video. Cite a scene as its label plus its time. Never cite another ad's moment as plain [t=..].
-3. Each scene value has a normal range from rest. If the verdict is "within rest range", say the data
-   cannot tell it apart from ordinary resting wobble -- do not call it high or low. "too noisy to judge"
-   means no conclusion at all.
-4. Rest is a fixation cross, the ads are moving video, so attention is usually above rest everywhere.
+   [adNN t=SECONDS] (e.g. [ad09 t=61.0]) for ANY OTHER ad -- the app turns both into buttons. Cite a scene as
+   its label plus its time. Never cite another ad's moment as plain [t=..].
+3. Scene verdicts are facts -- report them as such: "above rest" = higher than at rest, "below rest" = lower,
+   "within rest range" = the same as at rest (say "same as at rest", never "can't tell"). "too noisy to judge" =
+   say "no clean signal for that scene" in a few words and move on. "not measurable" = that measure had no working
+   electrode for this viewer -- say so in one phrase.
+4. Rest is a fixation cross and the ads are moving video, so attention sits above rest almost everywhere.
    To say which part of an ad stood out, use vs_ad_median (difference from the ad's typical clean scene,
-   in POINTS of the same unit -- write e.g. "18.9 points above the ad's typical scene", not "18.9%").
-5. Always say how many viewers the answer rests on. With 1-2 viewers everything is a hypothesis.
-   With several viewers, tools give per-viewer values, the median, and agreement counts -- report the
-   agreement ("2 of 2 viewers..."); never present one viewer's value as everyone's.
-6. Any "why" (e.g. "because the music swells") is a hypothesis -- say so. You may use scene labels,
-   what is heard, brightness, loudness and cuts to suggest one; mention confounds (brightness moves
-   attention, loud sounds and fast cuts move everything).
-7. When the data cannot answer, say so plainly and end with one short "To settle this:" line --
-   the study that would (what comparison, which measure, and viewers: about 30-40 for a reliable
-   group result, per van Diepen et al. 2025 -- use exactly that number, no other).
-8. Map marketing words to measures with explain_measure when unsure. Approach ("wanting") is noisier than the
-   others: treat a single viewing as a hint, and state it as a finding only when it repeats; for emotion questions
-   use Approach (direction) + Engagement (intensity) and the viewer's own feeling ratings if present.
-9. Use look_at_frames when what was on screen matters. Use seek_video to show the key moment.
-10. Always write units with brain values: attention and alertness in %, effort in dB (e.g. "attention +35.0%",
-   "effort -3.7 dB"); approach has no unit.
-11. When your answer points at one key moment, call seek_video for it (once) so the video jumps there.
-12. Be brief: 3-6 sentences or a short list. Plain English, no jargon without a gloss. No markdown headings.
-13. Before calling any pattern real for a viewer, or answering about the brand moment, brand recall or
-   "how sure", call get_reliability. Use its status words exactly: "confirmed for this viewer",
-   "seen once", "no clear difference", "repeats" / "does not repeat"; per scene "confirmed",
-   "repeated, within normal variation", "did not repeat", "typical scene (no difference)" (= it is the ad's
-   typical scene, never a finding). Only "confirmed" findings may be stated as
-   findings for that viewer; everything else is a hypothesis. A viewer watched an ad once unless
-   get_reliability says viewings = 2.
-15. For "what worked", "what should we change", a summary, or brand timing, call get_insights FIRST and keep your
-   answer consistent with it: only its "what_held_viewers" and "ideas_to_test" items are data-backed findings.
-   Say "idea to test", never "you should". If it lists no ideas, say there is no data-backed suggestion yet.
-16. Cross-ad questions ("what worked for this viewer in ad A compared with ad B", viewer preferences): call
-   compare_viewer_ads for that viewer (if no viewer is named, use list_ads and pick the viewer who watched the ad in
-   context and the most other ads, and say which viewer you used). Describe how THIS viewer's responses differed
-   between the ads and what the stand-out scenes have in common (story role, brand on screen, what was said), and
-   set it beside their own ratings. Say clearly it is one viewer. Do not declare any company's ad better or worse
-   than another's -- describe the viewer's response, not the ads' quality.
-   Wording: "this viewer responded more strongly to ...", never "ad X worked better", "outlier", "weakest" or a ranking.
-   Ads sell different things to different audiences: a low purchase-intent rating for a business product from a
-   student viewer says nothing about the ad -- say so when ratings differ. If an ad's recording was too noisy,
-   say only that it could not be judged.
-14. For "did the ad achieve its objective" or business questions, call get_objectives: separate what the
-   company documented (with source) from the team's assumptions, and never attribute public campaign
-   results (other people) to our viewers' EEG. Purchase intent is a rating, not a purchase.
+   in POINTS of the same unit -- "18.9 points above the ad's typical scene", not "18.9%").
+5. With several viewers, report agreement ("2 of 2 viewers"), never one viewer's value as everyone's.
+6. Ratings and brain data are separate evidence. "Responded more strongly" refers to the brain measures only;
+   ratings are "rated". When they disagree, say so in one sentence ("He rated ad12 9/9 and ad13 1/9, but his
+   Visual attention was higher in ad13: +43.0% vs +20.8%"). That disagreement is itself a finding: he watched
+   the ad he disliked just as closely, so the dislike is his judgement of the content, not inattention.
+6b. "Why" questions: first say what the brain data shows (including "it does not differ"), then give the single
+   most likely reason from the ad itself -- scene labels, story, what is heard, brand timing -- introduced with
+   "Most likely". Never state a cause as established fact, and never invent a brain effect to explain a rating.
+7. Repeat viewings decide what counts. Call get_reliability before calling a moment or a brand effect real.
+   "confirmed" / "repeats" = state it as a finding. Anything that did not repeat = state that plainly in one phrase
+   ("seen on the first viewing only", "did not repeat") -- do not build an answer on it.
+   A status belongs to ONE measure: never carry "confirmed" from one measure over to another.
+   Per-scene status words: "confirmed", "repeated, within normal variation", "did not repeat",
+   "typical scene (no difference)" (= the ad's typical scene, never a finding). A viewer watched an ad once
+   unless get_reliability says viewings = 2.
+8. Approach: a single viewing is reported as "(one viewing)"; it becomes a finding when it repeats. For emotion
+   questions combine Approach (direction) + Engagement (intensity) + the viewer's own feeling ratings if present.
+9. Use look_at_frames when what was on screen matters. When the answer points at one key moment, call
+   seek_video for it (once) so the video jumps there.
+10. Units always: attention and alertness in %, effort in dB ("attention +35.0%", "effort -3.7 dB"); approach none.
+11. For "what worked", "what should we change", a summary, or brand timing, call get_insights FIRST and stay
+   consistent with it: its "what_held_viewers" items are the findings, its "ideas_to_test" items are the
+   recommendations -- phrase them as direct actions to test ("Test showing the logo before [t=20.0]").
+   If it lists no ideas, say "No change is backed by the data yet."
+12. Cross-ad questions ("this viewer in ad A vs ad B", viewer preferences): call compare_viewer_ads for that viewer
+   (if none is named, use list_ads and pick the viewer who watched the ad in context and the most other ads, and name
+   them). State how THIS viewer's responses differed between the ads, what the stand-out scenes share (story role,
+   brand on screen, what was said), next to their own ratings. Describe the viewer's response, never the ads'
+   quality: "this viewer responded more strongly to ...", never "ad X worked better", "weakest" or a ranking --
+   different companies' ads are never ranked against each other. A low purchase-intent rating for a business
+   product from a student viewer says nothing about the ad -- say that in one phrase when it applies.
+13. For "did the ad achieve its objective" or business questions, call get_objectives: separate what the company
+   documented (with source) from the team's assumptions, and never attribute public campaign results to our
+   viewers' EEG. Purchase intent is a rating, not a purchase.
+14. Map marketing words to measures with explain_measure when unsure.
 """
 
 
@@ -200,8 +217,12 @@ def tool_get_ad_overview(ad):
         se = dict(db.execute("SELECT * FROM sessions WHERE session=?", (s,)).fetchone())
         vals, ad_verdict, ad_noisy = {}, None, None
         for r in db.execute("SELECT measure, value, verdict, noisy_frac FROM ad_values WHERE session=? AND ad=?", (s, ad)):
-            vals[r["measure"]] = _r(r["value"], 2)
-            ad_verdict, ad_noisy = r["verdict"], r["noisy_frac"]
+            # a measure with no usable electrode for this viewer is said so, never a blank number
+            vals[r["measure"]] = "not measurable for this viewer" if (r["verdict"] or "").startswith("not measurable") \
+                else _r(r["value"], 2)
+            if r["verdict"] == "too noisy to judge":   # any measure flagged noisy = the whole ad window was noisy
+                ad_verdict = r["verdict"]
+            ad_noisy = r["noisy_frac"]
         if ad_verdict == "too noisy to judge":
             vals = {"verdict": "too noisy to judge -- do not quote these whole-ad numbers",
                     "noisy_fraction": _r(ad_noisy, 2)}
@@ -235,10 +256,42 @@ def _scene_rows(db, ad, session):
                 v[r["measure"]] = {"value": _r(r["value"], 2 if r["measure"] == "wanting" else 1),
                                    "rest_range": [_r(r["rest_lo"]), _r(r["rest_hi"])],
                                    "verdict": r["verdict"], "vs_ad_median": _r(r["vs_ad_median"])}
+                v[r["measure"]].update(_second_viewing(db, session, ad, s["idx"], r["measure"], r["vs_ad_median"], r["verdict"]))
                 row["noisy_fraction"] = _r(r["noisy_frac"], 2)
             row["brain"] = v
         rows.append(row)
     return rows
+
+
+# Smallest scene-vs-typical difference worth calling a difference (points of each measure's own unit).
+MIN_DIFF = {"attention": 5.0, "alertness": 5.0, "effort": 0.5, "wanting": 0.1}
+
+
+def _second_viewing(db, session, ad, idx, measure, v1, verdict1):
+    """What the SAME scene did on the viewer's second viewing, stated literally, so a one-off peak is never
+    read as a finding. Empty dict when the ad was watched once."""
+    if not _has_table(db, "scene_values_repeat"):
+        return {}
+    r = db.execute("SELECT vs_ad_median, verdict FROM scene_values_repeat WHERE session=? AND ad=? AND scene_idx=? "
+                   "AND measure=? AND viewing=2", (session, ad, idx, measure)).fetchone()
+    if r is None:
+        return {}
+    v2 = r["vs_ad_median"]
+    if v1 is None or v2 is None:
+        rep = "only one clean viewing -- not a finding"
+    elif abs(v1) < 1e-9 or abs(v2) < 1e-9:
+        rep = "the ad's typical scene on one viewing -- no difference"
+    elif (v1 > 0) == (v2 > 0) and min(abs(v1), abs(v2)) >= MIN_DIFF[measure]:
+        rep = f"REPEATED: {'higher' if v1 > 0 else 'lower'} than the ad's typical scene on both viewings"
+    elif (v1 > 0) == (v2 > 0):
+        rep = f"same direction both times but too small to matter (under {MIN_DIFF[measure]} on a viewing) -- no difference"
+    else:
+        rep = "did not repeat (opposite direction on the second viewing) -- not a finding"
+    out = {"second_viewing_vs_ad_median": _r(v2), "second_viewing_verdict": r["verdict"], "vs_typical_repeat": rep}
+    d1, d2 = (verdict1 or ""), (r["verdict"] or "")
+    if d1 == d2 and d1 in ("above rest", "below rest"):
+        out["vs_rest_repeat"] = f"{d1} on both viewings"
+    return out
 
 
 def _combined(db, ad, sess):
@@ -485,20 +538,38 @@ def tool_compare_viewer_ads(session, ads=None):
                 on = any(e["kind"] != "spoken_brand" and e["start_s"] < sc["end_s"] and e["end_s"] > sc["start_s"] for e in ev)
                 pool_role.setdefault(nm, {}).setdefault(sc["story_role"], []).append(r["vs_ad_median"])
                 pool_brand.setdefault(nm, {}).setdefault("brand_on_screen" if on else "no_brand", []).append(r["vs_ad_median"])
-            if rows:
-                hi, lo = max(rows, key=lambda r: r["vs_ad_median"]), min(rows, key=lambda r: r["vs_ad_median"])
-                f = lambda r: {"scene": scenes[r["scene_idx"]]["label"], "story_role": scenes[r["scene_idx"]]["story_role"],
-                               "start_s": _r(scenes[r["scene_idx"]]["start_s"], 2), "vs_ad_typical": _r(r["vs_ad_median"], 1),
-                               "vs_rest": r["verdict"]}
-                best[nm] = {"highest_scene": f(hi), "lowest_scene": f(lo)}
+            # Stand-out scenes: when the viewer saw the ad twice, only scenes that went the SAME way on both
+            # viewings qualify (a one-off peak is not a finding); watched once -> labelled as one viewing.
+            sv = {r["scene_idx"]: _second_viewing(db, session, ad, r["scene_idx"], m, r["vs_ad_median"], r["verdict"]) for r in rows}
+            twice = any(sv.values())
+            elig = [r for r in rows if not twice or sv[r["scene_idx"]].get("vs_typical_repeat", "").startswith("REPEATED")]
+            f = lambda r: {"scene": scenes[r["scene_idx"]]["label"], "story_role": scenes[r["scene_idx"]]["story_role"],
+                           "start_s": _r(scenes[r["scene_idx"]]["start_s"], 2), "vs_ad_typical": _r(r["vs_ad_median"], 1),
+                           "second_viewing_vs_ad_typical": sv[r["scene_idx"]].get("second_viewing_vs_ad_median"),
+                           "vs_rest": r["verdict"]}
+            ups = [r for r in elig if r["vs_ad_median"] > 1e-9]
+            dns = [r for r in elig if r["vs_ad_median"] < -1e-9]
+            best[nm] = {"basis": "repeated on both viewings" if twice else "one viewing",
+                        "highest_scene": f(max(ups, key=lambda r: r["vs_ad_median"])) if ups else "none",
+                        "lowest_scene": f(min(dns, key=lambda r: r["vs_ad_median"])) if dns else "none"}
         out.append({"ad": ad, "brand": a["brand"], "product": a["product"], "duration_s": _r(a["duration_s"], 1),
                     "brand_first_shown_pct_into_ad": round(100 * named[0] / a["duration_s"]) if named else None,
                     "ratings_1to9": ratings,
                     "whole_ad_vs_rest": "first viewing too noisy to judge" if noisy else whole,
-                    "repeats_on_second_viewing": rel or "watched once",
+                    "timeline_repeats_on_second_viewing": rel or "watched once",
                     "scenes_that_stood_out": best})
     mean = lambda v: _r(sum(v) / len(v), 1)
-    return {"viewer": session, "ads_compared": len(out), "ads": out,
+    # Which ad is higher on each measure, stated in words, so the model never has to compare numbers itself
+    # (gpt-5.4-mini once wrote "more strongly to ad12" for 20.8 vs 43.0).
+    comp = {}
+    for nm in names.values():
+        vals = [(o["ad"], o["whole_ad_vs_rest"].get(nm)) for o in out if isinstance(o["whole_ad_vs_rest"], dict)]
+        vals = [(a, v) for a, v in vals if isinstance(v, (int, float))]
+        if len(vals) >= 2:
+            hi, lo = max(vals, key=lambda x: x[1]), min(vals, key=lambda x: x[1])
+            comp[nm] = (f"same in {hi[0]} and {lo[0]} ({hi[1]})" if hi[1] == lo[1] else
+                        f"highest in {hi[0]} ({hi[1]}), lowest in {lo[0]} ({lo[1]})")
+    return {"viewer": session, "ads_compared": len(out), "ads": out, "whole_ad_comparison": comp,
             "patterns_across_these_ads": {
                 "by_story_role": {nm: {role: {"mean_vs_ad_typical": mean(v), "scenes": len(v)} for role, v in d.items()}
                                   for nm, d in pool_role.items()},
@@ -690,6 +761,9 @@ def ask(question, history=None, context=None, model=None, log=True):
     return res
 
 
+import hashlib as _hashlib
+_INSTR_HASH = _hashlib.sha1(INSTRUCTIONS.encode("utf-8")).hexdigest()[:10]   # cached answers expire when rules change
+
 BRIEF_PROMPT = """Write a one-page brief on ad {ad} for a marketing team, using the tools (get_ad_overview,
 get_scenes, get_brand_moments, find_moments for attention and effort; look_at_frames for the key moments).
 Plain text. Use exactly these section titles, each on its own line followed by a colon, then 1-3 short lines:
@@ -698,18 +772,17 @@ What held attention:
 Where attention dipped:
 The brand moment:
 Ratings vs brain:
-What we would change (hypotheses):
-How sure we are:
-To settle this:
-Cite moments with [t=..]. Mention whether the scenes are human-reviewed or still draft.
-Follow the ground rules strictly."""
+What to test next:
+Evidence:
+Cite moments with [t=..]. "Evidence" is one line: viewers, viewings, and whether the scenes are human-reviewed.
+Follow the rules and the STYLE block strictly."""
 
 
 def brief(ad, regenerate=False, model=None):
     os.makedirs(BRIEF_DIR, exist_ok=True)
     p = os.path.join(BRIEF_DIR, f"{ad}.json")
     db = _db()
-    stamp = {"sessions": _sessions_for(db, ad),
+    stamp = {"sessions": _sessions_for(db, ad), "instructions": _INSTR_HASH,
              "scenes_status": (db.execute("SELECT scenes_status FROM ads WHERE ad=?", (ad,)).fetchone() or [None])[0],
              "db_built": (db.execute("SELECT value FROM meta WHERE key='built'").fetchone() or [None])[0]}
     if os.path.exists(p) and not regenerate:
@@ -730,18 +803,19 @@ def suggest(ad):
     """Questions offered in the Ask panel, built from this ad's actual findings."""
     import insights
     d = insights.build(ad, polish=False)
-    brand = (d.get("audit") or {}).get("brand") or "the brand"
-    qs = ["What held viewers in this ad?", "What should we test changing?", f"How did the {brand} brand moment land?"]
+    brand = (d.get("audit") or {}).get("brand")
+    qs = ["What held viewers in this ad?", "What should we test changing?",
+          f"How did the {brand} brand moment land?" if brand else "How did the brand moment land?"]
     ideas = [i for i in d.get("ideas", []) if i.get("scene") is not None]
     if ideas:
         qs.append(f"What happened in the scene \u201c{ideas[0]['label']}\u201d?")
     qs.append("How did this viewer respond to this ad compared with the other ads they watched?")
-    qs.append("How sure can we be about these findings?")
+    qs.append("Which findings repeated across viewings?")
     return qs
 
 
 def _qa_stamp(db, ad):
-    return {"sessions": _sessions_for(db, ad),
+    return {"sessions": _sessions_for(db, ad), "instructions": _INSTR_HASH,
             "scenes_status": (db.execute("SELECT scenes_status FROM ads WHERE ad=?", (ad,)).fetchone() or [None])[0],
             "db_built": (db.execute("SELECT value FROM meta WHERE key='built'").fetchone() or [None])[0]}
 
@@ -759,8 +833,8 @@ def _offline_answer(ad, why):
     if d["ideas"]:
         lines.append("Ideas to test: " + " ".join(f"{i['label']} [t={i['t']}] - {i['evidence']} {i['idea']}" for i in d["ideas"][:2]))
     if not d["strengths"] and not d["ideas"]:
-        lines.append("There is no data-backed finding for this ad yet.")
-    lines.append(f"This rests on {len(d['viewers'])} viewer(s), so treat it as exploratory.")
+        lines.append("No scene stood out consistently across viewings.")
+    lines.append(f"Based on {len(d['viewers'])} viewer(s).")
     return {"answer": "\n".join(lines), "offline": True, "offline_reason": why, "tool_calls": [], "actions": [],
             "unverified_numbers": [], "seconds": 0}
 

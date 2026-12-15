@@ -46,7 +46,9 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
   ok.forEach(v => v.ads.forEach(a => count[a] = (count[a] || 0) + 1));
   const todoLabel = ads.filter(a => !a.scenes_status), todoReview = ads.filter(a => a.scenes_status && a.scenes_status !== "reviewed"), todoAn = views.filter(v => !v.processed && !v.excluded);
   $("nAds").textContent = `${ads.length} videos`; $("nView").textContent = `${ok.length} viewer${ok.length === 1 ? "" : "s"}`; $("nRes").textContent = `${Object.keys(count).length} ads with data`;
-  const nx = todoLabel.length ? [`${todoLabel.length} video${todoLabel.length > 1 ? "s are" : " is"} not analysed yet`, "Let the AI find the scenes and brand moments.", "/ads", "Go to ads"]
+  const nx = !ads.length ? ["Add your first ad", "Upload a video ad; the AI splits it into scenes and finds the brand moments.", "/ads", "Go to ads"]
+    : !views.length ? ["Record your first viewer", "Check the cap contact, then record a viewer watching the ads.", "/record", "Record a viewer"]
+    : todoLabel.length ? [`${todoLabel.length} video${todoLabel.length > 1 ? "s are" : " is"} not analysed yet`, "Let the AI find the scenes and brand moments.", "/ads", "Go to ads"]
     : todoAn.length ? [`${todoAn.length} recording${todoAn.length > 1 ? "s" : ""} waiting to be analysed`, todoAn.map(v => v.session).join(", "), "/record", "Go to record"]
     : todoReview.length ? [`${todoReview.length} ad${todoReview.length > 1 ? "s have" : " has"} scenes that need your review`, todoReview.map(a => a.brand || a.ad).join(", "), `/review?ad=${todoReview[0].ad}`, "Review scenes"]
     : ["Everything is up to date", "Record another viewer, or explore the results.", "/results", "Open results"];

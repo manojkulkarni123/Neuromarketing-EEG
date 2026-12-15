@@ -1,0 +1,60 @@
+{
+ "participant_id": "p06",
+ "config_file": "C:\\Users\\manoj kulkarni\\OneDrive\\Desktop\\Major_Project\\data\\lab_session\\sessions\\p06.config.json",
+ "config": {
+  "participant_id": "p06",
+  "order": "random",
+  "viewings": 2,
+  "baseline": true,
+  "notes": "",
+  "ads": [
+   {
+    "file": "ad12.mp4",
+    "questions": [
+     "liking",
+     "purchase_intent"
+    ]
+   },
+   {
+    "file": "ad13.mp4",
+    "questions": [
+     "liking",
+     "purchase_intent"
+    ]
+   }
+  ],
+  "questions": {
+   "liking": {
+    "id": "liking",
+    "text": "How much did you like this ad?",
+    "type": "scale9",
+    "anchors": "1 = not at all   ...   9 = very much"
+   },
+   "purchase_intent": {
+    "id": "purchase_intent",
+    "text": "How likely would you be to buy this product?",
+    "type": "scale9",
+    "anchors": "1 = very unlikely   ...   9 = very likely"
+   }
+  },
+  "created": "2026-11-14T14:15:35"
+ },
+ "auto_test_mode": false,
+ "baseline": true,
+ "viewings": 2,
+ "order_shown": [
+  "ad12.mp4",
+  "ad13.mp4",
+  "ad12.mp4#2",
+  "ad13.mp4#2"
+ ],
+ "completed_ads": 4,
+ "planned_ads": 4,
+ "started_unix": 1794645949.5161262,
+ "distinct_video_frames_shown": {
+  "ad12.mp4": 718,
+  "ad13.mp4": 718,
+  "ad12.mp4#2": 717,
+  "ad13.mp4#2": 718
+ }
+}

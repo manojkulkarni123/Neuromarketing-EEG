@@ -1,0 +1,896 @@
+{
+ "video": "ad05.mp4",
+ "fps": 29.97,
+ "n_frames": 1559,
+ "duration_s": 52.019,
+ "status": "draft",
+ "created": "2026-11-13T10:44:39",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Google",
+  "product": "Google Search",
+  "summary": "A love story is told entirely through Google searches: a person prepares to study abroad in France, finds caf\u00e9s in Paris, translates a flirtatious phrase, looks up how to impress a French girl, researches gifts and film references, handles a long-distance relationship, finds a job and flight back to Paris, searches for churches, and finally looks up how to assemble a crib. The ad ends with the tagline \u201cSearch on.\u201d",
+  "audio_summary": "Mostly gentle instrumental music with very little spoken audio. A few brief heard words or sound cues occur, including \u201cBonjour,\u201d and the music quiets near the final search before the end card.",
+  "brand_spoken_forms": [
+   "Google"
+  ]
+ },
+ "audio_file": "ad05.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 77,
+   "start_s": 0.0,
+   "end_s": 2.569,
+   "dur_s": 2.569,
+   "label": "Empty search box appears",
+   "description": "A minimalist white Google-style page shows a blue-outlined search field with a cursor ready for typing.",
+   "audio": "Very quiet, no words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -44.3,
+    "loudness_db_max": -25.4,
+    "loud_jumps": [
+     1.367
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "short (2.57 s < 3 s): keep only if it is a real story beat"
+   ],
+   "human_checked": false
+  },
+  {
+   "idx": 1,
+   "start_frame": 77,
+   "end_frame": 226,
+   "start_s": 2.569,
+   "end_s": 7.541,
+   "dur_s": 4.972,
+   "label": "Planning to study abroad in France",
+   "description": "The Google logo appears and the user types \u201cstudy abroad paris france.\u201d Search suggestions appear, then results for study-abroad programs in France are shown.",
+   "audio": "Soft instrumental music begins under the typing and page changes.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -35.8,
+    "loudness_db_max": -25.8,
+    "loud_jumps": [
+     2.617,
+     3.867,
+     5.167
+    ],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 2,
+   "start_frame": 226,
+   "end_frame": 361,
+   "start_s": 7.541,
+   "end_s": 12.045,
+   "dur_s": 4.505,
+   "label": "Arriving in Paris and finding a caf\u00e9",
+   "description": "The user searches \u201ccafes near the louvre.\u201d Results switch to local business listings and a map of Paris near the Louvre.",
+   "audio": "Music continues; a brief voice-like \u201cHello\u201d and then \u201cBonjour\u201d are heard.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -33.4,
+    "loudness_db_max": -22.1,
+    "loud_jumps": [
+     8.917,
+     10.117
+    ],
+    "n_words": 2,
+    "text": "Hello Bonjour"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 3,
+   "start_frame": 361,
+   "end_frame": 596,
+   "start_s": 12.045,
+   "end_s": 19.887,
+   "dur_s": 7.841,
+   "label": "Learning how to flirt",
+   "description": "The user searches to translate \u201ctu es tr\u00e8s mignon,\u201d and the results show the English translation as \u201cYou\u2019re very cute.\u201d The next search asks how to impress a French girl, leading to advice results.",
+   "audio": "Gentle music continues with no clear spoken words.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -27.6,
+    "loudness_db_max": -21.0,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 4,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 4,
+   "start_frame": 596,
+   "end_frame": 861,
+   "start_s": 19.887,
+   "end_s": 28.729,
+   "dur_s": 8.842,
+   "label": "Romantic research and French culture",
+   "description": "The user searches for chocolate shops in Paris, then asks what truffles are. A mistaken or curious search for \u201cwho is truffaut\u201d leads to results about filmmaker Fran\u00e7ois Truffaut.",
+   "audio": "Music remains steady; no dialogue.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -27.1,
+    "loudness_db_max": -20.4,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 8,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 5,
+   "start_frame": 861,
+   "end_frame": 1055,
+   "start_s": 28.729,
+   "end_s": 35.202,
+   "dur_s": 6.473,
+   "label": "Relationship turns serious",
+   "description": "The searches shift to \u201clong distance relationship advice,\u201d then \u201cjobs in paris.\u201d Results show job listings in Paris, suggesting a move.",
+   "audio": "Music continues softly, with no spoken words.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -26.6,
+    "loudness_db_max": -18.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 4,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 6,
+   "start_frame": 1055,
+   "end_frame": 1282,
+   "start_s": 35.202,
+   "end_s": 42.776,
+   "dur_s": 7.574,
+   "label": "Returning to Paris and finding a church",
+   "description": "The user searches \u201cAA120,\u201d showing a flight status result, then searches for churches in Paris. Google Maps displays church listings and a map, with a marker opened for Paroisse Saint L\u00e9on.",
+   "audio": "Music continues; a small musical cue is heard around the church search.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -24.5,
+    "loudness_db_max": -18.4,
+    "loud_jumps": [],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 8,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 7,
+   "start_frame": 1282,
+   "end_frame": 1443,
+   "start_s": 42.776,
+   "end_s": 48.148,
+   "dur_s": 5.372,
+   "label": "A new family moment",
+   "description": "Back on the Google home page, the search field sits blank for a moment. The user then types \u201chow to assemble a crib\u201d and clicks Google Search.",
+   "audio": "Music drops quieter, with a brief near-silence before a louder final musical swell.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -35.6,
+    "loudness_db_max": -17.6,
+    "loud_jumps": [
+     48.017
+    ],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 8,
+   "start_frame": 1443,
+   "end_frame": 1559,
+   "start_s": 48.148,
+   "end_s": 52.019,
+   "dur_s": 3.871,
+   "label": "Tagline end card",
+   "description": "The screen fades to a clean white end card with the centered gray text \u201cSearch on.\u201d",
+   "audio": "Music fades down quietly; no words.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -35.9,
+    "loudness_db_max": -20.5,
+    "loud_jumps": [
+     48.567
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": false
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 1,
+   "end_frame": 1439,
+   "kind": "product",
+   "what": "Google Search interface, search box, suggestions, result pages, and related tools shown throughout the story",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 0.033,
+   "end_s": 48.015
+  },
+  {
+   "start_frame": 78,
+   "end_frame": 155,
+   "kind": "logo",
+   "what": "Large Google logo above the search box",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 2.603,
+   "end_s": 5.172
+  },
+  {
+   "start_frame": 159,
+   "end_frame": 185,
+   "kind": "logo",
+   "what": "Small Google logo on the search results page",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 5.305,
+   "end_s": 6.173
+  },
+  {
+   "start_frame": 229,
+   "end_frame": 300,
+   "kind": "logo",
+   "what": "Large Google logo on the home page during the caf\u00e9 search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 7.641,
+   "end_s": 10.01
+  },
+  {
+   "start_frame": 329,
+   "end_frame": 360,
+   "kind": "product",
+   "what": "Google local search results and map-style caf\u00e9 listings near the Louvre",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 10.978,
+   "end_s": 12.012
+  },
+  {
+   "start_frame": 364,
+   "end_frame": 430,
+   "kind": "logo",
+   "what": "Large Google logo during the translation search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 12.145,
+   "end_s": 14.348
+  },
+  {
+   "start_frame": 434,
+   "end_frame": 460,
+   "kind": "brand_text",
+   "what": "Search result for translate.google.com",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 14.481,
+   "end_s": 15.349
+  },
+  {
+   "start_frame": 494,
+   "end_frame": 534,
+   "kind": "logo",
+   "what": "Large Google logo during the 'impress a French girl' search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 16.483,
+   "end_s": 17.818
+  },
+  {
+   "start_frame": 599,
+   "end_frame": 624,
+   "kind": "logo",
+   "what": "Large Google logo during the chocolate shop search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 19.987,
+   "end_s": 20.821
+  },
+  {
+   "start_frame": 629,
+   "end_frame": 675,
+   "kind": "product",
+   "what": "Google local business results and map for chocolate shops near Paris",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 20.988,
+   "end_s": 22.523
+  },
+  {
+   "start_frame": 679,
+   "end_frame": 725,
+   "kind": "logo",
+   "what": "Large Google logo during the truffle search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 22.656,
+   "end_s": 24.191
+  },
+  {
+   "start_frame": 729,
+   "end_frame": 764,
+   "kind": "product",
+   "what": "Google search results for 'what are truffles'",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 24.324,
+   "end_s": 25.492
+  },
+  {
+   "start_frame": 769,
+   "end_frame": 810,
+   "kind": "logo",
+   "what": "Large Google logo during the Truffaut search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 25.659,
+   "end_s": 27.027
+  },
+  {
+   "start_frame": 864,
+   "end_frame": 1015,
+   "kind": "logo",
+   "what": "Large Google logo during the long-distance relationship and jobs searches",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 28.829,
+   "end_s": 33.867
+  },
+  {
+   "start_frame": 1019,
+   "end_frame": 1054,
+   "kind": "product",
+   "what": "Google search results for jobs in Paris",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 34.001,
+   "end_s": 35.169
+  },
+  {
+   "start_frame": 1058,
+   "end_frame": 1109,
+   "kind": "logo",
+   "what": "Large Google logo during the AA120 flight search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 35.302,
+   "end_s": 37.004
+  },
+  {
+   "start_frame": 1113,
+   "end_frame": 1163,
+   "kind": "product",
+   "what": "Google search result showing AA120 flight status",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 37.137,
+   "end_s": 38.805
+  },
+  {
+   "start_frame": 1168,
+   "end_frame": 1219,
+   "kind": "logo",
+   "what": "Large Google logo during the churches-in-Paris search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 38.972,
+   "end_s": 40.674
+  },
+  {
+   "start_frame": 1223,
+   "end_frame": 1279,
+   "kind": "brand_text",
+   "what": "Google Maps interface and map data text visible while showing churches in Paris",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 40.807,
+   "end_s": 42.676
+  },
+  {
+   "start_frame": 1283,
+   "end_frame": 1439,
+   "kind": "logo",
+   "what": "Large Google logo on the home page during the final crib-assembly search",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 42.809,
+   "end_s": 48.015
+  },
+  {
+   "start_frame": 1443,
+   "end_frame": 1540,
+   "kind": "tagline",
+   "what": "End card text: 'Search on.'",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 48.148,
+   "end_s": 51.385
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 52,
+   "reply": {
+    "brand": "Google",
+    "product": "Google Search",
+    "summary": "A love story is told entirely through Google searches: a person prepares to study abroad in France, finds caf\u00e9s in Paris, translates a flirtatious phrase, looks up how to impress a French girl, researches gifts and film references, handles a long-distance relationship, finds a job and flight back to Paris, searches for churches, and finally looks up how to assemble a crib. The ad ends with the tagline \u201cSearch on.\u201d",
+    "audio_summary": "Mostly gentle instrumental music with very little spoken audio. A few brief heard words or sound cues occur, including \u201cBonjour,\u201d and the music quiets near the final search before the end card.",
+    "brand_spoken_forms": [
+     "Google"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 2.5,
+      "label": "Empty search box appears",
+      "description": "A minimalist white Google-style page shows a blue-outlined search field with a cursor ready for typing.",
+      "audio": "Very quiet, no words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 2.5,
+      "end_s": 7.5,
+      "label": "Planning to study abroad in France",
+      "description": "The Google logo appears and the user types \u201cstudy abroad paris france.\u201d Search suggestions appear, then results for study-abroad programs in France are shown.",
+      "audio": "Soft instrumental music begins under the typing and page changes.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 7.5,
+      "end_s": 12.5,
+      "label": "Arriving in Paris and finding a caf\u00e9",
+      "description": "The user searches \u201ccafes near the louvre.\u201d Results switch to local business listings and a map of Paris near the Louvre.",
+      "audio": "Music continues; a brief voice-like \u201cHello\u201d and then \u201cBonjour\u201d are heard.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 12.5,
+      "end_s": 19.5,
+      "label": "Learning how to flirt",
+      "description": "The user searches to translate \u201ctu es tr\u00e8s mignon,\u201d and the results show the English translation as \u201cYou\u2019re very cute.\u201d The next search asks how to impress a French girl, leading to advice results.",
+      "audio": "Gentle music continues with no clear spoken words.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 19.5,
+      "end_s": 28.5,
+      "label": "Romantic research and French culture",
+      "description": "The user searches for chocolate shops in Paris, then asks what truffles are. A mistaken or curious search for \u201cwho is truffaut\u201d leads to results about filmmaker Fran\u00e7ois Truffaut.",
+      "audio": "Music remains steady; no dialogue.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 28.5,
+      "end_s": 35.5,
+      "label": "Relationship turns serious",
+      "description": "The searches shift to \u201clong distance relationship advice,\u201d then \u201cjobs in paris.\u201d Results show job listings in Paris, suggesting a move.",
+      "audio": "Music continues softly, with no spoken words.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 35.5,
+      "end_s": 42.5,
+      "label": "Returning to Paris and finding a church",
+      "description": "The user searches \u201cAA120,\u201d showing a flight status result, then searches for churches in Paris. Google Maps displays church listings and a map, with a marker opened for Paroisse Saint L\u00e9on.",
+      "audio": "Music continues; a small musical cue is heard around the church search.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 42.5,
+      "end_s": 48.5,
+      "label": "A new family moment",
+      "description": "Back on the Google home page, the search field sits blank for a moment. The user then types \u201chow to assemble a crib\u201d and clicks Google Search.",
+      "audio": "Music drops quieter, with a brief near-silence before a louder final musical swell.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 48.5,
+      "end_s": 52.02,
+      "label": "Tagline end card",
+      "description": "The screen fades to a clean white end card with the centered gray text \u201cSearch on.\u201d",
+      "audio": "Music fades down quietly; no words.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 0,
+      "end_s": 48.5,
+      "kind": "product",
+      "what": "Google Search interface, search box, suggestions, result pages, and related tools shown throughout the story"
+     },
+     {
+      "start_s": 2.8,
+      "end_s": 5.5,
+      "kind": "logo",
+      "what": "Large Google logo above the search box"
+     },
+     {
+      "start_s": 5.5,
+      "end_s": 7.5,
+      "kind": "logo",
+      "what": "Small Google logo on the search results page"
+     },
+     {
+      "start_s": 7.5,
+      "end_s": 9.5,
+      "kind": "logo",
+      "what": "Large Google logo on the home page during the caf\u00e9 search"
+     },
+     {
+      "start_s": 10,
+      "end_s": 12.5,
+      "kind": "product",
+      "what": "Google local search results and map-style caf\u00e9 listings near the Louvre"
+     },
+     {
+      "start_s": 12.5,
+      "end_s": 14.5,
+      "kind": "logo",
+      "what": "Large Google logo during the translation search"
+     },
+     {
+      "start_s": 15,
+      "end_s": 16.5,
+      "kind": "brand_text",
+      "what": "Search result for translate.google.com"
+     },
+     {
+      "start_s": 17,
+      "end_s": 17.8,
+      "kind": "logo",
+      "what": "Large Google logo during the 'impress a French girl' search"
+     },
+     {
+      "start_s": 20,
+      "end_s": 20.8,
+      "kind": "logo",
+      "what": "Large Google logo during the chocolate shop search"
+     },
+     {
+      "start_s": 21,
+      "end_s": 22.5,
+      "kind": "product",
+      "what": "Google local business results and map for chocolate shops near Paris"
+     },
+     {
+      "start_s": 23,
+      "end_s": 24.5,
+      "kind": "logo",
+      "what": "Large Google logo during the truffle search"
+     },
+     {
+      "start_s": 25,
+      "end_s": 25.8,
+      "kind": "product",
+      "what": "Google search results for 'what are truffles'"
+     },
+     {
+      "start_s": 26,
+      "end_s": 27.5,
+      "kind": "logo",
+      "what": "Large Google logo during the Truffaut search"
+     },
+     {
+      "start_s": 29,
+      "end_s": 33.5,
+      "kind": "logo",
+      "what": "Large Google logo during the long-distance relationship and jobs searches"
+     },
+     {
+      "start_s": 34,
+      "end_s": 35.5,
+      "kind": "product",
+      "what": "Google search results for jobs in Paris"
+     },
+     {
+      "start_s": 36,
+      "end_s": 37.5,
+      "kind": "logo",
+      "what": "Large Google logo during the AA120 flight search"
+     },
+     {
+      "start_s": 38,
+      "end_s": 38.8,
+      "kind": "product",
+      "what": "Google search result showing AA120 flight status"
+     },
+     {
+      "start_s": 39,
+      "end_s": 40.5,
+      "kind": "logo",
+      "what": "Large Google logo during the churches-in-Paris search"
+     },
+     {
+      "start_s": 41,
+      "end_s": 42.5,
+      "kind": "brand_text",
+      "what": "Google Maps interface and map data text visible while showing churches in Paris"
+     },
+     {
+      "start_s": 43,
+      "end_s": 48.5,
+      "kind": "logo",
+      "what": "Large Google logo on the home page during the final crib-assembly search"
+     },
+     {
+      "start_s": 49,
+      "end_s": 52.02,
+      "kind": "tagline",
+      "what": "End card text: 'Search on.'"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 6854,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2519,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 9373
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 30,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "The close-up empty search box ends, then the full Google page begins the study-abroad search sequence."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "The study-abroad results are the end of that planning scene; the next frame starts a new caf\u00e9-related search."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "The caf\u00e9/Louvre results end, followed by a new translation search beginning the flirting scene."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "The flirting/impress-a-French-girl results end, followed by a chocolate search starting the romantic/culture research scene."
+     },
+     {
+      "boundary": 5,
+      "option": 0,
+      "reason": "The Truffaut/French culture results end, followed by a long-distance relationship search starting the serious relationship scene."
+     },
+     {
+      "boundary": 6,
+      "option": 1,
+      "reason": "The jobs-in-Paris results close the serious relationship sequence, then a blank Google page begins the return-to-Paris/church sequence."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "The Paris church map result ends, then a new blank Google page begins the family/crib scene."
+     },
+     {
+      "boundary": 8,
+      "option": 0,
+      "reason": "The crib search scene ends and cuts to the 'Search on.' tagline card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 2757,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1655,
+    "output_tokens_details": {
+     "reasoning_tokens": 1380
+    },
+    "total_tokens": 4412
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 776,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 1,
+      "last_frame": 1438
+     },
+     {
+      "event": 1,
+      "first_frame": 78,
+      "last_frame": 154
+     },
+     {
+      "event": 2,
+      "first_frame": 159,
+      "last_frame": 184
+     },
+     {
+      "event": 3,
+      "first_frame": 229,
+      "last_frame": 299
+     },
+     {
+      "event": 4,
+      "first_frame": 329,
+      "last_frame": 359
+     },
+     {
+      "event": 5,
+      "first_frame": 364,
+      "last_frame": 429
+     },
+     {
+      "event": 6,
+      "first_frame": 434,
+      "last_frame": 459
+     },
+     {
+      "event": 7,
+      "first_frame": 494,
+      "last_frame": 533
+     },
+     {
+      "event": 8,
+      "first_frame": 599,
+      "last_frame": 623
+     },
+     {
+      "event": 9,
+      "first_frame": 629,
+      "last_frame": 674
+     },
+     {
+      "event": 10,
+      "first_frame": 679,
+      "last_frame": 724
+     },
+     {
+      "event": 11,
+      "first_frame": 729,
+      "last_frame": 763
+     },
+     {
+      "event": 12,
+      "first_frame": 769,
+      "last_frame": 809
+     },
+     {
+      "event": 13,
+      "first_frame": 864,
+      "last_frame": 1014
+     },
+     {
+      "event": 14,
+      "first_frame": 1019,
+      "last_frame": 1053
+     },
+     {
+      "event": 15,
+      "first_frame": 1058,
+      "last_frame": 1108
+     },
+     {
+      "event": 16,
+      "first_frame": 1113,
+      "last_frame": 1162
+     },
+     {
+      "event": 17,
+      "first_frame": 1168,
+      "last_frame": 1218
+     },
+     {
+      "event": 18,
+      "first_frame": 1223,
+      "last_frame": 1278
+     },
+     {
+      "event": 19,
+      "first_frame": 1283,
+      "last_frame": 1438
+     },
+     {
+      "event": 20,
+      "first_frame": 1443,
+      "last_frame": 1539
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 41345,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2327,
+    "output_tokens_details": {
+     "reasoning_tokens": 2003
+    },
+    "total_tokens": 43672
+   }
+  }
+ ]
+}

@@ -379,6 +379,18 @@ async function analyse(pid) {
   pollProc();
 }
 let procTimer = null;
+// Measures / ads the analysis had to leave out (e.g. no usable electrode) -- shown, never hidden.
+function skippedNote(list) {
+  if (!list || !list.length) return "";
+  const items = list.map(l => {
+    let m = l.match(/^\s*(.+?)\s+NOT MEASURABLE/);
+    if (m) return `${m[1].replace(/\s*\(.*\)$/, "")}: not measurable (no usable electrode)`;
+    m = l.match(/^\s*\S+?\/(\S+?):?\s+(?:reliability tests )?SKIPPED -- (.*)$/);
+    if (m) return `${m[1].replace(/\.mp4/, "").replace("#2", " (2nd viewing)")}: skipped (${m[2]})`;
+    return l.replace(/^ICA SKIPPED: /, "Blink removal skipped: ");
+  });
+  return `<span class="muted" style="display:block;margin-top:4px">Left out: ${items.map(esc).join(" · ")}</span>`;
+}
 async function pollProc() {
   clearTimeout(procTimer);
   const s = await (await fetch("/api/process/status")).json();
@@ -387,8 +399,8 @@ async function pollProc() {
   const html = s.state === "running"
     ? `<div class="txt"><b><span class="spin"></span>Analysing ${esc(pid)}…</b><span>${esc((s.log || []).slice(-1)[0] || "Cleaning the signal and computing scene values")}</span></div><button class="btn sm danger" data-stopproc>Stop</button>`
     : s.state === "finished"
-    ? `<div class="txt"><b>${esc(pid)} is ready.</b><span>${s.ads.length} ad${s.ads.length === 1 ? "" : "s"} analysed: ${s.ads.map(esc).join(", ")}</span></div><a class="btn good lg" href="${resultsUrl(pid, s.ads)}">View ${esc(pid)}'s results →</a>`
-    : `<div class="txt"><b>Analysis failed for ${esc(pid)}.</b><span>${esc((s.log || []).slice(-2).join(" · "))}</span></div><button class="btn" data-analyse="${esc(pid)}">Try again</button>`;
+    ? `<div class="txt"><b>${esc(pid)} is ready.</b><span>${s.ads.length} ad${s.ads.length === 1 ? "" : "s"} analysed: ${s.ads.map(esc).join(", ")}</span>${skippedNote(s.skipped)}</div><a class="btn good lg" href="${resultsUrl(pid, s.ads)}">View ${esc(pid)}'s results →</a>`
+    : `<div class="txt"><b>Analysis failed for ${esc(pid)}.</b><span>${esc(s.error || (s.log || []).slice(-1)[0] || "see the technical log")}</span></div><button class="btn" data-analyse="${esc(pid)}">Try again</button>`;
   if (rb.dataset.pid === pid) { rb.className = "result " + (s.state === "finished" ? "done" : s.state === "failed" ? "fail" : ""); rb.innerHTML = html; }
   loadViewers(pid, s);
   if (s.state === "running") procTimer = setTimeout(pollProc, 2000);

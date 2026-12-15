@@ -1,0 +1,265 @@
+{
+ "video": "ad09.mp4",
+ "fps": 30.0,
+ "n_frames": 2169,
+ "duration_s": 72.3,
+ "frame_size": [
+  478,
+  360
+ ],
+ "time_convention": "time_s = frame / fps = start of that frame; candidate frame = first frame of the new shot",
+ "detector": {
+  "version": 1,
+  "small_size": [
+   160,
+   90
+  ],
+  "hist_bins": [
+   32,
+   16
+  ],
+  "neigh_frames": 8,
+  "cut_ratio": 2.5,
+  "cut_min_score": 0.2,
+  "cut_abs_score": 0.55,
+  "strong_ratio": 4.0,
+  "strong_score": 0.35,
+  "gradual_half": 6,
+  "gradual_min": 0.45,
+  "black_level": 0.06,
+  "min_gap_frames": 3
+ },
+ "n_candidates": 22,
+ "candidates": [
+  {
+   "frame": 35,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.527,
+   "ratio": 26.37,
+   "hist": 0.055,
+   "edge": 1.0,
+   "time_s": 1.167
+  },
+  {
+   "frame": 258,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.5,
+   "ratio": 25.0,
+   "hist": 0.0,
+   "edge": 1.0,
+   "time_s": 8.6
+  },
+  {
+   "frame": 342,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.59,
+   "ratio": 6.95,
+   "hist": 0.18,
+   "edge": 1.0,
+   "time_s": 11.4
+  },
+  {
+   "frame": 504,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.431,
+   "ratio": 7.04,
+   "hist": 0.426,
+   "edge": 0.437,
+   "time_s": 16.8
+  },
+  {
+   "frame": 568,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.217,
+   "ratio": 3.46,
+   "hist": 0.109,
+   "edge": 0.326,
+   "time_s": 18.933
+  },
+  {
+   "frame": 617,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.421,
+   "ratio": 7.33,
+   "hist": 0.316,
+   "edge": 0.527,
+   "time_s": 20.567
+  },
+  {
+   "frame": 732,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.477,
+   "ratio": 8.07,
+   "hist": 0.392,
+   "edge": 0.561,
+   "time_s": 24.4
+  },
+  {
+   "frame": 820,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.211,
+   "ratio": 2.99,
+   "hist": 0.145,
+   "edge": 0.278,
+   "time_s": 27.333
+  },
+  {
+   "frame": 841,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.526,
+   "ratio": 6.72,
+   "hist": 0.418,
+   "edge": 0.633,
+   "time_s": 28.033
+  },
+  {
+   "frame": 934,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.498,
+   "ratio": 4.31,
+   "hist": 0.54,
+   "edge": 0.457,
+   "time_s": 31.133
+  },
+  {
+   "frame": 1025,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.51,
+   "ratio": 3.58,
+   "hist": 0.471,
+   "edge": 0.548,
+   "time_s": 34.167
+  },
+  {
+   "frame": 1225,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.464,
+   "ratio": 5.24,
+   "hist": 0.472,
+   "edge": 0.457,
+   "time_s": 40.833
+  },
+  {
+   "frame": 1293,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.539,
+   "ratio": 7.63,
+   "hist": 0.407,
+   "edge": 0.67,
+   "time_s": 43.1
+  },
+  {
+   "frame": 1486,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.389,
+   "ratio": 3.01,
+   "hist": 0.306,
+   "edge": 0.471,
+   "time_s": 49.533
+  },
+  {
+   "frame": 1603,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.605,
+   "ratio": 6.75,
+   "hist": 0.621,
+   "edge": 0.59,
+   "time_s": 53.433
+  },
+  {
+   "frame": 1705,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.54,
+   "ratio": 7.4,
+   "hist": 0.477,
+   "edge": 0.602,
+   "time_s": 56.833
+  },
+  {
+   "frame": 1845,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.512,
+   "ratio": 4.47,
+   "hist": 0.502,
+   "edge": 0.521,
+   "time_s": 61.5
+  },
+  {
+   "frame": 1983,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.469,
+   "span": [
+    1977,
+    1989
+   ],
+   "time_s": 66.1,
+   "span_s": [
+    65.9,
+    66.3
+   ]
+  },
+  {
+   "frame": 2005,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.496,
+   "span": [
+    1999,
+    2011
+   ],
+   "time_s": 66.833,
+   "span_s": [
+    66.633,
+    67.033
+   ]
+  },
+  {
+   "frame": 2056,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.707,
+   "ratio": 6.54,
+   "hist": 0.414,
+   "edge": 1.0,
+   "time_s": 68.533
+  },
+  {
+   "frame": 2067,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.518,
+   "ratio": 13.92,
+   "hist": 0.037,
+   "edge": 1.0,
+   "time_s": 68.9
+  },
+  {
+   "frame": 2131,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.567,
+   "ratio": 28.34,
+   "hist": 0.134,
+   "edge": 1.0,
+   "time_s": 71.033
+  }
+ ]
+}

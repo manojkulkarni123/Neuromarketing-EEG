@@ -1,0 +1,29 @@
+{
+ "stamp": {
+  "sessions": [
+   "p02",
+   "p04"
+  ],
+  "instructions": "5cb4746dcf",
+  "scenes_status": "draft",
+  "db_built": "2026-11-14T14:23:44"
+ },
+ "qa": {
+  "What held viewers in this ad?": {
+   "answer": "The SAP name/logo on screen at 24.6 s held viewers: Visual attention was 34.9 points above the rest of the ad for p02, confirmed on the second viewing, when “SAP GROW” appeared. (p02, 4 clean viewings)",
+   "tool_calls": [
+    {
+     "tool": "get_insights",
+     "args": {
+      "ad": "ad06"
+     },
+     "result_chars": 3183
+    }
+   ],
+   "actions": [],
+   "unverified_numbers": [],
+   "seconds": 4.6,
+   "model": "gpt-5.4-mini"
+  }
+ }
+}

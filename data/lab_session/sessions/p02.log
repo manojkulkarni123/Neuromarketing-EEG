@@ -1,0 +1,120 @@
+[session] p02: 4 ad(s) in this order: ['ad07.mp4', 'ad06.mp4', 'ad07.mp4#2', 'ad06.mp4#2']; baseline on
+2026-11-13 18:02:11.462 (   0.045s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{ACD68449-C607-4BEF-8D6B-36749B310848}' (status: 2, multicast: 1
+2026-11-13 18:02:11.464 (   0.048s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{4D7FD01C-AC75-4558-8DE4-AC3A80F0B4C9}' (status: 2, multicast: 1
+2026-11-13 18:02:11.467 (   0.050s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{37217669-42DA-4657-A55B-0D995D328250}' (status: 1, multicast: 1
+2026-11-13 18:02:11.470 (   0.053s) [        6424DAEA]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-13 18:02:11.471 (   0.054s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{7D9990DB-ABE2-4B2A-ACDD-EB4FF45F36C9}' (status: 2, multicast: 1
+2026-11-13 18:02:11.474 (   0.057s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{583185E8-71B8-4CF6-B523-B6A89575785D}' (status: 2, multicast: 1
+2026-11-13 18:02:11.475 (   0.058s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{32A98B45-470A-4BB2-BFE2-37A6BA1CBFEC}' (status: 2, multicast: 1
+2026-11-13 18:02:11.476 (   0.059s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{6804E323-2EC9-4A0C-A9CB-02ED19A4E489}' (status: 2, multicast: 1
+2026-11-13 18:02:11.476 (   0.060s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{AD091B4D-696A-4C10-ACD7-32443A65FF28}' (status: 2, multicast: 1
+2026-11-13 18:02:11.477 (   0.060s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{8EF30EFE-FD65-4F8D-97D9-0A97CF5CE047}' (status: 2, multicast: 1
+2026-11-13 18:02:11.478 (   0.061s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{F77A5670-F65C-48BD-B75F-90C4DE01B8C7}' (status: 1, multicast: 1
+2026-11-13 18:02:11.479 (   0.062s) [        6424DAEA]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 66
+2026-11-13 18:02:11.479 (   0.063s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{74008A82-CF84-4F67-A84B-2A2A35025E2B}' (status: 2, multicast: 1
+2026-11-13 18:02:11.480 (   0.063s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{1DB0F52A-5855-477F-B370-F9DC991E75E1}' (status: 2, multicast: 1
+2026-11-13 18:02:11.481 (   0.064s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{4058EEA8-6020-4561-A2FE-0AD156185A3C}' (status: 1, multicast: 1
+2026-11-13 18:02:11.482 (   0.065s) [        6424DAEA]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 10
+2026-11-13 18:02:11.482 (   0.066s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{E1791BC7-7CB5-4406-986D-3449E90791FD}' (status: 2, multicast: 1
+2026-11-13 18:02:11.483 (   0.066s) [        6424DAEA]      netinterfaces.cpp:36    INFO| netif '{B61820FA-256C-11EE-9D07-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-13 18:02:11.484 (   0.067s) [        6424DAEA]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-13 18:02:11.484 (   0.068s) [        6424DAEA]         api_config.cpp:124   INFO| Configuration loaded from C:\Users\manoj kulkarni/lsl_api/lsl_api.cfg
+2026-11-13 18:02:11.491 (   0.075s) [        6424DAEA]             common.cpp:82    INFO| git:42118f80ff9235be11cd54d24b3a25f576c34812/branch:refs/tags/v1.18.0.b5/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+[recorder] using calibrated channel map (C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\lab_task_psychopy\channel_map.json)
+[recorder] found 'Mitsar': 27 ch @ 250.0Hz, labels=['Fp1', 'Fp2', 'F7', 'F3', 'Fz', 'F4', 'F8', 'T3', 'C3', 'Cz', 'C4', 'T4', 'T5', 'P3', 'Pz', 'P4', 'T6', 'O1', 'O2', 'AUX20', 'AUX21', 'AUX22', 'AUX23', 'AUX24', 'AUX25', 'AUX26', 'FLAT27']
+[marker] session_start
+[marker] BASELINE_EO_START
+[marker] BASELINE_EO_END
+[marker] BASELINE_EC_START
+[marker] BASELINE_EC_END
+[baseline] no neutral video in C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\baseline -- skipping that part (analysis will fall back to the eyes-open baseline)
+[marker] PRE_AD_START:ad07.mp4
+[marker] AD_START:ad07.mp4
+[video] ad07.mp4: 2 frame-fetch failures during playback
+[marker] AD_END:ad07.mp4
+[marker] POST_AD_END:ad07.mp4
+[marker] PRE_AD_START:ad06.mp4
+[marker] AD_START:ad06.mp4
+[marker] AD_END:ad06.mp4
+[marker] POST_AD_END:ad06.mp4
+[marker] PRE_AD_START:ad07.mp4#2
+[marker] AD_START:ad07.mp4#2
+[video] ad07.mp4#2: 1 frame-fetch failures during playback
+[marker] AD_END:ad07.mp4#2
+[marker] POST_AD_END:ad07.mp4#2
+[marker] PRE_AD_START:ad06.mp4#2
+[marker] AD_START:ad06.mp4#2
+[h264 @ 0000023f271040c0] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f271040c0] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f271040c0] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f271040c0] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f27191080] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f27191080] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f27190c80] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f27190c80] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f27192480] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f27192480] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f271038c0] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f271038c0] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f81af4e40] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f81af4e40] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f81af4e40] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f81af4e40] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f86c5e040] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f86c5e040] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f81af3240] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f81af3240] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f81af2240] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that youException ignored in: <function MovieStim.__del__ at 0x0000023F26F1E2A0>
+Traceback (most recent call last):
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 2484, in __del__
+    self.unload()
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 1678, in unload
+    self._freePlayer()  # free the player if it is already open
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'MovieStim' object has no attribute '_freePlayer'
+[marker] AD_END:ad06.mp4#2
+[marker] POST_AD_END:ad06.mp4#2
+[marker] session_end
+
+Saved ratings: C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\p02_ratings.csv (4 ads)
+[recorder] frame log: 10560 screen refreshes over 4 video(s) -> C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\p02_framelog.csv
+[recorder] saved 74145 samples x 27 ch over 296.6s -> C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\p02_raw.fif
+[recorder] rate: nominal 250.0Hz, measured 250.0Hz (used); largest gap between samples 14.9ms
+[recorder] markers kept 22/22
+11.7309 	WARNING 	Monitor specification not found. Creating a temporary one...
+15.9865 	WARNING 	Couldn't measure a consistent frame rate!
+  - Is your graphics card set to sync to vertical blank?
+  - Are you running other processes on your computer?
+
+165.8824 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+203.8567 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+252.9172 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+275.1624 	WARNING 	Using `sdl2` for audio playback via `ffpyplayer`. This is not recommended for applications requiring precise audio-visual synchronization.
+Exception ignored in: <function MovieStim.__del__ at 0x0000023F26F1E2A0>
+Traceback (most recent call last):
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 2484, in __del__
+    self.unload()
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 1678, in unload
+    self._freePlayer()  # free the player if it is already open
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'MovieStim' object has no attribute '_freePlayer'
+Exception ignored in: <function MovieStim.__del__ at 0x0000023F26F1E2A0>
+Traceback (most recent call last):
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 2484, in __del__
+    self.unload()
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 1678, in unload
+    self._freePlayer()  # free the player if it is already open
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'MovieStim' object has no attribute '_freePlayer'
+Exception ignored in: <function MovieStim.__del__ at 0x0000023F26F1E2A0>
+Traceback (most recent call last):
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 2484, in __del__
+    self.unload()
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\psychopy\visual\movies\__init__.py", line 1678, in unload
+    self._freePlayer()  # free the player if it is already open
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'MovieStim' object has no attribute '_freePlayer'
+r file has a feature which has not been implemented.
+[h264 @ 0000023f81af2240] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+[h264 @ 0000023f81af4640] Late SEI is not implemented. Update your FFmpeg version to the newest one from Git. If the problem still occurs, it means that your file has a feature which has not been implemented.
+[h264 @ 0000023f81af4640] If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)

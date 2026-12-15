@@ -1,0 +1,911 @@
+{
+ "video": "ad11.mp4",
+ "fps": 25.0,
+ "n_frames": 2426,
+ "duration_s": 97.04,
+ "status": "reviewed",
+ "created": "2026-11-14T10:20:11",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Audi",
+  "product": "Audi Service",
+  "summary": "A cinematic desert-town thriller shows an Audi being pursued by a chaotic crowd after its dashboard warns that service is due. The chase escalates to an official-looking Audi facility, where the crowd presses against the glass. On-screen text warns, \u201cDon\u2019t let your Audi fall into the wrong hands,\u201d followed by a clean Audi Service bay and the Audi end card with \u201cVorsprung durch Technik.\u201d",
+  "audio_summary": "Mostly tense, cinematic instrumental music with long stretches of no speech. The soundtrack builds through the chase, drops to near silence before a sudden loud impact around 42 seconds, then continues loudly through the crowd pursuit. It quiets for the written message and brand reveal, ending in silence.",
+  "brand_spoken_forms": [
+   "Audi",
+   "Audi Service",
+   "Vorsprung durch Technik"
+  ]
+ },
+ "audio_file": "ad11.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 180,
+   "start_s": 0.0,
+   "end_s": 7.2,
+   "dur_s": 7.2,
+   "label": "Dark ominous opening",
+   "description": "In very low light, many hands press and reach in the dark. A frightened-looking man is shown in close-up, then the rear lights of a dark car glow in a dim space.",
+   "audio": "Low, tense sound bed with no spoken words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -27.3,
+    "loudness_db_max": -18.2,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 10,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 180,
+   "end_frame": 261,
+   "start_s": 7.2,
+   "end_s": 10.44,
+   "dur_s": 3.24,
+   "label": "Audi emerges from dust",
+   "description": "A silver Audi sedan drives through a dusty desert landscape. Its LED headlights and front grille become visible through the haze.",
+   "audio": "Quiet suspenseful music, no speech.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -29.4,
+    "loudness_db_max": -25.9,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 261,
+   "end_frame": 574,
+   "start_s": 10.44,
+   "end_s": 22.96,
+   "dur_s": 12.52,
+   "label": "Service warning and desert garage",
+   "description": "Inside a rural garage, men work around cars. A dashboard displays a red wrench icon and the words \u201cService due!\u201d A man stands in the open doorway looking out at the desert.",
+   "audio": "Sparse instrumental music continues, no dialogue.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -29.4,
+    "loudness_db_max": -21.4,
+    "loud_jumps": [],
+    "n_words": 2,
+    "text": "\u266a\u266a \u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 6,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 574,
+   "end_frame": 954,
+   "start_s": 22.96,
+   "end_s": 38.16,
+   "dur_s": 15.2,
+   "label": "Town commotion begins",
+   "description": "Shadows stretch on the ground, then people in a dusty roadside settlement begin running. The Audi passes by as people scatter around buildings, a tow truck, parked cars, and a gas-station-like area.",
+   "audio": "Music grows louder and more urgent, with no spoken words.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -17.5,
+    "loudness_db_max": -8.7,
+    "loud_jumps": [],
+    "n_words": 2,
+    "text": "\u266a\u266a \u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 954,
+   "end_frame": 1041,
+   "start_s": 38.16,
+   "end_s": 41.64,
+   "dur_s": 3.48,
+   "label": "Silent match-lit pause",
+   "description": "A woman\u2019s face is lit by a small flame in darkness. She looks forward as the image holds in a tense pause.",
+   "audio": "The soundtrack drops to near silence.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -42.8,
+    "loudness_db_max": -12.1,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 1041,
+   "end_frame": 1317,
+   "start_s": 41.64,
+   "end_s": 52.68,
+   "dur_s": 11.04,
+   "label": "Crowd erupts into pursuit",
+   "description": "The sudden action resumes with people running through dust. Several people scramble around and onto a tow truck while a larger crowd surges through the settlement.",
+   "audio": "A sudden loud musical impact leads into intense, loud chase music.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -12.6,
+    "loudness_db_max": -9,
+    "loud_jumps": [
+     41.7,
+     42.25
+    ],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 1317,
+   "end_frame": 1650,
+   "start_s": 52.68,
+   "end_s": 66.0,
+   "dur_s": 13.32,
+   "label": "Mob chases the Audi",
+   "description": "The Audi moves along the road as crowds run after it from all sides. Hands slap or reach toward the car, people sprint in the dust, and some stumble or pile into each other.",
+   "audio": "High-energy orchestral-style music continues, no speech.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -10.6,
+    "loudness_db_max": -6.9,
+    "loud_jumps": [],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 8,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 1650,
+   "end_frame": 1835,
+   "start_s": 66.0,
+   "end_s": 73.4,
+   "dur_s": 7.4,
+   "label": "Driver heads toward the city",
+   "description": "From inside the Audi, the driver heads toward a distant city skyline at sunset. Outside, a huge crowd gathers and surges behind the car, with people tumbling and scrambling in the dust.",
+   "audio": "The driving music remains loud and urgent.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -10.1,
+    "loudness_db_max": -7.4,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 8,
+   "start_frame": 1835,
+   "end_frame": 2075,
+   "start_s": 73.4,
+   "end_s": 83.0,
+   "dur_s": 9.6,
+   "label": "Audi reaches the service building",
+   "description": "The Audi drives toward a modern glass-fronted building. The crowd runs after it and presses against the glass. Aerial views reveal a massive crowd surrounding the entrance, with an Audi logo visible on the building.",
+   "audio": "Music continues strongly, then begins to ease slightly toward the reveal.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -9.9,
+    "loudness_db_max": -5,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 9,
+   "start_frame": 2075,
+   "end_frame": 2161,
+   "start_s": 83.0,
+   "end_s": 86.44,
+   "dur_s": 3.44,
+   "label": "Warning message",
+   "description": "Seen through the glass, many hands are pressed against the building. White text appears: \u201cDon\u2019t let your Audi fall into the wrong hands.\u201d",
+   "audio": "Music quiets; no spoken words.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -19.9,
+    "loudness_db_max": -9.1,
+    "loud_jumps": [
+     86.15
+    ],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 10,
+   "start_frame": 2161,
+   "end_frame": 2223,
+   "start_s": 86.44,
+   "end_s": 88.92,
+   "dur_s": 2.48,
+   "label": "Audi front hero shot",
+   "description": "Against a dark background, a close-up of the Audi\u2019s headlight, grille, and four-ring badge appears, then the lighting becomes cleaner and brighter.",
+   "audio": "A brief louder accent accompanies the reveal, then restrained music.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -16.3,
+    "loudness_db_max": -14.2,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 11,
+   "start_frame": 2223,
+   "end_frame": 2348,
+   "start_s": 88.92,
+   "end_s": 93.92,
+   "dur_s": 5.0,
+   "label": "Official Audi Service bay",
+   "description": "A polished silver Audi sits in a bright, clean service facility while two staff members walk nearby. Large white text reads \u201cAudi Service.\u201d",
+   "audio": "Soft music continues with no dialogue.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -26.4,
+    "loudness_db_max": -15.4,
+    "loud_jumps": [
+     93.75
+    ],
+    "n_words": 1,
+    "text": "\u266a\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 12,
+   "start_frame": 2348,
+   "end_frame": 2426,
+   "start_s": 93.92,
+   "end_s": 97.04,
+   "dur_s": 3.12,
+   "label": "Audi end card",
+   "description": "The picture defocuses briefly, then a black end card shows the Audi wordmark, the four rings, and the tagline \u201cVorsprung durch Technik.\u201d",
+   "audio": "Final sound accent, then silence.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -56,
+    "loudness_db_max": -15.3,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 189,
+   "end_frame": 258,
+   "kind": "product",
+   "what": "Silver Audi sedan visible from the front, including headlights and grille.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 7.56,
+   "end_s": 10.32
+  },
+  {
+   "start_frame": 242,
+   "end_frame": 258,
+   "kind": "logo",
+   "what": "Audi four-ring badge visible on the car grille.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 9.68,
+   "end_s": 10.32
+  },
+  {
+   "start_frame": 349,
+   "end_frame": 391,
+   "kind": "product",
+   "what": "Audi sedan rear view with distinctive tail lights and license plate.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 13.96,
+   "end_s": 15.64
+  },
+  {
+   "start_frame": 410,
+   "end_frame": 433,
+   "kind": "tagline",
+   "what": "Dashboard service message reads \u201cService due!\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 16.4,
+   "end_s": 17.32
+  },
+  {
+   "start_frame": 637,
+   "end_frame": 953,
+   "kind": "product",
+   "what": "Audi drives through the roadside settlement and is seen from a distance and overhead.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 25.48,
+   "end_s": 38.12
+  },
+  {
+   "start_frame": 1319,
+   "end_frame": 1720,
+   "kind": "product",
+   "what": "Audi sedan appears repeatedly during the chase, moving through the crowd and along the road.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 52.76,
+   "end_s": 68.8
+  },
+  {
+   "start_frame": 1836,
+   "end_frame": 2089,
+   "kind": "product",
+   "what": "Audi arrives at the glass-fronted service building.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 73.44,
+   "end_s": 83.56
+  },
+  {
+   "start_frame": 2028,
+   "end_frame": 2075,
+   "kind": "logo",
+   "what": "Audi four-ring logo visible on the exterior of the building.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 81.12,
+   "end_s": 83.0
+  },
+  {
+   "start_frame": 2077,
+   "end_frame": 2158,
+   "kind": "brand_text",
+   "what": "On-screen copy: \u201cDon\u2019t let your Audi fall into the wrong hands.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 83.08,
+   "end_s": 86.32
+  },
+  {
+   "start_frame": 2162,
+   "end_frame": 2223,
+   "kind": "logo",
+   "what": "Audi four-ring badge visible on the car grille in close-up.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 86.48,
+   "end_s": 88.92
+  },
+  {
+   "start_frame": 2162,
+   "end_frame": 2348,
+   "kind": "product",
+   "what": "Audi sedan shown as the hero vehicle, first close-up, then in the bright service bay.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 86.48,
+   "end_s": 93.92
+  },
+  {
+   "start_frame": 2223,
+   "end_frame": 2348,
+   "kind": "brand_text",
+   "what": "Large text reads \u201cAudi Service.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 88.92,
+   "end_s": 93.92
+  },
+  {
+   "start_frame": 2371,
+   "end_frame": 2409,
+   "kind": "tagline",
+   "what": "End card tagline: \u201cVorsprung durch Technik.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 94.84,
+   "end_s": 96.36
+  },
+  {
+   "start_frame": 2375,
+   "end_frame": 2409,
+   "kind": "brand_text",
+   "what": "End card shows the Audi name.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 95.0,
+   "end_s": 96.36
+  },
+  {
+   "start_frame": 2375,
+   "end_frame": 2409,
+   "kind": "logo",
+   "what": "End card shows the Audi four-ring logo.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 95.0,
+   "end_s": 96.36
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 75,
+   "reply": {
+    "brand": "Audi",
+    "product": "Audi Service",
+    "summary": "A cinematic desert-town thriller shows an Audi being pursued by a chaotic crowd after its dashboard warns that service is due. The chase escalates to an official-looking Audi facility, where the crowd presses against the glass. On-screen text warns, \u201cDon\u2019t let your Audi fall into the wrong hands,\u201d followed by a clean Audi Service bay and the Audi end card with \u201cVorsprung durch Technik.\u201d",
+    "audio_summary": "Mostly tense, cinematic instrumental music with long stretches of no speech. The soundtrack builds through the chase, drops to near silence before a sudden loud impact around 42 seconds, then continues loudly through the crowd pursuit. It quiets for the written message and brand reveal, ending in silence.",
+    "brand_spoken_forms": [
+     "Audi",
+     "Audi Service",
+     "Vorsprung durch Technik"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.5,
+      "label": "Dark ominous opening",
+      "description": "In very low light, many hands press and reach in the dark. A frightened-looking man is shown in close-up, then the rear lights of a dark car glow in a dim space.",
+      "audio": "Low, tense sound bed with no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 6.5,
+      "end_s": 11,
+      "label": "Audi emerges from dust",
+      "description": "A silver Audi sedan drives through a dusty desert landscape. Its LED headlights and front grille become visible through the haze.",
+      "audio": "Quiet suspenseful music, no speech.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 11,
+      "end_s": 22,
+      "label": "Service warning and desert garage",
+      "description": "Inside a rural garage, men work around cars. A dashboard displays a red wrench icon and the words \u201cService due!\u201d A man stands in the open doorway looking out at the desert.",
+      "audio": "Sparse instrumental music continues, no dialogue.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 22,
+      "end_s": 38.5,
+      "label": "Town commotion begins",
+      "description": "Shadows stretch on the ground, then people in a dusty roadside settlement begin running. The Audi passes by as people scatter around buildings, a tow truck, parked cars, and a gas-station-like area.",
+      "audio": "Music grows louder and more urgent, with no spoken words.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 38.5,
+      "end_s": 42.2,
+      "label": "Silent match-lit pause",
+      "description": "A woman\u2019s face is lit by a small flame in darkness. She looks forward as the image holds in a tense pause.",
+      "audio": "The soundtrack drops to near silence.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 42.2,
+      "end_s": 53,
+      "label": "Crowd erupts into pursuit",
+      "description": "The sudden action resumes with people running through dust. Several people scramble around and onto a tow truck while a larger crowd surges through the settlement.",
+      "audio": "A sudden loud musical impact leads into intense, loud chase music.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 53,
+      "end_s": 66,
+      "label": "Mob chases the Audi",
+      "description": "The Audi moves along the road as crowds run after it from all sides. Hands slap or reach toward the car, people sprint in the dust, and some stumble or pile into each other.",
+      "audio": "High-energy orchestral-style music continues, no speech.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 66,
+      "end_s": 73.5,
+      "label": "Driver heads toward the city",
+      "description": "From inside the Audi, the driver heads toward a distant city skyline at sunset. Outside, a huge crowd gathers and surges behind the car, with people tumbling and scrambling in the dust.",
+      "audio": "The driving music remains loud and urgent.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 73.5,
+      "end_s": 83.5,
+      "label": "Audi reaches the service building",
+      "description": "The Audi drives toward a modern glass-fronted building. The crowd runs after it and presses against the glass. Aerial views reveal a massive crowd surrounding the entrance, with an Audi logo visible on the building.",
+      "audio": "Music continues strongly, then begins to ease slightly toward the reveal.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 83.5,
+      "end_s": 86.2,
+      "label": "Warning message",
+      "description": "Seen through the glass, many hands are pressed against the building. White text appears: \u201cDon\u2019t let your Audi fall into the wrong hands.\u201d",
+      "audio": "Music quiets; no spoken words.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 86.2,
+      "end_s": 88.8,
+      "label": "Audi front hero shot",
+      "description": "Against a dark background, a close-up of the Audi\u2019s headlight, grille, and four-ring badge appears, then the lighting becomes cleaner and brighter.",
+      "audio": "A brief louder accent accompanies the reveal, then restrained music.",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 88.8,
+      "end_s": 93.8,
+      "label": "Official Audi Service bay",
+      "description": "A polished silver Audi sits in a bright, clean service facility while two staff members walk nearby. Large white text reads \u201cAudi Service.\u201d",
+      "audio": "Soft music continues with no dialogue.",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 93.8,
+      "end_s": 97.04,
+      "label": "Audi end card",
+      "description": "The picture defocuses briefly, then a black end card shows the Audi wordmark, the four rings, and the tagline \u201cVorsprung durch Technik.\u201d",
+      "audio": "Final sound accent, then silence.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 7.8,
+      "end_s": 11,
+      "kind": "product",
+      "what": "Silver Audi sedan visible from the front, including headlights and grille."
+     },
+     {
+      "start_s": 10.4,
+      "end_s": 11,
+      "kind": "logo",
+      "what": "Audi four-ring badge visible on the car grille."
+     },
+     {
+      "start_s": 14.2,
+      "end_s": 16,
+      "kind": "product",
+      "what": "Audi sedan rear view with distinctive tail lights and license plate."
+     },
+     {
+      "start_s": 16.8,
+      "end_s": 17.5,
+      "kind": "tagline",
+      "what": "Dashboard service message reads \u201cService due!\u201d"
+     },
+     {
+      "start_s": 27,
+      "end_s": 38,
+      "kind": "product",
+      "what": "Audi drives through the roadside settlement and is seen from a distance and overhead."
+     },
+     {
+      "start_s": 53,
+      "end_s": 69,
+      "kind": "product",
+      "what": "Audi sedan appears repeatedly during the chase, moving through the crowd and along the road."
+     },
+     {
+      "start_s": 73.5,
+      "end_s": 83.5,
+      "kind": "product",
+      "what": "Audi arrives at the glass-fronted service building."
+     },
+     {
+      "start_s": 81.5,
+      "end_s": 83.5,
+      "kind": "logo",
+      "what": "Audi four-ring logo visible on the exterior of the building."
+     },
+     {
+      "start_s": 84.1,
+      "end_s": 86.2,
+      "kind": "brand_text",
+      "what": "On-screen copy: \u201cDon\u2019t let your Audi fall into the wrong hands.\u201d"
+     },
+     {
+      "start_s": 86.7,
+      "end_s": 88.8,
+      "kind": "logo",
+      "what": "Audi four-ring badge visible on the car grille in close-up."
+     },
+     {
+      "start_s": 86.7,
+      "end_s": 93.8,
+      "kind": "product",
+      "what": "Audi sedan shown as the hero vehicle, first close-up, then in the bright service bay."
+     },
+     {
+      "start_s": 89.3,
+      "end_s": 93.8,
+      "kind": "brand_text",
+      "what": "Large text reads \u201cAudi Service.\u201d"
+     },
+     {
+      "start_s": 95.7,
+      "end_s": 97.04,
+      "kind": "brand_text",
+      "what": "End card shows the Audi name."
+     },
+     {
+      "start_s": 95.7,
+      "end_s": 97.04,
+      "kind": "logo",
+      "what": "End card shows the Audi four-ring logo."
+     },
+     {
+      "start_s": 95.7,
+      "end_s": 97.04,
+      "kind": "tagline",
+      "what": "End card tagline: \u201cVorsprung durch Technik.\u201d"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 9519,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2673,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 12192
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 52,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 1,
+      "reason": "Cut from the dark man-behind-grille opening to the Audi appearing in dust."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "Cut from the dusty Audi front shot to the garage/service scene with the hood open."
+     },
+     {
+      "boundary": 3,
+      "option": 1,
+      "reason": "Cut from the garage floor/shadow shot to the town street commotion with the truck and running people."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "Cut from the town commotion aerial to the dark, quiet match-lit woman shot."
+     },
+     {
+      "boundary": 5,
+      "option": 1,
+      "reason": "Cut from the match-lit pause to the crowd erupting in motion."
+     },
+     {
+      "boundary": 6,
+      "option": 0,
+      "reason": "Cut from the running crowd to the Audi being surrounded/chased."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "Cut from the mob attacking/chasing the car to the driver\u2019s interior road shot heading away."
+     },
+     {
+      "boundary": 8,
+      "option": 0,
+      "reason": "Cut to the Audi arriving at the service building."
+     },
+     {
+      "boundary": 9,
+      "option": 0,
+      "reason": "Cut from the service building crowd shot to the warning text message."
+     },
+     {
+      "boundary": 10,
+      "option": 0,
+      "reason": "Cut from the warning message to the dark Audi front hero shot."
+     },
+     {
+      "boundary": 11,
+      "option": 0,
+      "reason": "Cut from the front hero shot to the bright official Audi Service bay."
+     },
+     {
+      "boundary": 12,
+      "option": 0,
+      "reason": "Cut from the service bay to the abstract Audi end-card sequence."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4574,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1020,
+    "output_tokens_details": {
+     "reasoning_tokens": 693
+    },
+    "total_tokens": 5594
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 540,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 189,
+      "last_frame": 257
+     },
+     {
+      "event": 1,
+      "first_frame": 242,
+      "last_frame": 257
+     },
+     {
+      "event": 2,
+      "first_frame": 349,
+      "last_frame": 390
+     },
+     {
+      "event": 3,
+      "first_frame": 410,
+      "last_frame": 432
+     },
+     {
+      "event": 4,
+      "first_frame": 637,
+      "last_frame": 952
+     },
+     {
+      "event": 5,
+      "first_frame": 1319,
+      "last_frame": 1719
+     },
+     {
+      "event": 6,
+      "first_frame": 1836,
+      "last_frame": -1
+     },
+     {
+      "event": 7,
+      "first_frame": 2028,
+      "last_frame": 2074
+     },
+     {
+      "event": 8,
+      "first_frame": 2077,
+      "last_frame": 2157
+     },
+     {
+      "event": 9,
+      "first_frame": 2162,
+      "last_frame": 2222
+     },
+     {
+      "event": 10,
+      "first_frame": 2162,
+      "last_frame": 2347
+     },
+     {
+      "event": 11,
+      "first_frame": 2223,
+      "last_frame": 2347
+     },
+     {
+      "event": 12,
+      "first_frame": 2375,
+      "last_frame": 2408
+     },
+     {
+      "event": 13,
+      "first_frame": 2375,
+      "last_frame": 2408
+     },
+     {
+      "event": 14,
+      "first_frame": 2371,
+      "last_frame": 2408
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 29005,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 4904,
+    "output_tokens_details": {
+     "reasoning_tokens": 4660
+    },
+    "total_tokens": 33909
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T12:06:58",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-14T12:06:58"
+}

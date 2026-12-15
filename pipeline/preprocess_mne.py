@@ -239,6 +239,12 @@ def clean_raw(raw, n_ica_components=15, random_state=0):
     n_good_eeg = sum(1 for ch, t in zip(raw.ch_names, raw.get_channel_types())
                      if t == "eeg" and ch not in raw.info["bads"])
     n_components = min(n_ica_components, n_good_eeg - 1)
+    if n_components < 2:
+        # Too few working electrodes to unmix anything: keep the filtered signal and
+        # let the measures use what is there (each one reports itself as not
+        # measurable when its own electrodes are missing).
+        print(f"ICA SKIPPED: only {n_good_eeg} usable EEG channel(s) -- blinks not removed.")
+        return raw
     ica = mne.preprocessing.ICA(n_components=n_components, random_state=random_state,
                                  max_iter=1000, fit_params=dict(tol=1e-3))
     ica.fit(raw, verbose=False)

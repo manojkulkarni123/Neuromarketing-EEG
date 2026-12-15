@@ -1,0 +1,502 @@
+{
+ "video": "ad12.mp4",
+ "fps": 24.0,
+ "n_frames": 720,
+ "duration_s": 30.0,
+ "status": "reviewed",
+ "created": "2026-11-14T13:11:35",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Nestl\u00e9 KitKat",
+  "product": "KitKat chocolate wafer bar",
+  "summary": "In a late-night open-plan office, a tired employee is confronted by her boss and buried under paperwork. She takes out a KitKat, breaks it, eats a piece, and immediately appears calmer and more in control. When another colleague asks her to take on one more thing, she looks up and answers, \u201cAlready did.\u201d",
+  "audio_summary": "Mostly low office ambience with paper rustling and wrapper sounds. Dialogue includes \u201cWho approved this,\u201d \u201cYou did at six,\u201d \u201cCan you take one more thing,\u201d and the punchline \u201cAlready did.\u201d",
+  "brand_spoken_forms": [
+   "KitKat",
+   "Kit Kat",
+   "Nestl\u00e9 KitKat",
+   "Nestl\u00e9"
+  ]
+ },
+ "audio_file": "ad12.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 78,
+   "start_s": 0.0,
+   "end_s": 3.25,
+   "dur_s": 3.25,
+   "label": "Boss enters the busy office",
+   "description": "A bald man in a suit walks through a busy open-plan office at night holding documents, passing employees at desks and computers.",
+   "audio": "Quiet office ambience, no words until the start of the question at the end.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -33.3,
+    "loudness_db_max": -23.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 78,
+   "end_frame": 137,
+   "start_s": 3.25,
+   "end_s": 5.708,
+   "dur_s": 2.458,
+   "label": "Tired employee is questioned",
+   "description": "The boss leans over a young woman at her desk while she rubs her eyes, looking exhausted.",
+   "audio": "The boss asks, \u201cWho approved this?\u201d over office background sound.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -30.7,
+    "loudness_db_max": -13.1,
+    "loud_jumps": [
+     4.8,
+     5.35
+    ],
+    "n_words": 3,
+    "text": "Who approved this"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 137,
+   "end_frame": 184,
+   "start_s": 5.708,
+   "end_s": 7.667,
+   "dur_s": 1.959,
+   "label": "She reaches for a KitKat",
+   "description": "The woman reaches into a drawer in her desk and places a red KitKat bar in front of her.",
+   "audio": "Desk and wrapper handling sounds, no dialogue.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -36.1,
+    "loudness_db_max": -18,
+    "loud_jumps": [
+     6.95,
+     7.5
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 184,
+   "end_frame": 300,
+   "start_s": 7.667,
+   "end_s": 12.5,
+   "dur_s": 4.833,
+   "label": "Paperwork piles up",
+   "description": "Multiple hands slide signed documents and marked-up pages onto her desk while the boss continues hovering beside her. The KitKat sits in front of her among the paperwork.",
+   "audio": "Paper rustling and office ambience, no clear speech.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -30.2,
+    "loudness_db_max": -13,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 300,
+   "end_frame": 468,
+   "start_s": 12.5,
+   "end_s": 19.5,
+   "dur_s": 7.0,
+   "label": "She points out the approval",
+   "description": "The woman indicates the paperwork while the boss holds a page. After the exchange, the boss straightens up and moves away.",
+   "audio": "Dialogue: \u201cYou did at six,\u201d with quiet office background.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -35.1,
+    "loudness_db_max": -14.3,
+    "loud_jumps": [
+     14.75,
+     17.3
+    ],
+    "n_words": 4,
+    "text": "You did at six"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 468,
+   "end_frame": 529,
+   "start_s": 19.5,
+   "end_s": 22.042,
+   "dur_s": 2.542,
+   "label": "KitKat break",
+   "description": "Now alone at the desk, she centers the KitKat, opens the red wrapper, and breaks the chocolate wafer bar in half in a close-up product shot.",
+   "audio": "Wrapper opening and bar-snapping sounds, no dialogue.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -34.9,
+    "loudness_db_max": -16.8,
+    "loud_jumps": [
+     21.3
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 529,
+   "end_frame": 604,
+   "start_s": 22.042,
+   "end_s": 25.167,
+   "dur_s": 3.125,
+   "label": "She eats and relaxes",
+   "description": "The woman takes a bite of the KitKat and leans back in her chair with her eyes closed, holding the wrapper and bar.",
+   "audio": "Eating/ambient office sound, no words.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -36.7,
+    "loudness_db_max": -19.1,
+    "loud_jumps": [
+     22.75,
+     24
+    ],
+    "n_words": 1,
+    "text": "Can"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 604,
+   "end_frame": 720,
+   "start_s": 25.167,
+   "end_s": 30.0,
+   "dur_s": 4.833,
+   "label": "One more task, already done",
+   "description": "A colleague stands beside her with another document and asks for one more thing. The woman looks upward while still holding the KitKat and replies with a small smile.",
+   "audio": "A colleague asks, \u201cCan you take one more thing\u201d; the woman answers, \u201cAlready did.\u201d",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -33.3,
+    "loudness_db_max": -14.9,
+    "loud_jumps": [
+     25.6,
+     26.15,
+     28.2,
+     29.1,
+     29.65
+    ],
+    "n_words": 7,
+    "text": "you take one more thing Already did"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 148,
+   "end_frame": 229,
+   "kind": "product",
+   "what": "Red KitKat bar placed on the desk.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 6.167,
+   "end_s": 9.542
+  },
+  {
+   "start_frame": 420,
+   "end_frame": 589,
+   "kind": "product",
+   "what": "Close-up of the KitKat wrapper and chocolate wafer bar as it is opened and broken.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 17.5,
+   "end_s": 24.542
+  },
+  {
+   "start_frame": 476,
+   "end_frame": 529,
+   "kind": "logo",
+   "what": "Nestl\u00e9 logo and large KitKat logo clearly visible on the red wrapper.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 19.833,
+   "end_s": 22.042
+  },
+  {
+   "start_frame": 516,
+   "end_frame": 720,
+   "kind": "product",
+   "what": "The woman eats and holds the KitKat bar and wrapper during the final exchange.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 21.5,
+   "end_s": 30.0
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 30,
+   "reply": {
+    "brand": "Nestl\u00e9 KitKat",
+    "product": "KitKat chocolate wafer bar",
+    "summary": "In a late-night open-plan office, a tired employee is confronted by her boss and buried under paperwork. She takes out a KitKat, breaks it, eats a piece, and immediately appears calmer and more in control. When another colleague asks her to take on one more thing, she looks up and answers, \u201cAlready did.\u201d",
+    "audio_summary": "Mostly low office ambience with paper rustling and wrapper sounds. Dialogue includes \u201cWho approved this,\u201d \u201cYou did at six,\u201d \u201cCan you take one more thing,\u201d and the punchline \u201cAlready did.\u201d",
+    "brand_spoken_forms": [
+     "KitKat",
+     "Kit Kat",
+     "Nestl\u00e9 KitKat",
+     "Nestl\u00e9"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 4,
+      "label": "Boss enters the busy office",
+      "description": "A bald man in a suit walks through a busy open-plan office at night holding documents, passing employees at desks and computers.",
+      "audio": "Quiet office ambience, no words until the start of the question at the end.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 4,
+      "end_s": 6,
+      "label": "Tired employee is questioned",
+      "description": "The boss leans over a young woman at her desk while she rubs her eyes, looking exhausted.",
+      "audio": "The boss asks, \u201cWho approved this?\u201d over office background sound.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 6,
+      "end_s": 8,
+      "label": "She reaches for a KitKat",
+      "description": "The woman reaches into a drawer in her desk and places a red KitKat bar in front of her.",
+      "audio": "Desk and wrapper handling sounds, no dialogue.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 8,
+      "end_s": 13.5,
+      "label": "Paperwork piles up",
+      "description": "Multiple hands slide signed documents and marked-up pages onto her desk while the boss continues hovering beside her. The KitKat sits in front of her among the paperwork.",
+      "audio": "Paper rustling and office ambience, no clear speech.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 13.5,
+      "end_s": 18,
+      "label": "She points out the approval",
+      "description": "The woman indicates the paperwork while the boss holds a page. After the exchange, the boss straightens up and moves away.",
+      "audio": "Dialogue: \u201cYou did at six,\u201d with quiet office background.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 18,
+      "end_s": 23,
+      "label": "KitKat break",
+      "description": "Now alone at the desk, she centers the KitKat, opens the red wrapper, and breaks the chocolate wafer bar in half in a close-up product shot.",
+      "audio": "Wrapper opening and bar-snapping sounds, no dialogue.",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 23,
+      "end_s": 25,
+      "label": "She eats and relaxes",
+      "description": "The woman takes a bite of the KitKat and leans back in her chair with her eyes closed, holding the wrapper and bar.",
+      "audio": "Eating/ambient office sound, no words.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 25,
+      "end_s": 30,
+      "label": "One more task, already done",
+      "description": "A colleague stands beside her with another document and asks for one more thing. The woman looks upward while still holding the KitKat and replies with a small smile.",
+      "audio": "A colleague asks, \u201cCan you take one more thing\u201d; the woman answers, \u201cAlready did.\u201d",
+      "story_role": "resolution"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 7,
+      "end_s": 8,
+      "kind": "product",
+      "what": "Red KitKat bar placed on the desk."
+     },
+     {
+      "start_s": 18,
+      "end_s": 23,
+      "kind": "product",
+      "what": "Close-up of the KitKat wrapper and chocolate wafer bar as it is opened and broken."
+     },
+     {
+      "start_s": 20,
+      "end_s": 22,
+      "kind": "logo",
+      "what": "Nestl\u00e9 logo and large KitKat logo clearly visible on the red wrapper."
+     },
+     {
+      "start_s": 23,
+      "end_s": 30,
+      "kind": "product",
+      "what": "The woman eats and holds the KitKat bar and wrapper during the final exchange."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4335,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     }
+    },
+    "output_tokens": 1619,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 5954
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 8,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "The wide shot of the boss in the busy office cuts to the tired employee at her desk, starting the questioning scene."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "The boss is questioning her in the before frame, and the after frame begins her reaching into the desk for the KitKat."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "The KitKat has just been retrieved, then paperwork starts being placed over/around it, beginning the paperwork pile-up scene."
+     },
+     {
+      "boundary": 6,
+      "option": 0,
+      "reason": "The break shot of the KitKat being snapped cuts to her holding/eating it and relaxing."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 914,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     }
+    },
+    "output_tokens": 424,
+    "output_tokens_details": {
+     "reasoning_tokens": 273
+    },
+    "total_tokens": 1338
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 142,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 148,
+      "last_frame": 228
+     },
+     {
+      "event": 1,
+      "first_frame": 420,
+      "last_frame": 588
+     },
+     {
+      "event": 2,
+      "first_frame": 476,
+      "last_frame": 528
+     },
+     {
+      "event": 3,
+      "first_frame": 516,
+      "last_frame": 716
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 7656,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     }
+    },
+    "output_tokens": 1622,
+    "output_tokens_details": {
+     "reasoning_tokens": 1552
+    },
+    "total_tokens": 9278
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T14:02:02",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T14:02:30",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-14T14:02:30"
+}

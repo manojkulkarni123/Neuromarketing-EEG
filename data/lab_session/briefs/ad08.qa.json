@@ -1,0 +1,29 @@
+{
+ "stamp": {
+  "sessions": [
+   "p04"
+  ],
+  "instructions": "5cb4746dcf",
+  "scenes_status": "reviewed",
+  "db_built": "2026-11-23T09:52:01"
+ },
+ "qa": {
+  "What happened in the scene “Small local stores still struggle”?": {
+   "answer": "That scene explains that different versions were targeted by viewer pin code to show nearby stores, and that it was impossible to cover all stores. (p04, one viewing)",
+   "tool_calls": [
+    {
+     "tool": "get_scenes",
+     "args": {
+      "ad": "ad08",
+      "session": null
+     },
+     "result_chars": 22017
+    }
+   ],
+   "actions": [],
+   "unverified_numbers": [],
+   "seconds": 12.9,
+   "model": "gpt-5.4-mini"
+  }
+ }
+}

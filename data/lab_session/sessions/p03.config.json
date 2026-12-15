@@ -1,0 +1,62 @@
+{
+ "participant_id": "p03",
+ "order": "random",
+ "viewings": 2,
+ "baseline": true,
+ "notes": "",
+ "ads": [
+  {
+   "file": "ad06.mp4",
+   "questions": [
+    "liking",
+    "purchase_intent",
+    "seen_before"
+   ]
+  },
+  {
+   "file": "ad07.mp4",
+   "questions": [
+    "liking",
+    "purchase_intent",
+    "seen_before"
+   ]
+  },
+  {
+   "file": "ad08.mp4",
+   "questions": [
+    "liking",
+    "purchase_intent",
+    "seen_before"
+   ]
+  },
+  {
+   "file": "ad09.mp4",
+   "questions": [
+    "liking",
+    "purchase_intent",
+    "seen_before"
+   ]
+  }
+ ],
+ "questions": {
+  "liking": {
+   "id": "liking",
+   "text": "How much did you like this ad?",
+   "type": "scale9",
+   "anchors": "1 = not at all   ...   9 = very much"
+  },
+  "purchase_intent": {
+   "id": "purchase_intent",
+   "text": "How likely would you be to buy this product?",
+   "type": "scale9",
+   "anchors": "1 = very unlikely   ...   9 = very likely"
+  },
+  "seen_before": {
+   "id": "seen_before",
+   "text": "Had you seen this ad before today?",
+   "type": "yesno",
+   "anchors": "Y = yes        N = no"
+  }
+ },
+ "created": "2026-11-13T18:50:16"
+}

@@ -1,0 +1,63 @@
+Dropping flat channel(s): ['FLAT27']
+REFERENCE: shared noise detected but only 0 usable channels -- not re-referenced
+Electrode quality check (1-40Hz):
+  Fp1   12082.0uV  r_aux=0.36  BAD: amplitude far too high
+  Fp2   12787.7uV  r_aux=0.35  BAD: amplitude far too high
+  F7    12646.7uV  r_aux=0.38  BAD: amplitude far too high
+  F3    15983.7uV  r_aux=0.93  BAD: matches unconnected input
+  Fz    12709.6uV  r_aux=0.35  BAD: amplitude far too high
+  F4    11101.3uV  r_aux=0.41  BAD: amplitude far too high
+  F8    15981.1uV  r_aux=0.97  BAD: matches unconnected input
+  T3    14850.7uV  r_aux=0.24  BAD: amplitude far too high
+  C3    12786.9uV  r_aux=0.37  BAD: amplitude far too high
+  Cz    11341.0uV  r_aux=0.41  BAD: amplitude far too high
+  C4    22728.2uV  r_aux=0.82  BAD: matches unconnected input
+  T4    12549.7uV  r_aux=0.35  BAD: amplitude far too high
+  T5    14674.2uV  r_aux=0.25  BAD: amplitude far too high
+  P3    12757.8uV  r_aux=0.36  BAD: amplitude far too high
+  Pz    12916.9uV  r_aux=0.30  BAD: amplitude far too high
+  P4    12698.9uV  r_aux=0.35  BAD: amplitude far too high
+  T6    12214.8uV  r_aux=0.31  BAD: amplitude far too high
+  O1    17476.8uV  r_aux=0.59  BAD: amplitude far too high
+  O2    14819.8uV  r_aux=0.50  BAD: amplitude far too high
+Traceback (most recent call last):
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\pipeline\scene_values.py", line 751, in <module>
+    main()
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\pipeline\scene_values.py", line 745, in main
+    update_session(a.update, a.lag)
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\pipeline\scene_values.py", line 727, in update_session
+    process_session(db, session, scenes_by_ad, lag)
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\pipeline\scene_values.py", line 417, in process_session
+    cleaned = clean_raw(raw)
+              ^^^^^^^^^^^^^^
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\pipeline\preprocess_mne.py", line 244, in clean_raw
+    ica.fit(raw, verbose=False)
+  File "<decorator-gen-323>", line 10, in fit
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\mne\preprocessing\ica.py", line 718, in fit
+    picks = _picks_to_idx(
+            ^^^^^^^^^^^^^^
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\mne\_fiff\pick.py", line 1320, in _picks_to_idx
+    picks = _picks_str_to_idx(
+            ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\.venv\Lib\site-packages\mne\_fiff\pick.py", line 1406, in _picks_str_to_idx
+    raise ValueError(
+ValueError: picks (None, treated as "data") yielded no channels, consider passing picks explicitly
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure
+[h264 @ 0000026c8699e5c0] mmco: unref short failure

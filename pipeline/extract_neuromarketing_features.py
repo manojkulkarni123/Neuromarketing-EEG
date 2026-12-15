@@ -82,13 +82,14 @@ def choose_faa_pair(ch_names, bad=(), pairs=FAA_PAIRS):
 
 
 def choose_theta_channels(ch_names, bad=()):
-    """Fz, plus F3 and F4 only if BOTH are good (keeps the ROI left/right symmetric)."""
+    """Fz, plus F3 and F4 only if BOTH are good (keeps the ROI left/right symmetric).
+    Empty list when none is usable -- callers then report theta as not measurable
+    (p05, 2026-11-14: F3/Fz/F4 all lost contact; raising here used to abort the whole
+    analysis although attention/engagement/approach were fine)."""
     chans = [c for c in [_find(ch_names, "Fz", bad)] if c]
     f3, f4 = _find(ch_names, "F3", bad), _find(ch_names, "F4", bad)
     if f3 and f4:
         chans += [f3, f4]
-    if not chans:
-        raise RuntimeError(f"No usable frontal-midline channel for theta (bad: {list(bad)}).")
     return chans
 
 
@@ -125,6 +126,8 @@ def sliding_window_features(raw, window_s=WINDOW_S, step_s=STEP_S,
         print(f"FAA SKIPPED: {e}")  # no valid pair -> report no FAA rather than a number from dead electrodes
         left_ch, right_ch = [], []
     mid_ch = choose_theta_channels(ch_names, bad)
+    if not mid_ch:
+        print(f"FRONTAL THETA SKIPPED: none of Fz / F3+F4 usable (bad: {list(bad)}).")
     post_ch = choose_posterior_channels(ch_names, bad)
     if not post_ch:
         print(f"POSTERIOR ALPHA SKIPPED: none of {POSTERIOR_PRIMARY + POSTERIOR_FALLBACK} usable.")
@@ -156,7 +159,7 @@ def sliding_window_features(raw, window_s=WINDOW_S, step_s=STEP_S,
         else:
             faa = np.nan
 
-        theta = np.log10(_band_power(segment[mid_idx], sfreq, theta_band).mean())
+        theta = np.log10(_band_power(segment[mid_idx], sfreq, theta_band).mean()) if mid_idx else np.nan
         post = np.log10(_band_power(segment[post_idx], sfreq, alpha_band).mean()) if post_idx else np.nan
         if eng_idx:
             eng = np.log10(_band_power(segment[eng_idx], sfreq, BETA_BAND).mean()

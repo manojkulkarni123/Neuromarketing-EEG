@@ -1,0 +1,89 @@
+{
+ "answer": "What the ad is:\nBudweiser “#BestBuds”: a puppy keeps returning to a Clydesdale, is adopted away, then the horses bring it back. Scenes are still draft, not human-reviewed.\nEEG is from 1 viewer, so this is a hypothesis, not a group result.\n\nWhat held attention:\n“The puppy is handed over for adoption” [t=21.77] was the strongest clean attention moment: attention +54.1%, 18.9 points above the ad’s typical scene.\n“The puppy finds the stable and meets a horse” [t=8.26] also stood out: attention +45.5%, 10.4 points above the ad’s typical scene.\n\nWhere attention dipped:\nThe end card, “Budweiser #BestBuds end card” [t=57.56], had attention +7.5%, 27.7 points below the ad’s typical scene, but it was within rest range, so we cannot tell it apart from ordinary resting wobble.\n“The puppy looks back from the car” [t=35.99] was also within rest range for attention, so avoid calling it a real low.\n\nThe brand moment:\nA subtle Budweiser cap logo appears during “The puppy returns to the ranch worker” [t=47.46].\nThe clear brand end card appears [t=57.64] with logo, Budweiser name, #BestBuds, and “Enjoy Responsibly”; effort there was -3.7 dB, 2.7 points below the ad’s typical scene.\n\nRatings vs brain:\nSelf-report was high liking, 8.0/9, but purchase intent was moderate, 4.0/9.\nWhole-ad brain values for this 1 viewer were attention +45.39%, alertness +14.46%, effort -1.07 dB, and wanting +0.06; wanting is weak evidence.\n\nWhat we would change (hypotheses):\nConsider bringing a clearer Budweiser cue into the high-attention adoption handover [t=21.77] or stable meeting [t=8.26], where the puppy emotion is already working.\nThe final red end card may be too separate from the emotional peak; test an earlier or more integrated brand reveal. Brightness, loudness, and cuts are confounds.\n\nHow sure we are:\nLow certainty: this rests on 1 EEG viewer, and several early scenes were too noisy to judge.\nScene timings use a two-marker estimate and can be off by ~0.1-0.3 s.\n\nTo settle this:\nRun an A/B test comparing current end-card-only branding vs earlier integrated branding, using attention and effort, with about 30-40 viewers for a reliable group result, per van Diepen et al. 2025.",
+ "actions": [],
+ "tool_calls": [
+  {
+   "tool": "get_ad_overview",
+   "args": {
+    "ad": "ad04"
+   },
+   "result_chars": 1412
+  },
+  {
+   "tool": "get_scenes",
+   "args": {
+    "ad": "ad04",
+    "session": null
+   },
+   "result_chars": 8888
+  },
+  {
+   "tool": "get_brand_moments",
+   "args": {
+    "ad": "ad04",
+    "session": null
+   },
+   "result_chars": 971
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad04",
+    "measure": "attention",
+    "session": null
+   },
+   "result_chars": 1160
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad04",
+    "measure": "effort",
+    "session": null
+   },
+   "result_chars": 1156
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad04",
+    "start_s": 21.77,
+    "end_s": 25.07,
+    "n": 2
+   },
+   "result_chars": 37
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad04",
+    "start_s": 57.56,
+    "end_s": 60.06,
+    "n": 2
+   },
+   "result_chars": 37
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad04",
+    "start_s": 8.26,
+    "end_s": 14.97,
+    "n": 2
+   },
+   "result_chars": 36
+  }
+ ],
+ "unverified_numbers": [],
+ "model": "gpt-5.5",
+ "seconds": 16.9,
+ "ad": "ad04",
+ "created": "2026-11-13T13:46:34",
+ "stamp": {
+  "sessions": [
+   "test1"
+  ],
+  "scenes_status": "draft",
+  "db_built": "2026-11-13T13:44:36"
+ }
+}

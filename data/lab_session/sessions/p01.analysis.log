@@ -1,0 +1,29 @@
+Dropping flat channel(s): ['FLAT27']
+REFERENCE: shared noise detected (channels 1.00 alike) -> re-referenced to the average of 12 usable channels ['Fp1', 'Fp2', 'F7', 'Fz', 'F4', 'T3', 'C4', 'T4', 'T5', 'P3', 'P4', 'T6']; now -0.10 alike
+Electrode quality check (1-40Hz):
+  Fp1      40.5uV  r_aux=0.17  ok
+  Fp2      48.6uV  r_aux=0.15  ok
+  F7       39.0uV  r_aux=0.06  ok
+  F3       20.2uV  r_aux=0.28  ok
+  Fz       32.9uV  r_aux=0.34  ok
+  F4       32.4uV  r_aux=0.19  ok
+  F8      722.0uV  r_aux=0.98  BAD: matches unconnected input
+  T3       31.7uV  r_aux=0.18  ok
+  C3     2746.1uV  r_aux=0.47  BAD: amplitude far too high
+  Cz     3939.1uV  r_aux=0.27  BAD: amplitude far too high
+  C4       34.7uV  r_aux=0.25  ok
+  T4       28.8uV  r_aux=0.19  ok
+  T5       20.5uV  r_aux=0.13  ok
+  P3       70.7uV  r_aux=0.08  ok
+  Pz      146.3uV  r_aux=0.18  ok
+  P4       22.4uV  r_aux=0.24  ok
+  T6       31.7uV  r_aux=0.29  ok
+  O1      486.5uV  r_aux=0.38  BAD: amplitude far too high
+  O2     2367.3uV  r_aux=0.23  BAD: amplitude far too high
+p01: posterior eyes-closed alpha ratios {'Pz': 5.29, 'P3': 2.82, 'P4': 4.36} -> attention uses ['Pz', 'P3', 'P4']
+ICA: blink proxy = mean of ['Fp1', 'Fp2'] (<4Hz), component correlations [0.103, 0.249, 0.256, 0.827, -0.078, -0.325, 0.172, 0.059, 0.054, 0.064, 0.075, -0.002], flagged [np.int64(3)] (|corr| > 0.5) as blink-related.
+p01/ad01: 6 scenes, timing = frame_log, on screen 32.11 s (file 32.08 s)
+p01/ad02: 9 scenes, timing = frame_log, on screen 61.19 s (file 61.60 s)
+p01/ad03: 9 scenes, timing = frame_log, on screen 90.30 s (file 90.40 s)
+p01/ad05: 9 scenes, timing = frame_log, on screen 52.00 s (file 52.02 s)
+database updated for p01 -> C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\neuro.db

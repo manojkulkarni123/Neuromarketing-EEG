@@ -1,0 +1,56 @@
+Dropping flat channel(s): ['FLAT27']
+REFERENCE: shared noise detected (channels 0.84 alike) -> re-referenced to the average of 10 usable channels ['Fp1', 'Fp2', 'F7', 'Fz', 'F4', 'C3', 'C4', 'P3', 'Pz', 'P4']; now 0.01 alike
+Electrode quality check (1-40Hz):
+  Fp1      39.0uV  r_aux=0.08  ok
+  Fp2      36.6uV  r_aux=0.08  ok
+  F7      149.7uV  r_aux=0.07  ok
+  F3      396.2uV  r_aux=0.39  BAD: amplitude far too high
+  Fz       28.0uV  r_aux=0.23  ok
+  F4       27.8uV  r_aux=0.11  ok
+  F8      338.0uV  r_aux=0.72  BAD: amplitude far too high
+  T3     1335.7uV  r_aux=0.09  BAD: amplitude far too high
+  C3       26.0uV  r_aux=0.12  ok
+  Cz      209.8uV  r_aux=0.63  BAD: amplitude far too high
+  C4       28.1uV  r_aux=0.10  ok
+  T4     1719.4uV  r_aux=0.19  BAD: amplitude far too high
+  T5     2440.6uV  r_aux=0.18  BAD: amplitude far too high
+  P3       43.7uV  r_aux=0.20  ok
+  Pz      132.0uV  r_aux=0.15  ok
+  P4       40.0uV  r_aux=0.13  ok
+  T6      505.2uV  r_aux=0.08  BAD: amplitude far too high
+  O1     2248.6uV  r_aux=0.24  BAD: amplitude far too high
+  O2     2518.9uV  r_aux=0.11  BAD: amplitude far too high
+p04: posterior eyes-closed alpha ratios {'Pz': 2.31, 'P3': 1.58, 'P4': 1.54} -> attention uses ['Pz', 'P3', 'P4']
+ICA: blink proxy = mean of ['Fp1', 'Fp2'] (<4Hz), component correlations [0.434, -0.485, -0.099, -0.682, 0.279, 0.004, 0.096, -0.099, -0.158], flagged [np.int64(3)] (|corr| > 0.5) as blink-related.
+p04/ad08: 15 scenes, timing = two_marker_estimate, on screen 137.16 s (file 136.96 s)
+p04/ad07: 4 scenes, timing = two_marker_estimate, on screen 15.00 s (file 15.00 s)
+p04/ad09: 10 scenes, timing = two_marker_estimate, on screen 72.31 s (file 72.30 s)
+p04/ad06: 7 scenes, timing = two_marker_estimate, on screen 30.04 s (file 30.03 s)
+p04/ad09 (viewing 2): 10 scenes, timing = two_marker_estimate
+p04/ad06 (viewing 2): 7 scenes, timing = two_marker_estimate
+p04/ad07 (viewing 2): 4 scenes, timing = two_marker_estimate
+p04/ad08 (viewing 2): 15 scenes, timing = two_marker_estimate
+p04/ad08: reliability -> attention: brand no clear difference, alertness: brand no clear difference, effort: brand no clear difference
+p04/ad07: reliability -> attention: brand no clear difference, alertness: brand no clear difference, effort: brand no clear difference
+p04/ad09: reliability -> attention: brand no clear difference, alertness: brand no clear difference, effort: brand no clear difference
+p04/ad06: reliability -> attention: brand not testable, alertness: brand not testable, effort: brand not testable
+database updated for p04 -> C:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\data\lab_session\neuro.db
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure
+[h264 @ 0000021d648e50c0] mmco: unref short failure

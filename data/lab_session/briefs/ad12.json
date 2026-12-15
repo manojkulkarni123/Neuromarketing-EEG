@@ -1,0 +1,96 @@
+{
+ "answer": "What the ad is:\nA late-night office skit for Nestlé KitKat: a stressed employee faces a boss, breaks a KitKat, then answers “Already did” after one more task. Brand appears as the red bar on the desk at [t=6.17] and the logo on the wrapper at [t=19.83].\n\nWhat held attention:\nVisual attention was highest when she ate and relaxed at [t=22.04], +20.4 points above the ad’s typical scene, and also rose at the start of the job-pressure setup [t=0.0]. The product break itself stayed ordinary for attention at [t=19.5].\n\nWhere attention dipped:\nVisual attention was lowest in the approval scene [t=12.5], -26.5 points vs the ad’s typical scene, and stayed low in the final punchline exchange [t=25.17]. Mental effort was also lowest at the KitKat break [t=19.5], below rest.\n\nThe brand moment:\nThe clearest brand moment was the close-up of the red wrapper and bar being opened and snapped at [t=19.83-22.04], with the logo fully visible. That scene also carried the strongest repeated Approach signal: above rest on both viewings.\n\nRatings vs brain:\nHe rated the ad 9/9 for liking and 9/9 for purchase intent, and his whole-ad brain response was positive too: Visual attention +20.78%, Engagement +12.65%, Mental effort -1.72 dB, Approach -0.11. The strongest brand scene matched that rating with repeated Approach at the KitKat break.\n\nWhat to test next:\nTest moving the logo and break closer to the payoff line, because the brand scene carried the repeated Approach response while the final exchange held attention only weakly. Test keeping the office-pressure setup, since the attention peak came from the calm-after-stress resolution rather than the brand close-up.\n\nEvidence:\n1 viewer, 1 viewing, scenes reviewed by human.",
+ "actions": [],
+ "tool_calls": [
+  {
+   "tool": "get_ad_overview",
+   "args": {
+    "ad": "ad12"
+   },
+   "result_chars": 2022
+  },
+  {
+   "tool": "get_scenes",
+   "args": {
+    "ad": "ad12",
+    "session": null
+   },
+   "result_chars": 11605
+  },
+  {
+   "tool": "get_brand_moments",
+   "args": {
+    "ad": "ad12",
+    "session": null
+   },
+   "result_chars": 868
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad12",
+    "measure": "attention",
+    "session": null
+   },
+   "result_chars": 1071
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad12",
+    "measure": "effort",
+    "session": null
+   },
+   "result_chars": 1046
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad12",
+    "start_s": 0,
+    "end_s": 5,
+    "n": 2
+   },
+   "result_chars": 35
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad12",
+    "start_s": 19.5,
+    "end_s": 22.04,
+    "n": 3
+   },
+   "result_chars": 43
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad12",
+    "start_s": 12.5,
+    "end_s": 19.5,
+    "n": 2
+   },
+   "result_chars": 37
+  }
+ ],
+ "unverified_numbers": [],
+ "model": "gpt-5.4-mini",
+ "seconds": 9.5,
+ "usage": {
+  "input_tokens": 22253,
+  "cached_input_tokens": 9216,
+  "output_tokens": 859,
+  "requests": 3
+ },
+ "ad": "ad12",
+ "created": "2026-11-23T00:07:49",
+ "stamp": {
+  "sessions": [
+   "p06"
+  ],
+  "instructions": "5cb4746dcf",
+  "scenes_status": "reviewed",
+  "db_built": "2026-11-14T14:23:44"
+ }
+}

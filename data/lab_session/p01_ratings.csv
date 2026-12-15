@@ -1,0 +1,5 @@
+order,ad,duration_s,liking,liking_rt_s,purchase_intent,purchase_intent_rt_s,seen_before,seen_before_rt_s
+1,ad01.mp4,32.028,4,11.016,3,6.447,0,3.265
+2,ad02.mp4,61.565,7,4.131,5,4.999,0,2.953
+3,ad03.mp4,90.351,8,1.789,8,3.475,0,1.592
+4,ad05.mp4,51.968,7,8.338,8,4.715,0,2.001

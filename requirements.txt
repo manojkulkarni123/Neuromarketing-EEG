@@ -1,15 +1,18 @@
-# Isolated environment for the neuromarketing (PsychoPy + LSL + MNE) pipeline.
-# See CLAUDE.md for why this is separate from the machine's global Python install.
-# Versions intentionally unpinned for psychopy/mne -- let pip's resolver pick
-# compatible versions; this venv is isolated so there's no risk to anything else.
+# Ad Copilot (EEG neuromarketing) -- Python packages.
+# install.bat installs the exact tested versions from requirements-tested.txt;
+# this file lists the same packages without versions, for a manual install.
+# Python 3.11 (64-bit) on Windows 10/11.
 
-psychopy
-pylsl
-pyxdf
-mne
-opencv-python
+psychopy        # stimulus task: shows the ads, collects ratings
+pylsl           # Lab Streaming Layer: receives the EEG stream from EEGStudio
+pyxdf           # reads .xdf recordings (optional input format)
+mne             # EEG filtering, ICA, spectra
 numpy
 scipy
 scikit-learn
 matplotlib
 pandas
+opencv-python   # video frames: scene-cut detector, thumbnails
+av              # PyAV: audio decoding for the scene labeller
+pillow          # images sent to the AI labeller / copilot
+openai          # AI scene labeller and copilot (needs OPENAI_API_KEY)

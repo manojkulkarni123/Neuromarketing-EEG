@@ -1,0 +1,24 @@
+[session] p08: 4 ad(s) in this order: ['ad11.mp4', 'ad07.mp4', 'ad11.mp4#2', 'ad07.mp4#2']; baseline on
+2026-11-23 22:46:25.278 (   0.054s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{ACD68449-C607-4BEF-8D6B-36749B310848}' (status: 2, multicast: 1
+2026-11-23 22:46:25.281 (   0.056s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{4D7FD01C-AC75-4558-8DE4-AC3A80F0B4C9}' (status: 2, multicast: 1
+2026-11-23 22:46:25.283 (   0.059s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{37217669-42DA-4657-A55B-0D995D328250}' (status: 1, multicast: 1
+2026-11-23 22:46:25.285 (   0.061s) [        B22FBECF]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 8
+2026-11-23 22:46:25.287 (   0.063s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{7D9990DB-ABE2-4B2A-ACDD-EB4FF45F36C9}' (status: 2, multicast: 1
+2026-11-23 22:46:25.289 (   0.064s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{583185E8-71B8-4CF6-B523-B6A89575785D}' (status: 2, multicast: 1
+2026-11-23 22:46:25.290 (   0.065s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{32A98B45-470A-4BB2-BFE2-37A6BA1CBFEC}' (status: 2, multicast: 1
+2026-11-23 22:46:25.291 (   0.066s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{6804E323-2EC9-4A0C-A9CB-02ED19A4E489}' (status: 2, multicast: 1
+2026-11-23 22:46:25.291 (   0.067s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{AD091B4D-696A-4C10-ACD7-32443A65FF28}' (status: 2, multicast: 1
+2026-11-23 22:46:25.292 (   0.068s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{8EF30EFE-FD65-4F8D-97D9-0A97CF5CE047}' (status: 2, multicast: 1
+2026-11-23 22:46:25.293 (   0.068s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{4F3AE037-F4D5-4F7E-BD05-D82AB87D43CB}' (status: 1, multicast: 1
+2026-11-23 22:46:25.294 (   0.069s) [        B22FBECF]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 66
+2026-11-23 22:46:25.294 (   0.070s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{74008A82-CF84-4F67-A84B-2A2A35025E2B}' (status: 2, multicast: 1
+2026-11-23 22:46:25.295 (   0.070s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{1DB0F52A-5855-477F-B370-F9DC991E75E1}' (status: 2, multicast: 1
+2026-11-23 22:46:25.296 (   0.071s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{4058EEA8-6020-4561-A2FE-0AD156185A3C}' (status: 1, multicast: 1
+2026-11-23 22:46:25.297 (   0.072s) [        B22FBECF]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 9
+2026-11-23 22:46:25.297 (   0.073s) [        B22FBECF]      netinterfaces.cpp:36    INFO| netif '{B61820FA-256C-11EE-9D07-806E6F6E6963}' (status: 1, multicast: 1
+2026-11-23 22:46:25.298 (   0.073s) [        B22FBECF]      netinterfaces.cpp:58    INFO| 	IPv6 ifindex 1
+2026-11-23 22:46:25.298 (   0.074s) [        B22FBECF]         api_config.cpp:124   INFO| Configuration loaded from C:\Users\manoj kulkarni/lsl_api/lsl_api.cfg
+2026-11-23 22:46:25.305 (   0.081s) [        B22FBECF]             common.cpp:82    INFO| git:42118f80ff9235be11cd54d24b3a25f576c34812/branch:refs/tags/v1.18.0.b5/build:Release/compiler:MSVC-19.29.30159.0/link:SHARED
+[recorder] using calibrated channel map (c:\Users\manoj kulkarni\OneDrive\Desktop\Major_Project\lab_task_psychopy\channel_map.json)
+[recorder] found 'Mitsar': 27 ch @ 250.0Hz, labels=['Fp1', 'Fp2', 'F7', 'F3', 'Fz', 'F4', 'F8', 'T3', 'C3', 'Cz', 'C4', 'T4', 'T5', 'P3', 'Pz', 'P4', 'T6', 'O1', 'O2', 'AUX20', 'AUX21', 'AUX22', 'AUX23', 'AUX24', 'AUX25', 'AUX26', 'FLAT27']
+[marker] session_start

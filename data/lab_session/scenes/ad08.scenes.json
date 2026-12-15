@@ -1,0 +1,969 @@
+{
+ "video": "ad08.mp4",
+ "fps": 25.0,
+ "n_frames": 3424,
+ "duration_s": 136.96,
+ "status": "draft",
+ "created": "2026-11-13T18:30:36",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Cadbury Celebrations",
+  "product": "Cadbury Celebrations Diwali gift boxes / #NotJustACadburyAd campaign",
+  "summary": "The ad contrasts large businesses recovering with online sales against small local shops still struggling after lockdowns. It presents Cadbury Celebrations\u2019 #NotJustACadburyAd campaign, where Shah Rukh Khan appears in customized ads naming local stores. The film explains how machine learning recreated his face and voice to generate many local versions, then shows a 2.0 platform that lets small business owners create and share their own personalized ads. It ends with shopkeepers reacting and a Diwali message encouraging viewers to make the shops near them part of the celebration.",
+  "audio_summary": "A documentary-style voice-over explains the problem, the campaign idea, the AI personalization, targeting by pin code, and the self-service 2.0 tool. Example ad dialogue from Shah Rukh Khan names different local stores for clothes, footwear, glasses, electronics, and sweets. Shopkeepers give short testimonial lines, and Shah Rukh Khan closes by saying small stores deserve a happy Diwali. Music and sound design swell around transitions and brand/title cards.",
+  "brand_spoken_forms": [
+   "Cadbury",
+   "Cadbury Celebrations",
+   "Not Just a Cadbury Ad",
+   "Not Just a Cadbury Ad 2.0"
+  ]
+ },
+ "audio_file": "ad08.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 145,
+   "start_s": 0.0,
+   "end_s": 5.8,
+   "dur_s": 5.8,
+   "label": "Big brands recover online",
+   "description": "A pale screen gives way to e-commerce pages showing a women\u2019s dress product page and large sale graphics such as \u201cMEGA SALE\u201d and \u201cBIGGEST DIWALI SALE 20% OFF.\u201d",
+   "audio": "Voice-over says big businesses and brands that suffered during the pandemic found their way back.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -14.6,
+    "loudness_db_max": -5.1,
+    "loud_jumps": [
+     1.05
+    ],
+    "n_words": 13,
+    "text": "Big businesses and brands that suffered during the pandemic found their way back"
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 145,
+   "end_frame": 418,
+   "start_s": 5.8,
+   "end_s": 16.72,
+   "dur_s": 10.92,
+   "label": "Small local stores still struggle",
+   "description": "Street-front shops and interiors are shown: a small general store, an optician, a footwear shop, clothing shops, and shopkeepers inside their stores. Several shopkeepers are seen speaking to camera or working quietly.",
+   "audio": "Voice-over says smaller stores still suffer; shopkeepers describe lockdown as a tough phase and the worst days they had seen.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -16.9,
+    "loudness_db_max": -5.5,
+    "loud_jumps": [
+     6.15,
+     9.45,
+     12.25,
+     12.9
+    ],
+    "n_words": 29,
+    "text": "But the smaller stores still suffer This lockdown has been a real tough phase of my life I mean I have seen bad days but this was the worst"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 7,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 418,
+   "end_frame": 591,
+   "start_s": 16.72,
+   "end_s": 23.64,
+   "dur_s": 6.92,
+   "label": "Previous Diwali effort and return",
+   "description": "A grid of many ad-like video tiles featuring shop names appears, followed by a Diwali-lit market street with signboards and lights.",
+   "audio": "Voice-over says that last year they helped small businesses through Diwali and decided to bring it back this year.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -12.2,
+    "loudness_db_max": -4.4,
+    "loud_jumps": [
+     17.15,
+     17.7,
+     20.95
+    ],
+    "n_words": 17,
+    "text": "Last year we helped small businesses through Diwali So this year we decided to bring it back"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 591,
+   "end_frame": 708,
+   "start_s": 23.64,
+   "end_s": 28.32,
+   "dur_s": 4.68,
+   "label": "Campaign title reveal",
+   "description": "A purple Cadbury-branded graphic screen appears with moving picture tiles, then the centered title \u201cCadbury Celebrations #NotJustACadburyAd.\u201d",
+   "audio": "Voice-over says, \u201cPresenting #NotJustACadburyAd.\u201d",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -14.4,
+    "loudness_db_max": -4.1,
+    "loud_jumps": [
+     23.75,
+     28.25
+    ],
+    "n_words": 7,
+    "text": "Presenting not just a Cadbury ad This"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 708,
+   "end_frame": 1255,
+   "start_s": 28.32,
+   "end_s": 50.2,
+   "dur_s": 21.88,
+   "label": "India\u2019s biggest brand ambassador for small businesses",
+   "description": "Shah Rukh Khan is shown in a cream festive outfit in a warm home setting. His footage multiplies into many tiles, then he is seen looking in a mirror as the narration introduces the campaign idea.",
+   "audio": "Voice-over says the campaign helped hundreds of small businesses by making India\u2019s biggest brand ambassador their brand ambassador; Shah Rukh Khan says a short line to camera.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -13.1,
+    "loudness_db_max": -4.4,
+    "loud_jumps": [],
+    "n_words": 17,
+    "text": "Diwali we helped hundreds of small businesses by making India's biggest brand ambassador be their brand ambassador"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 1255,
+   "end_frame": 1744,
+   "start_s": 50.2,
+   "end_s": 69.76,
+   "dur_s": 19.56,
+   "label": "Example ad names optician, electronics, and sweets stores",
+   "description": "A close-up of sunglasses appears, then Shah Rukh Khan recommends an optician, an electronics store, and takes a selfie with a phone. A woman asks whether he brought sweets; he answers and names a nearby kirana store. Cadbury Celebrations gift boxes are then shown on a table.",
+   "audio": "Dialogue promotes sunglasses from a nearby optician, a smartphone from Siddhivinayak Electronics, and sweets from Roshan Kirana; a woman asks about sweets and he replies.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -16.7,
+    "loudness_db_max": -4.4,
+    "loud_jumps": [
+     50.65,
+     63.85,
+     64.4,
+     65.7,
+     67.9,
+     68.45
+    ],
+    "n_words": 55,
+    "text": "Buy your stylish glasses from the Heaven Eye optician next door Buy the latest smartphone from Siddhi Vinayak Electronics and post an amazing selfie What are you doing Did you bring sweets or not Of course I did From the Roshan Kirana near me You should also buy your sweets from there We used machine"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 8,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 1744,
+   "end_frame": 1896,
+   "start_s": 69.76,
+   "end_s": 75.84,
+   "dur_s": 6.08,
+   "label": "How the personalized ads were made",
+   "description": "Cadbury Celebrations boxes are shown, followed by visual overlays on Shah Rukh Khan\u2019s face, face grids, voice/face analysis graphics, and local store-name text overlays. A Rephrase.ai mark appears in the corner.",
+   "audio": "Voice-over says machine learning was used to recreate Shah Rukh Khan\u2019s face and voice so local store names could be inserted into the ads.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -10.1,
+    "loudness_db_max": -5.2,
+    "loud_jumps": [],
+    "n_words": 17,
+    "text": "learning to recreate Shah Rukh Khan's face and voice to take the local store names in the"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 1896,
+   "end_frame": 2275,
+   "start_s": 75.84,
+   "end_s": 91.0,
+   "dur_s": 15.16,
+   "label": "Many localized versions of the same ad",
+   "description": "The same Shah Rukh Khan shot is shown repeatedly with different on-screen store names such as Choice of Fashion, Aajkal fashion, Royal fashion, MK cloth, and Laxmi collection.",
+   "audio": "The ad line repeats with different local clothing store names, demonstrating multiple personalized versions.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -14.1,
+    "loudness_db_max": -4.8,
+    "loud_jumps": [
+     81.1,
+     89.1
+    ],
+    "n_words": 30,
+    "text": "ads This Diwali you should also shop for clothes from the Choice of Fashion near you You should also shop for clothes from the Fashion of Emporium near you Different"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 8,
+   "start_frame": 2275,
+   "end_frame": 2601,
+   "start_s": 91.0,
+   "end_s": 104.04,
+   "dur_s": 13.04,
+   "label": "Targeting viewers by pin code",
+   "description": "The single ad multiplies into many tiles, then a purple interface shows different electronics-store ad versions with map-pin icons and pin codes. More store-pin icons spread across the purple background before the narration says not every store can be covered.",
+   "audio": "Voice-over explains that different versions with local store names were targeted by viewer pin code to show nearby stores, but it was impossible to cover all stores.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -10.1,
+    "loudness_db_max": -4.7,
+    "loud_jumps": [],
+    "n_words": 33,
+    "text": "versions of the same ad with local store names were targeted as per the pin code of the viewer showing them only the nearby stores But it is impossible to cover all the"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 9,
+   "start_frame": 2601,
+   "end_frame": 2745,
+   "start_s": 104.04,
+   "end_s": 109.8,
+   "dur_s": 5.76,
+   "label": "#NotJustACadburyAd 2.0 self-service tool",
+   "description": "A purple page labeled \u201c#NotJustACadburyAd 2.0\u201d appears, followed by a form interface where a user selects location, category, favorite local store, accepts terms, and sees a message that the personalized video will be sent on WhatsApp.",
+   "audio": "Voice-over says they gave people the power to create their own version of #NotJustACadburyAd.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -10.9,
+    "loudness_db_max": -5,
+    "loud_jumps": [],
+    "n_words": 17,
+    "text": "stores So we gave the power to the people to create their own version of not just"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 4,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 10,
+   "start_frame": 2745,
+   "end_frame": 3013,
+   "start_s": 109.8,
+   "end_s": 120.52,
+   "dur_s": 10.72,
+   "label": "Small businesses share their custom ads",
+   "description": "A generated Shah Rukh Khan video loads, then appears in a WhatsApp chat. Multiple phone screens show the video being forwarded to groups, and a social media post mockup shows the ad on a page.",
+   "audio": "Voice-over says any small business owner could promote their store through social media networks like WhatsApp forwards and other pages.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -10.1,
+    "loudness_db_max": -4.3,
+    "loud_jumps": [],
+    "n_words": 25,
+    "text": "a Cadbury ad Any small business owner could promote their stores through their own social media networks like Whatsapp forwards and other social media pages"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 11,
+   "start_frame": 3013,
+   "end_frame": 3173,
+   "start_s": 120.52,
+   "end_s": 126.92,
+   "dur_s": 6.4,
+   "label": "Shopkeeper reactions",
+   "description": "Several shopkeepers are shown in their stores: a clothing shop owner among stacked garments, another fabric-store owner, a smiling man with a mask under his chin, and a kirana shopkeeper behind a counter.",
+   "audio": "A shopkeeper says he cannot believe Shah Rukh Khan made an ad for his store; another line says he brought sweets from the shop. Music continues underneath.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -10.7,
+    "loudness_db_max": -4.5,
+    "loud_jumps": [],
+    "n_words": 9,
+    "text": "Shah Rukh Khan has brought sweets from my shop"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 6,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 12,
+   "start_frame": 3173,
+   "end_frame": 3289,
+   "start_s": 126.92,
+   "end_s": 131.56,
+   "dur_s": 4.64,
+   "label": "Closing Diwali appeal",
+   "description": "Shah Rukh Khan sits on a sofa in the warm festive home setting and speaks to camera; the shot begins to blur/zoom toward the transition.",
+   "audio": "Shah Rukh Khan says the small stores around us deserve to have a happy Diwali.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -11.9,
+    "loudness_db_max": -6.9,
+    "loud_jumps": [],
+    "n_words": 11,
+    "text": "The Diwali of the shops near you should also be sweet"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 13,
+   "start_frame": 3289,
+   "end_frame": 3424,
+   "start_s": 131.56,
+   "end_s": 136.96,
+   "dur_s": 5.4,
+   "label": "Final brand end card",
+   "description": "Purple Cadbury graphics return with a collage of small-shop and campaign images, ending on a clean purple card with the Cadbury Celebrations logo and \u201c#NotJustACadburyAd.\u201d",
+   "audio": "Voice-over/closing line says \u201cCadbury Celebrations. Not just a Cadbury ad.\u201d Music continues to the end.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -11.4,
+    "loudness_db_max": -4.1,
+    "loud_jumps": [],
+    "n_words": 5,
+    "text": "Not just a Cadbury ad"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 3,
+   "end_frame": 583,
+   "kind": "logo",
+   "what": "Cadbury Celebrations logo watermark appears in the upper-left corner during the opening documentary footage.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 0.12,
+   "end_s": 23.32
+  },
+  {
+   "start_frame": 594,
+   "end_frame": 708,
+   "kind": "brand_text",
+   "what": "Purple campaign title screen shows \u201cCadbury Celebrations #NotJustACadburyAd.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 23.76,
+   "end_s": 28.32
+  },
+  {
+   "start_frame": 594,
+   "end_frame": 708,
+   "kind": "tagline",
+   "what": "Hashtag/tagline \u201c#NotJustACadburyAd\u201d is displayed prominently.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 23.76,
+   "end_s": 28.32
+  },
+  {
+   "start_frame": 614,
+   "end_frame": 664,
+   "kind": "spoken_brand",
+   "what": "\"not just a Cadbury ad\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 24.56,
+   "end_s": 26.56
+  },
+  {
+   "start_frame": 711,
+   "end_frame": 1756,
+   "kind": "logo",
+   "what": "Cadbury Celebrations logo watermark appears on the sample Shah Rukh Khan ad frames.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 28.44,
+   "end_s": 70.24
+  },
+  {
+   "start_frame": 1719,
+   "end_frame": 1742,
+   "kind": "product",
+   "what": "Cadbury Celebrations gift boxes are shown on a table in a product-style shot.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 68.76,
+   "end_s": 69.68
+  },
+  {
+   "start_frame": 1719,
+   "end_frame": 1742,
+   "kind": "logo",
+   "what": "Cadbury Celebrations branding is visible on the gift boxes.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 68.76,
+   "end_s": 69.68
+  },
+  {
+   "start_frame": 1737,
+   "end_frame": 2286,
+   "kind": "logo",
+   "what": "Cadbury Celebrations logo watermark remains visible while the AI-personalization examples are shown.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 69.48,
+   "end_s": 91.44
+  },
+  {
+   "start_frame": 2602,
+   "end_frame": 2605,
+   "kind": "brand_text",
+   "what": "Screen headline reads \u201c#NotJustACadburyAd 2.0\u201d with Cadbury Celebrations branding.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 104.08,
+   "end_s": 104.2
+  },
+  {
+   "start_frame": 2723,
+   "end_frame": 2771,
+   "kind": "spoken_brand",
+   "what": "\"not just a Cadbury ad\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 108.92,
+   "end_s": 110.84
+  },
+  {
+   "start_frame": 2735,
+   "end_frame": 2742,
+   "kind": "brand_text",
+   "what": "The form text mentions \u201cMondelez (Cadbury)\u201d and references #NotJustACadburyAd.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 109.4,
+   "end_s": 109.68
+  },
+  {
+   "start_frame": 2737,
+   "end_frame": 3284,
+   "kind": "logo",
+   "what": "Cadbury Celebrations watermark appears during the generated-video sharing sequence, shopkeeper reactions, and closing Shah Rukh Khan message.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 109.48,
+   "end_s": 131.36
+  },
+  {
+   "start_frame": 3339,
+   "end_frame": 3424,
+   "kind": "brand_text",
+   "what": "Final purple end card shows \u201cCadbury Celebrations #NotJustACadburyAd.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 133.56,
+   "end_s": 136.96
+  },
+  {
+   "start_frame": 3339,
+   "end_frame": 3424,
+   "kind": "logo",
+   "what": "Cadbury Celebrations logo is centered on the final end card.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 133.56,
+   "end_s": 136.96
+  },
+  {
+   "start_frame": 3339,
+   "end_frame": 3424,
+   "kind": "tagline",
+   "what": "Final hashtag/tagline \u201c#NotJustACadburyAd\u201d is displayed.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 133.56,
+   "end_s": 136.96
+  },
+  {
+   "start_frame": 3353,
+   "end_frame": 3396,
+   "kind": "spoken_brand",
+   "what": "\"Not just a Cadbury ad\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 134.12,
+   "end_s": 135.84
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 75,
+   "reply": {
+    "brand": "Cadbury Celebrations",
+    "product": "Cadbury Celebrations Diwali gift boxes / #NotJustACadburyAd campaign",
+    "summary": "The ad contrasts large businesses recovering with online sales against small local shops still struggling after lockdowns. It presents Cadbury Celebrations\u2019 #NotJustACadburyAd campaign, where Shah Rukh Khan appears in customized ads naming local stores. The film explains how machine learning recreated his face and voice to generate many local versions, then shows a 2.0 platform that lets small business owners create and share their own personalized ads. It ends with shopkeepers reacting and a Diwali message encouraging viewers to make the shops near them part of the celebration.",
+    "audio_summary": "A documentary-style voice-over explains the problem, the campaign idea, the AI personalization, targeting by pin code, and the self-service 2.0 tool. Example ad dialogue from Shah Rukh Khan names different local stores for clothes, footwear, glasses, electronics, and sweets. Shopkeepers give short testimonial lines, and Shah Rukh Khan closes by saying small stores deserve a happy Diwali. Music and sound design swell around transitions and brand/title cards.",
+    "brand_spoken_forms": [
+     "Cadbury",
+     "Cadbury Celebrations",
+     "Not Just a Cadbury Ad",
+     "Not Just a Cadbury Ad 2.0"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 6.5,
+      "label": "Big brands recover online",
+      "description": "A pale screen gives way to e-commerce pages showing a women\u2019s dress product page and large sale graphics such as \u201cMEGA SALE\u201d and \u201cBIGGEST DIWALI SALE 20% OFF.\u201d",
+      "audio": "Voice-over says big businesses and brands that suffered during the pandemic found their way back.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 6.5,
+      "end_s": 17.5,
+      "label": "Small local stores still struggle",
+      "description": "Street-front shops and interiors are shown: a small general store, an optician, a footwear shop, clothing shops, and shopkeepers inside their stores. Several shopkeepers are seen speaking to camera or working quietly.",
+      "audio": "Voice-over says smaller stores still suffer; shopkeepers describe lockdown as a tough phase and the worst days they had seen.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 17.5,
+      "end_s": 23.5,
+      "label": "Previous Diwali effort and return",
+      "description": "A grid of many ad-like video tiles featuring shop names appears, followed by a Diwali-lit market street with signboards and lights.",
+      "audio": "Voice-over says that last year they helped small businesses through Diwali and decided to bring it back this year.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 23.5,
+      "end_s": 28.2,
+      "label": "Campaign title reveal",
+      "description": "A purple Cadbury-branded graphic screen appears with moving picture tiles, then the centered title \u201cCadbury Celebrations #NotJustACadburyAd.\u201d",
+      "audio": "Voice-over says, \u201cPresenting #NotJustACadburyAd.\u201d",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 28.2,
+      "end_s": 36.8,
+      "label": "India\u2019s biggest brand ambassador for small businesses",
+      "description": "Shah Rukh Khan is shown in a cream festive outfit in a warm home setting. His footage multiplies into many tiles, then he is seen looking in a mirror as the narration introduces the campaign idea.",
+      "audio": "Voice-over says the campaign helped hundreds of small businesses by making India\u2019s biggest brand ambassador their brand ambassador; Shah Rukh Khan says a short line to camera.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 36.8,
+      "end_s": 50.5,
+      "label": "Example ad names local fashion and footwear stores",
+      "description": "Within a framed ad against a tiled background, Shah Rukh Khan speaks directly to camera from a home interior. He recommends buying clothes from a nearby fashion store, then sitting on a sofa he mentions Empire Footwear and buying shoes there.",
+      "audio": "Shah Rukh Khan\u2019s ad dialogue names local clothing and footwear stores and asks viewers to shop from them.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 50.5,
+      "end_s": 69,
+      "label": "Example ad names optician, electronics, and sweets stores",
+      "description": "A close-up of sunglasses appears, then Shah Rukh Khan recommends an optician, an electronics store, and takes a selfie with a phone. A woman asks whether he brought sweets; he answers and names a nearby kirana store. Cadbury Celebrations gift boxes are then shown on a table.",
+      "audio": "Dialogue promotes sunglasses from a nearby optician, a smartphone from Siddhivinayak Electronics, and sweets from Roshan Kirana; a woman asks about sweets and he replies.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 69,
+      "end_s": 76.5,
+      "label": "How the personalized ads were made",
+      "description": "Cadbury Celebrations boxes are shown, followed by visual overlays on Shah Rukh Khan\u2019s face, face grids, voice/face analysis graphics, and local store-name text overlays. A Rephrase.ai mark appears in the corner.",
+      "audio": "Voice-over says machine learning was used to recreate Shah Rukh Khan\u2019s face and voice so local store names could be inserted into the ads.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 76.5,
+      "end_s": 90.5,
+      "label": "Many localized versions of the same ad",
+      "description": "The same Shah Rukh Khan shot is shown repeatedly with different on-screen store names such as Choice of Fashion, Aajkal fashion, Royal fashion, MK cloth, and Laxmi collection.",
+      "audio": "The ad line repeats with different local clothing store names, demonstrating multiple personalized versions.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 90.5,
+      "end_s": 103.5,
+      "label": "Targeting viewers by pin code",
+      "description": "The single ad multiplies into many tiles, then a purple interface shows different electronics-store ad versions with map-pin icons and pin codes. More store-pin icons spread across the purple background before the narration says not every store can be covered.",
+      "audio": "Voice-over explains that different versions with local store names were targeted by viewer pin code to show nearby stores, but it was impossible to cover all stores.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 103.5,
+      "end_s": 110.5,
+      "label": "#NotJustACadburyAd 2.0 self-service tool",
+      "description": "A purple page labeled \u201c#NotJustACadburyAd 2.0\u201d appears, followed by a form interface where a user selects location, category, favorite local store, accepts terms, and sees a message that the personalized video will be sent on WhatsApp.",
+      "audio": "Voice-over says they gave people the power to create their own version of #NotJustACadburyAd.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 110.5,
+      "end_s": 119.8,
+      "label": "Small businesses share their custom ads",
+      "description": "A generated Shah Rukh Khan video loads, then appears in a WhatsApp chat. Multiple phone screens show the video being forwarded to groups, and a social media post mockup shows the ad on a page.",
+      "audio": "Voice-over says any small business owner could promote their store through social media networks like WhatsApp forwards and other pages.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 119.8,
+      "end_s": 127.5,
+      "label": "Shopkeeper reactions",
+      "description": "Several shopkeepers are shown in their stores: a clothing shop owner among stacked garments, another fabric-store owner, a smiling man with a mask under his chin, and a kirana shopkeeper behind a counter.",
+      "audio": "A shopkeeper says he cannot believe Shah Rukh Khan made an ad for his store; another line says he brought sweets from the shop. Music continues underneath.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 127.5,
+      "end_s": 132.5,
+      "label": "Closing Diwali appeal",
+      "description": "Shah Rukh Khan sits on a sofa in the warm festive home setting and speaks to camera; the shot begins to blur/zoom toward the transition.",
+      "audio": "Shah Rukh Khan says the small stores around us deserve to have a happy Diwali.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 132.5,
+      "end_s": 136.96,
+      "label": "Final brand end card",
+      "description": "Purple Cadbury graphics return with a collage of small-shop and campaign images, ending on a clean purple card with the Cadbury Celebrations logo and \u201c#NotJustACadburyAd.\u201d",
+      "audio": "Voice-over/closing line says \u201cCadbury Celebrations. Not just a Cadbury ad.\u201d Music continues to the end.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 0,
+      "end_s": 23.5,
+      "kind": "logo",
+      "what": "Cadbury Celebrations logo watermark appears in the upper-left corner during the opening documentary footage."
+     },
+     {
+      "start_s": 23.5,
+      "end_s": 28.2,
+      "kind": "brand_text",
+      "what": "Purple campaign title screen shows \u201cCadbury Celebrations #NotJustACadburyAd.\u201d"
+     },
+     {
+      "start_s": 23.5,
+      "end_s": 28.2,
+      "kind": "tagline",
+      "what": "Hashtag/tagline \u201c#NotJustACadburyAd\u201d is displayed prominently."
+     },
+     {
+      "start_s": 28.2,
+      "end_s": 69,
+      "kind": "logo",
+      "what": "Cadbury Celebrations logo watermark appears on the sample Shah Rukh Khan ad frames."
+     },
+     {
+      "start_s": 69,
+      "end_s": 70.5,
+      "kind": "product",
+      "what": "Cadbury Celebrations gift boxes are shown on a table in a product-style shot."
+     },
+     {
+      "start_s": 69,
+      "end_s": 70.5,
+      "kind": "logo",
+      "what": "Cadbury Celebrations branding is visible on the gift boxes."
+     },
+     {
+      "start_s": 71,
+      "end_s": 90.5,
+      "kind": "logo",
+      "what": "Cadbury Celebrations logo watermark remains visible while the AI-personalization examples are shown."
+     },
+     {
+      "start_s": 103.5,
+      "end_s": 105.5,
+      "kind": "brand_text",
+      "what": "Screen headline reads \u201c#NotJustACadburyAd 2.0\u201d with Cadbury Celebrations branding."
+     },
+     {
+      "start_s": 109,
+      "end_s": 110.5,
+      "kind": "brand_text",
+      "what": "The form text mentions \u201cMondelez (Cadbury)\u201d and references #NotJustACadburyAd."
+     },
+     {
+      "start_s": 111,
+      "end_s": 132.5,
+      "kind": "logo",
+      "what": "Cadbury Celebrations watermark appears during the generated-video sharing sequence, shopkeeper reactions, and closing Shah Rukh Khan message."
+     },
+     {
+      "start_s": 132.5,
+      "end_s": 136.96,
+      "kind": "brand_text",
+      "what": "Final purple end card shows \u201cCadbury Celebrations #NotJustACadburyAd.\u201d"
+     },
+     {
+      "start_s": 132.5,
+      "end_s": 136.96,
+      "kind": "logo",
+      "what": "Cadbury Celebrations logo is centered on the final end card."
+     },
+     {
+      "start_s": 132.5,
+      "end_s": 136.96,
+      "kind": "tagline",
+      "what": "Final hashtag/tagline \u201c#NotJustACadburyAd\u201d is displayed."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 9996,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 3302,
+    "output_tokens_details": {
+     "reasoning_tokens": 1034
+    },
+    "total_tokens": 13298
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 48,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "The online big-brand sale graphic cuts to a small local storefront, starting the local-store struggle scene."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "The local shop/interview shot ends and the montage of the previous Diwali campaign begins."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "The festive street/previous campaign material cuts to the plain purple campaign-title background."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "The title card ends and Shah Rukh Khan appears, beginning the brand-ambassador section."
+     },
+     {
+      "boundary": 6,
+      "option": 0,
+      "reason": "The fashion/footwear example ends with SRK speaking, then the next product-example setup begins."
+     },
+     {
+      "boundary": 7,
+      "option": 1,
+      "reason": "The localized product example gives way to SRK explaining the machine-learning personalization process."
+     },
+     {
+      "boundary": 8,
+      "option": 0,
+      "reason": "The AI/face-recreation explanation shot cuts to the finished localized ad version."
+     },
+     {
+      "boundary": 10,
+      "option": 0,
+      "reason": "The pin-code targeting/purple explanation card cuts to the #NotJustACadburyAd 2.0 self-service tool screen."
+     },
+     {
+      "boundary": 11,
+      "option": 0,
+      "reason": "The submitted self-service form gives way to the generated personalized ad preview, beginning the custom-ad sharing section."
+     },
+     {
+      "boundary": 12,
+      "option": 0,
+      "reason": "The social post/custom ad scene cuts to a shopkeeper testimonial."
+     },
+     {
+      "boundary": 13,
+      "option": 0,
+      "reason": "The shopkeeper reaction shot ends and SRK\u2019s closing Diwali appeal begins."
+     },
+     {
+      "boundary": 14,
+      "option": 2,
+      "reason": "SRK\u2019s closing appeal transitions into the purple final brand-card animation."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4306,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2730,
+    "output_tokens_details": {
+     "reasoning_tokens": 2368
+    },
+    "total_tokens": 7036
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 457,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 3,
+      "last_frame": 582
+     },
+     {
+      "event": 1,
+      "first_frame": 594,
+      "last_frame": 707
+     },
+     {
+      "event": 2,
+      "first_frame": 594,
+      "last_frame": 707
+     },
+     {
+      "event": 3,
+      "first_frame": 711,
+      "last_frame": 1755
+     },
+     {
+      "event": 4,
+      "first_frame": 1719,
+      "last_frame": 1741
+     },
+     {
+      "event": 5,
+      "first_frame": 1719,
+      "last_frame": 1741
+     },
+     {
+      "event": 6,
+      "first_frame": 1737,
+      "last_frame": 2285
+     },
+     {
+      "event": 7,
+      "first_frame": 2602,
+      "last_frame": 2604
+     },
+     {
+      "event": 8,
+      "first_frame": 2735,
+      "last_frame": 2741
+     },
+     {
+      "event": 9,
+      "first_frame": 2737,
+      "last_frame": 3283
+     },
+     {
+      "event": 10,
+      "first_frame": 3339,
+      "last_frame": 3422
+     },
+     {
+      "event": 11,
+      "first_frame": 3339,
+      "last_frame": 3422
+     },
+     {
+      "event": 12,
+      "first_frame": 3339,
+      "last_frame": 3422
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 24696,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 6285,
+    "output_tokens_details": {
+     "reasoning_tokens": 6070
+    },
+    "total_tokens": 30981
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T01:50:36",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:50:56",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:51:02",
+   "approve": true
+  },
+  {
+   "saved": "2026-11-23T22:42:29",
+   "approve": false
+  }
+ ]
+}

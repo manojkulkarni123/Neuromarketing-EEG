@@ -1,0 +1,1149 @@
+{
+ "video": "ad10.mp4",
+ "fps": 25.0,
+ "n_frames": 2101,
+ "duration_s": 84.04,
+ "status": "reviewed",
+ "created": "2026-11-14T09:30:47",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Bosch",
+  "product": "Bosch Internet of Things / connected smart-home and mobility solutions",
+  "summary": "A music-video style ad introduces \u201cThe Internet of Things\u201d and follows a young man as he sings and dances through a highly connected day: waking up, starting coffee from his phone, using robotic lawn and floor cleaners, controlling heat, interacting with a connected car, checking groceries and preheating an oven remotely. The refrain repeats \u201cIoT\u201d and \u201cLike a Bosch,\u201d ending with the message that Bosch offers connectivity solutions for a smarter future, followed by the Bosch logo, \u201cInvented for life,\u201d and iot.bosch.com.",
+  "audio_summary": "Mostly a rhythmic sung jingle/rap with repeated \u201cIoT\u201d chants and \u201cLike a Bosch.\u201d Early title moments are quiet with music hits; the main vocal begins around 10 s. The lyrics describe connected devices handling daily tasks. The final spoken/sung message says \u201cWith many connectivity solutions for a smarter future. From Bosch,\u201d then music continues over Bosch end cards and legal text.",
+  "brand_spoken_forms": [
+   "Bosch",
+   "Like a Bosch",
+   "IoT",
+   "Internet of Things",
+   "Bosch IoT"
+  ]
+ },
+ "audio_file": "ad10.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 145,
+   "start_s": 0.0,
+   "end_s": 5.8,
+   "dur_s": 5.8,
+   "label": "Internet of Things title card",
+   "description": "A blue sky background with tree branches shows the title text \u201cThe INTERNET of Things PRESENTS.\u201d",
+   "audio": "Very quiet opening ambience/music, no words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -47.1,
+    "loudness_db_max": -39.3,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 145,
+   "end_frame": 340,
+   "start_s": 5.8,
+   "end_s": 13.6,
+   "dur_s": 7.8,
+   "label": "Man wakes up as the song begins",
+   "description": "Inside a bedroom, the young man with a mustache wakes in bed. A bright window shot carries the large text \u201cLike a Bosch.\u201d",
+   "audio": "The sung vocal starts: \u201cI start my day\u2026\u201d with references to sun rays.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -15.5,
+    "loudness_db_max": -9.3,
+    "loud_jumps": [],
+    "n_words": 6,
+    "text": "I start my day sun rays"
+   },
+   "boundary_method": "manual",
+   "n_cut_candidates_inside": 8,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 340,
+   "end_frame": 505,
+   "start_s": 13.6,
+   "end_s": 20.2,
+   "dur_s": 6.6,
+   "label": "Phone, coffee, lawn robot, and garden tools",
+   "description": "The man holds up a smartphone, then a built-in coffee machine pours coffee. A robotic lawn mower crosses the grass while he watches through a window. A man trims roses in the garden with powered shears.",
+   "audio": "Sung lyrics mention tapping the phone, coffee being on, mowing the lawn, and being connected/effective.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -12.7,
+    "loudness_db_max": -9.2,
+    "loud_jumps": [],
+    "n_words": 14,
+    "text": "I tap the phone coffee's on I mow the lawn and cuss and shonk"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 505,
+   "end_frame": 657,
+   "start_s": 20.2,
+   "end_s": 26.28,
+   "dur_s": 6.08,
+   "label": "Kitchen assistant and robot vacuum cleanup",
+   "description": "In the kitchen, a countertop smart device with a screen sits near the singer. He reclines and holds an egg, then a dropped egg mess is shown on the floor while a robot vacuum moves nearby; he eats a boiled egg.",
+   "audio": "Lyrics continue: \u201cso effective,\u201d \u201cI let it drop,\u201d and \u201cclean it up.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -12.9,
+    "loudness_db_max": -9.3,
+    "loud_jumps": [],
+    "n_words": 11,
+    "text": "so connected so effective I let it drop clean it up"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 657,
+   "end_frame": 860,
+   "start_s": 26.28,
+   "end_s": 34.4,
+   "dur_s": 8.12,
+   "label": "Heating control and connected car departure",
+   "description": "The man enters through the front door near a wall thermostat display, then outside fist-bumps a cat. He sings by a silver car and jumps across the fence into it; the interior dashboard is shown.",
+   "audio": "Lyrics mention heat being smart, doing his part, getting in the car, and \u201csuperstar.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -15.1,
+    "loudness_db_max": -9.5,
+    "loud_jumps": [],
+    "n_words": 12,
+    "text": "heat and smart I do my part get in the car superstar"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 7,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 860,
+   "end_frame": 1004,
+   "start_s": 34.4,
+   "end_s": 40.16,
+   "dur_s": 5.76,
+   "label": "People watch him driving",
+   "description": "The man drives while a group in a convertible looks over and blows bubble gum. The singer turns to camera, and the overlay \u201cLike a Bosch\u201d appears again on the car shot.",
+   "audio": "The jingle repeats \u201cthey\u2019re watching me\u201d and chants \u201cIoT.\u201d",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -13.2,
+    "loudness_db_max": -9.4,
+    "loud_jumps": [],
+    "n_words": 6,
+    "text": "they're watching me IOT IOT IOT"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 1004,
+   "end_frame": 1240,
+   "start_s": 40.16,
+   "end_s": 49.6,
+   "dur_s": 9.44,
+   "label": "Supermarket stock check and oven control",
+   "description": "At a supermarket, the man dances in the aisles under sale signs, checks a phone app, picks up a bag of prawns, and uses the phone while a split screen shows a connected oven interface and oven interior.",
+   "audio": "Lyrics chant \u201cIoT,\u201d then mention checking stock, buying prawns, and \u201cmy oven\u2019s on.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -12.7,
+    "loudness_db_max": -9.5,
+    "loud_jumps": [],
+    "n_words": 14,
+    "text": "IOT IOT I check my stock what a shock buy some prawn my oven's"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 1240,
+   "end_frame": 1403,
+   "start_s": 49.6,
+   "end_s": 56.12,
+   "dur_s": 6.52,
+   "label": "Coming home with groceries",
+   "description": "The man returns to the suburban house carrying a paper grocery bag. The car and dashboard are shown with small legal text at the bottom, then he enters the kitchen and looks back while holding the bag.",
+   "audio": "Lyrics say \u201ccoming home,\u201d \u201cfuture zone,\u201d \u201call for me,\u201d followed by more \u201cIoT\u201d refrain.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -13,
+    "loudness_db_max": -9.5,
+    "loud_jumps": [],
+    "n_words": 9,
+    "text": "on coming home future zone all for me IOT"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 8,
+   "start_frame": 1403,
+   "end_frame": 1585,
+   "start_s": 56.12,
+   "end_s": 63.4,
+   "dur_s": 7.28,
+   "label": "Kitchen dance among connected appliances",
+   "description": "Back in the kitchen, the man dances beside the island. A smart countertop device with a round display is visible, along with a refrigerator, oven, and other appliances. Small disclaimer text appears at the bottom during close shots.",
+   "audio": "Repeated \u201cIoT\u201d chant continues over the music, with no new narration in parts.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -12.5,
+    "loudness_db_max": -9.7,
+    "loud_jumps": [],
+    "n_words": 4,
+    "text": "IOT IOT IOT IOT"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 9,
+   "start_frame": 1585,
+   "end_frame": 1739,
+   "start_s": 63.4,
+   "end_s": 69.56,
+   "dur_s": 6.16,
+   "label": "Final live-like-a-Bosch message",
+   "description": "The man keeps dancing in the kitchen. Large text builds to \u201cLive like a,\u201d then a line of text appears: \u201cWith many connectivity solutions for a smarter future.\u201d",
+   "audio": "Sung/spoken line: \u201cLive like a Bosch with many connectivity solutions for a smarter future,\u201d ending with \u201cfrom Bosch.\u201d",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -11.9,
+    "loudness_db_max": -9.1,
+    "loud_jumps": [],
+    "n_words": 12,
+    "text": "live like a Bosch with many connectivity solutions for a smarter future"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 10,
+   "start_frame": 1739,
+   "end_frame": 1850,
+   "start_s": 69.56,
+   "end_s": 74.0,
+   "dur_s": 4.44,
+   "label": "Bosch logo and tagline end card",
+   "description": "A colorful striped screen reads \u201cInvented for life,\u201d then a white end card shows the Bosch emblem, red BOSCH wordmark, and the tagline \u201cInvented for life.\u201d",
+   "audio": "Music continues; no further spoken words. There is a quiet pause around 73.5\u201374.1 s followed by a loud transition hit.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -25,
+    "loudness_db_max": -9.3,
+    "loud_jumps": [],
+    "n_words": 2,
+    "text": "from Bosch"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 11,
+   "start_frame": 1850,
+   "end_frame": 2101,
+   "start_s": 74.0,
+   "end_s": 84.04,
+   "dur_s": 10.04,
+   "label": "Website and legal end card",
+   "description": "A white card displays \u201ciot.bosch.com\u201d centered, with a block of legal disclaimer text along the bottom.",
+   "audio": "Music bed continues at a steady level and fades; no words.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -14,
+    "loudness_db_max": -8.1,
+    "loud_jumps": [
+     74.15,
+     74.7
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 3,
+   "end_frame": 64,
+   "kind": "brand_text",
+   "what": "Opening title text: \u201cThe Internet of Things PRESENTS.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 0.12,
+   "end_s": 2.56
+  },
+  {
+   "start_frame": 294,
+   "end_frame": 311,
+   "kind": "brand_text",
+   "what": "Large overlay text: \u201cLike a Bosch.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 11.76,
+   "end_s": 12.44
+  },
+  {
+   "start_frame": 381,
+   "end_frame": 416,
+   "kind": "product",
+   "what": "Connected built-in coffee machine pouring coffee.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 15.24,
+   "end_s": 16.64
+  },
+  {
+   "start_frame": 419,
+   "end_frame": 458,
+   "kind": "product",
+   "what": "Robotic lawn mower moving on the grass.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 16.76,
+   "end_s": 18.32
+  },
+  {
+   "start_frame": 507,
+   "end_frame": 533,
+   "kind": "product",
+   "what": "Smart countertop kitchen/home assistant device with a round screen.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 20.28,
+   "end_s": 21.32
+  },
+  {
+   "start_frame": 614,
+   "end_frame": 657,
+   "kind": "product",
+   "what": "Robot vacuum cleaner near the dropped egg mess.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 24.56,
+   "end_s": 26.28
+  },
+  {
+   "start_frame": 657,
+   "end_frame": 708,
+   "kind": "product",
+   "what": "Wall-mounted smart thermostat/heating control display.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 26.28,
+   "end_s": 28.32
+  },
+  {
+   "start_frame": 745,
+   "end_frame": 859,
+   "kind": "product",
+   "what": "Connected car / in-car display and dashboard shown as part of the IoT sequence.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 29.8,
+   "end_s": 34.36
+  },
+  {
+   "start_frame": 889,
+   "end_frame": 920,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 35.56,
+   "end_s": 36.8
+  },
+  {
+   "start_frame": 943,
+   "end_frame": 966,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 37.72,
+   "end_s": 38.64
+  },
+  {
+   "start_frame": 965,
+   "end_frame": 1003,
+   "kind": "brand_text",
+   "what": "Large overlay text: \u201cLike a Bosch.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 38.6,
+   "end_s": 40.12
+  },
+  {
+   "start_frame": 983,
+   "end_frame": 1003,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 39.32,
+   "end_s": 40.12
+  },
+  {
+   "start_frame": 1024,
+   "end_frame": 1050,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 40.96,
+   "end_s": 42.0
+  },
+  {
+   "start_frame": 1064,
+   "end_frame": 1085,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 42.56,
+   "end_s": 43.4
+  },
+  {
+   "start_frame": 1136,
+   "end_frame": 1170,
+   "kind": "product",
+   "what": "Smartphone app used to check household stock.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 45.44,
+   "end_s": 46.8
+  },
+  {
+   "start_frame": 1211,
+   "end_frame": 1238,
+   "kind": "product",
+   "what": "Smartphone app and connected oven shown in split screen.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 48.44,
+   "end_s": 49.52
+  },
+  {
+   "start_frame": 1307,
+   "end_frame": 1321,
+   "kind": "product",
+   "what": "Car dashboard/in-car screen shown again with legal text.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 52.28,
+   "end_s": 52.84
+  },
+  {
+   "start_frame": 1392,
+   "end_frame": 1399,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 55.68,
+   "end_s": 55.96
+  },
+  {
+   "start_frame": 1402,
+   "end_frame": 1498,
+   "kind": "product",
+   "what": "Smart home kitchen device, refrigerator, oven, and connected appliances visible in the kitchen.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 56.08,
+   "end_s": 59.92
+  },
+  {
+   "start_frame": 1418,
+   "end_frame": 1437,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 56.72,
+   "end_s": 57.48
+  },
+  {
+   "start_frame": 1459,
+   "end_frame": 1478,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 58.36,
+   "end_s": 59.12
+  },
+  {
+   "start_frame": 1477,
+   "end_frame": 1503,
+   "kind": "brand_text",
+   "what": "Large overlay text: \u201cLike a Bosch.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 59.08,
+   "end_s": 60.12
+  },
+  {
+   "start_frame": 1499,
+   "end_frame": 1526,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 59.96,
+   "end_s": 61.04
+  },
+  {
+   "start_frame": 1538,
+   "end_frame": 1561,
+   "kind": "spoken_brand",
+   "what": "\"IOT\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 61.52,
+   "end_s": 62.44
+  },
+  {
+   "start_frame": 1596,
+   "end_frame": 1647,
+   "kind": "brand_text",
+   "what": "Large overlay text builds: \u201cLive\u201d then \u201cLive like a.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 63.84,
+   "end_s": 65.88
+  },
+  {
+   "start_frame": 1605,
+   "end_frame": 1638,
+   "kind": "spoken_brand",
+   "what": "\"like a Bosch\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 64.2,
+   "end_s": 65.52
+  },
+  {
+   "start_frame": 1652,
+   "end_frame": 1738,
+   "kind": "tagline",
+   "what": "Text: \u201cWith many connectivity solutions for a smarter future.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 66.08,
+   "end_s": 69.52
+  },
+  {
+   "start_frame": 1739,
+   "end_frame": 1781,
+   "kind": "tagline",
+   "what": "Color end card text: \u201cInvented for life.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 69.56,
+   "end_s": 71.24
+  },
+  {
+   "start_frame": 1770,
+   "end_frame": 1808,
+   "kind": "spoken_brand",
+   "what": "\"Bosch\" said aloud",
+   "precision_frames": 5,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 70.8,
+   "end_s": 72.32
+  },
+  {
+   "start_frame": 1784,
+   "end_frame": 1850,
+   "kind": "logo",
+   "what": "Bosch emblem and red BOSCH wordmark with tagline \u201cInvented for life.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 71.36,
+   "end_s": 74.0
+  },
+  {
+   "start_frame": 1784,
+   "end_frame": 1850,
+   "kind": "tagline",
+   "what": "End card tagline: \u201cInvented for life.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 71.36,
+   "end_s": 74.0
+  },
+  {
+   "start_frame": 1853,
+   "end_frame": 2101,
+   "kind": "brand_text",
+   "what": "Website text: \u201ciot.bosch.com,\u201d with legal disclaimer text at the bottom.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 74.12,
+   "end_s": 84.04
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 75,
+   "reply": {
+    "brand": "Bosch",
+    "product": "Bosch Internet of Things / connected smart-home and mobility solutions",
+    "summary": "A music-video style ad introduces \u201cThe Internet of Things\u201d and follows a young man as he sings and dances through a highly connected day: waking up, starting coffee from his phone, using robotic lawn and floor cleaners, controlling heat, interacting with a connected car, checking groceries and preheating an oven remotely. The refrain repeats \u201cIoT\u201d and \u201cLike a Bosch,\u201d ending with the message that Bosch offers connectivity solutions for a smarter future, followed by the Bosch logo, \u201cInvented for life,\u201d and iot.bosch.com.",
+    "audio_summary": "Mostly a rhythmic sung jingle/rap with repeated \u201cIoT\u201d chants and \u201cLike a Bosch.\u201d Early title moments are quiet with music hits; the main vocal begins around 10 s. The lyrics describe connected devices handling daily tasks. The final spoken/sung message says \u201cWith many connectivity solutions for a smarter future. From Bosch,\u201d then music continues over Bosch end cards and legal text.",
+    "brand_spoken_forms": [
+     "Bosch",
+     "Like a Bosch",
+     "IoT",
+     "Internet of Things",
+     "Bosch IoT"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.4,
+      "label": "Internet of Things title card",
+      "description": "A blue sky background with tree branches shows the title text \u201cThe INTERNET of Things PRESENTS.\u201d",
+      "audio": "Very quiet opening ambience/music, no words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 3.4,
+      "end_s": 8.6,
+      "label": "Suburban house and mailbox introduction",
+      "description": "A tidy suburban home appears with large white words building from \u201cLive\u201d to \u201cLive like a.\u201d A red mailbox marked 406 is opened, revealing a small image of the singer\u2019s face on a piece of mail before the hand reaches inside.",
+      "audio": "Music rises with sharp hits; no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 8.6,
+      "end_s": 12.8,
+      "label": "Man wakes up as the song begins",
+      "description": "Inside a bedroom, the young man with a mustache wakes in bed. A bright window shot carries the large text \u201cLike a Bosch.\u201d",
+      "audio": "The sung vocal starts: \u201cI start my day\u2026\u201d with references to sun rays.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 12.8,
+      "end_s": 21.3,
+      "label": "Phone, coffee, lawn robot, and garden tools",
+      "description": "The man holds up a smartphone, then a built-in coffee machine pours coffee. A robotic lawn mower crosses the grass while he watches through a window. A man trims roses in the garden with powered shears.",
+      "audio": "Sung lyrics mention tapping the phone, coffee being on, mowing the lawn, and being connected/effective.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 21.3,
+      "end_s": 26.6,
+      "label": "Kitchen assistant and robot vacuum cleanup",
+      "description": "In the kitchen, a countertop smart device with a screen sits near the singer. He reclines and holds an egg, then a dropped egg mess is shown on the floor while a robot vacuum moves nearby; he eats a boiled egg.",
+      "audio": "Lyrics continue: \u201cso effective,\u201d \u201cI let it drop,\u201d and \u201cclean it up.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 26.6,
+      "end_s": 33.6,
+      "label": "Heating control and connected car departure",
+      "description": "The man enters through the front door near a wall thermostat display, then outside fist-bumps a cat. He sings by a silver car and jumps across the fence into it; the interior dashboard is shown.",
+      "audio": "Lyrics mention heat being smart, doing his part, getting in the car, and \u201csuperstar.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 33.6,
+      "end_s": 40.3,
+      "label": "People watch him driving",
+      "description": "The man drives while a group in a convertible looks over and blows bubble gum. The singer turns to camera, and the overlay \u201cLike a Bosch\u201d appears again on the car shot.",
+      "audio": "The jingle repeats \u201cthey\u2019re watching me\u201d and chants \u201cIoT.\u201d",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 40.3,
+      "end_s": 50.4,
+      "label": "Supermarket stock check and oven control",
+      "description": "At a supermarket, the man dances in the aisles under sale signs, checks a phone app, picks up a bag of prawns, and uses the phone while a split screen shows a connected oven interface and oven interior.",
+      "audio": "Lyrics chant \u201cIoT,\u201d then mention checking stock, buying prawns, and \u201cmy oven\u2019s on.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 50.4,
+      "end_s": 56.2,
+      "label": "Coming home with groceries",
+      "description": "The man returns to the suburban house carrying a paper grocery bag. The car and dashboard are shown with small legal text at the bottom, then he enters the kitchen and looks back while holding the bag.",
+      "audio": "Lyrics say \u201ccoming home,\u201d \u201cfuture zone,\u201d \u201call for me,\u201d followed by more \u201cIoT\u201d refrain.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 56.2,
+      "end_s": 63.9,
+      "label": "Kitchen dance among connected appliances",
+      "description": "Back in the kitchen, the man dances beside the island. A smart countertop device with a round display is visible, along with a refrigerator, oven, and other appliances. Small disclaimer text appears at the bottom during close shots.",
+      "audio": "Repeated \u201cIoT\u201d chant continues over the music, with no new narration in parts.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 63.9,
+      "end_s": 70.6,
+      "label": "Final live-like-a-Bosch message",
+      "description": "The man keeps dancing in the kitchen. Large text builds to \u201cLive like a,\u201d then a line of text appears: \u201cWith many connectivity solutions for a smarter future.\u201d",
+      "audio": "Sung/spoken line: \u201cLive like a Bosch with many connectivity solutions for a smarter future,\u201d ending with \u201cfrom Bosch.\u201d",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 70.6,
+      "end_s": 75,
+      "label": "Bosch logo and tagline end card",
+      "description": "A colorful striped screen reads \u201cInvented for life,\u201d then a white end card shows the Bosch emblem, red BOSCH wordmark, and the tagline \u201cInvented for life.\u201d",
+      "audio": "Music continues; no further spoken words. There is a quiet pause around 73.5\u201374.1 s followed by a loud transition hit.",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 75,
+      "end_s": 84.04,
+      "label": "Website and legal end card",
+      "description": "A white card displays \u201ciot.bosch.com\u201d centered, with a block of legal disclaimer text along the bottom.",
+      "audio": "Music bed continues at a steady level and fades; no words.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 0,
+      "end_s": 3.4,
+      "kind": "brand_text",
+      "what": "Opening title text: \u201cThe Internet of Things PRESENTS.\u201d"
+     },
+     {
+      "start_s": 12.0,
+      "end_s": 12.8,
+      "kind": "brand_text",
+      "what": "Large overlay text: \u201cLike a Bosch.\u201d"
+     },
+     {
+      "start_s": 15.0,
+      "end_s": 16.5,
+      "kind": "product",
+      "what": "Connected built-in coffee machine pouring coffee."
+     },
+     {
+      "start_s": 16.5,
+      "end_s": 18.5,
+      "kind": "product",
+      "what": "Robotic lawn mower moving on the grass."
+     },
+     {
+      "start_s": 21.0,
+      "end_s": 22.0,
+      "kind": "product",
+      "what": "Smart countertop kitchen/home assistant device with a round screen."
+     },
+     {
+      "start_s": 24.3,
+      "end_s": 26.3,
+      "kind": "product",
+      "what": "Robot vacuum cleaner near the dropped egg mess."
+     },
+     {
+      "start_s": 27.0,
+      "end_s": 28.5,
+      "kind": "product",
+      "what": "Wall-mounted smart thermostat/heating control display."
+     },
+     {
+      "start_s": 31.0,
+      "end_s": 33.6,
+      "kind": "product",
+      "what": "Connected car / in-car display and dashboard shown as part of the IoT sequence."
+     },
+     {
+      "start_s": 39.0,
+      "end_s": 40.0,
+      "kind": "brand_text",
+      "what": "Large overlay text: \u201cLike a Bosch.\u201d"
+     },
+     {
+      "start_s": 45.5,
+      "end_s": 46.5,
+      "kind": "product",
+      "what": "Smartphone app used to check household stock."
+     },
+     {
+      "start_s": 49.0,
+      "end_s": 50.2,
+      "kind": "product",
+      "what": "Smartphone app and connected oven shown in split screen."
+     },
+     {
+      "start_s": 52.5,
+      "end_s": 53.5,
+      "kind": "product",
+      "what": "Car dashboard/in-car screen shown again with legal text."
+     },
+     {
+      "start_s": 56.0,
+      "end_s": 58.5,
+      "kind": "product",
+      "what": "Smart home kitchen device, refrigerator, oven, and connected appliances visible in the kitchen."
+     },
+     {
+      "start_s": 59.0,
+      "end_s": 60.0,
+      "kind": "brand_text",
+      "what": "Large overlay text: \u201cLike a Bosch.\u201d"
+     },
+     {
+      "start_s": 63.9,
+      "end_s": 65.6,
+      "kind": "brand_text",
+      "what": "Large overlay text builds: \u201cLive\u201d then \u201cLive like a.\u201d"
+     },
+     {
+      "start_s": 66.0,
+      "end_s": 70.2,
+      "kind": "tagline",
+      "what": "Text: \u201cWith many connectivity solutions for a smarter future.\u201d"
+     },
+     {
+      "start_s": 70.6,
+      "end_s": 71.6,
+      "kind": "tagline",
+      "what": "Color end card text: \u201cInvented for life.\u201d"
+     },
+     {
+      "start_s": 71.6,
+      "end_s": 75.0,
+      "kind": "logo",
+      "what": "Bosch emblem and red BOSCH wordmark with tagline \u201cInvented for life.\u201d"
+     },
+     {
+      "start_s": 71.6,
+      "end_s": 75.0,
+      "kind": "tagline",
+      "what": "End card tagline: \u201cInvented for life.\u201d"
+     },
+     {
+      "start_s": 75.0,
+      "end_s": 84.04,
+      "kind": "brand_text",
+      "what": "Website text: \u201ciot.bosch.com,\u201d with legal disclaimer text at the bottom."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 9628,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 3011,
+    "output_tokens_details": {
+     "reasoning_tokens": 932
+    },
+    "total_tokens": 12639
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 52,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "The title-card sky has ended/faded out, and the next frame is the exterior suburban house establishing shot."
+     },
+     {
+      "boundary": 2,
+      "option": 1,
+      "reason": "This is the cut from the blurry outdoor/house-introduction material into the dark bedroom/wake-up setting."
+     },
+     {
+      "boundary": 3,
+      "option": 3,
+      "reason": "This is the clearest cut out of the wake-up/title-window material into the next bedroom/home sequence that leads into the connected-device montage."
+     },
+     {
+      "boundary": 4,
+      "option": 1,
+      "reason": "The garden-tool/roses shot ends, and the kitchen scene with the assistant device and man begins."
+     },
+     {
+      "boundary": 5,
+      "option": 0,
+      "reason": "The kitchen/vacuum cleanup scene ends and the man is now at the front door, beginning the departure/heating-control section."
+     },
+     {
+      "boundary": 6,
+      "option": 1,
+      "reason": "The car-driving/departure shot cuts to the convertible occupants watching him drive by."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "The man driving with the 'Like a Bosch' overlay cuts directly to the supermarket entrance/interior."
+     },
+     {
+      "boundary": 8,
+      "option": 1,
+      "reason": "The supermarket phone/oven control split-screen cuts to the man arriving home with groceries."
+     },
+     {
+      "boundary": 10,
+      "option": 0,
+      "reason": "This is the cut within the kitchen performance into the final live-like-a-Bosch message portion."
+     },
+     {
+      "boundary": 11,
+      "option": 1,
+      "reason": "The final kitchen message shot cuts to the colorful Bosch end-card background with 'Invented for life.'"
+     },
+     {
+      "boundary": 12,
+      "option": 0,
+      "reason": "The Bosch logo/tagline end card cuts to the website and legal text end card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4597,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 3471,
+    "output_tokens_details": {
+     "reasoning_tokens": 3106
+    },
+    "total_tokens": 8068
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 741,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 3,
+      "last_frame": 63
+     },
+     {
+      "event": 1,
+      "first_frame": 294,
+      "last_frame": 310
+     },
+     {
+      "event": 2,
+      "first_frame": 381,
+      "last_frame": 415
+     },
+     {
+      "event": 3,
+      "first_frame": 419,
+      "last_frame": 457
+     },
+     {
+      "event": 4,
+      "first_frame": 507,
+      "last_frame": 532
+     },
+     {
+      "event": 5,
+      "first_frame": 614,
+      "last_frame": 656
+     },
+     {
+      "event": 6,
+      "first_frame": 657,
+      "last_frame": 707
+     },
+     {
+      "event": 7,
+      "first_frame": 745,
+      "last_frame": 858
+     },
+     {
+      "event": 8,
+      "first_frame": 965,
+      "last_frame": 1002
+     },
+     {
+      "event": 9,
+      "first_frame": 1136,
+      "last_frame": 1169
+     },
+     {
+      "event": 10,
+      "first_frame": 1211,
+      "last_frame": 1237
+     },
+     {
+      "event": 11,
+      "first_frame": 1307,
+      "last_frame": 1320
+     },
+     {
+      "event": 12,
+      "first_frame": 1402,
+      "last_frame": 1497
+     },
+     {
+      "event": 13,
+      "first_frame": 1477,
+      "last_frame": 1502
+     },
+     {
+      "event": 14,
+      "first_frame": 1596,
+      "last_frame": 1646
+     },
+     {
+      "event": 15,
+      "first_frame": 1652,
+      "last_frame": 1737
+     },
+     {
+      "event": 16,
+      "first_frame": 1739,
+      "last_frame": 1780
+     },
+     {
+      "event": 17,
+      "first_frame": 1784,
+      "last_frame": 1849
+     },
+     {
+      "event": 18,
+      "first_frame": 1784,
+      "last_frame": 1849
+     },
+     {
+      "event": 19,
+      "first_frame": 1853,
+      "last_frame": 2099
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 39667,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 5495,
+    "output_tokens_details": {
+     "reasoning_tokens": 5178
+    },
+    "total_tokens": 45162
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T09:40:51",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T09:41:22",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T09:41:37",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T09:41:39",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T09:41:43",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T09:44:50",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T09:45:08",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-14T09:45:08"
+}

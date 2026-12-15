@@ -1,0 +1,622 @@
+{
+ "video": "ad04.mp4",
+ "fps": 23.976,
+ "n_frames": 1440,
+ "duration_s": 60.06,
+ "status": "reviewed",
+ "created": "2026-11-13T10:42:33",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Budweiser",
+  "product": "Budweiser beer / brand campaign",
+  "summary": "At a rural puppy adoption ranch, a golden puppy repeatedly wanders away from the adoption area to be with a Budweiser Clydesdale. The puppy is adopted and driven away, but the Clydesdale and other horses chase the car and bring the puppy back. The puppy reunites with the ranch worker and ends up playing happily near the horse before a Budweiser #BestBuds end card.",
+  "audio_summary": "A gentle emotional music track plays throughout, with Passenger\u2019s \u201cLet Her Go\u201d lyrics beginning as the puppy meets the horse and continuing through the separations. The music swells during the horse chase and then settles into a warm resolution before the quiet brand end card.",
+  "brand_spoken_forms": [
+   "Budweiser"
+  ]
+ },
+ "audio_file": "ad04.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 42,
+   "start_s": 0.0,
+   "end_s": 1.752,
+   "dur_s": 1.752,
+   "label": "Puppy adoption sign establishes the ranch",
+   "description": "A roadside sign reads \u201cWarm Springs Puppy Adoption\u201d beside a rural property with hills in the background.",
+   "audio": "Soft instrumental music begins; no spoken words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -30.4,
+    "loudness_db_max": -21.8,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 42,
+   "end_frame": 198,
+   "start_s": 1.752,
+   "end_s": 8.258,
+   "dur_s": 6.506,
+   "label": "The puppy leaves the adoption pen",
+   "description": "At the adoption ranch, people handle golden puppies near a red barn. One puppy trots away from the group, squeezes along a fence, digs through dirt, and runs off across the property.",
+   "audio": "Gentle music continues with no dialogue; a light sung/music cue appears around 6 seconds.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -25,
+    "loudness_db_max": -21.4,
+    "loud_jumps": [],
+    "n_words": 1,
+    "text": "\u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 198,
+   "end_frame": 359,
+   "start_s": 8.258,
+   "end_s": 14.973,
+   "dur_s": 6.715,
+   "label": "The puppy finds the stable and meets a horse",
+   "description": "The puppy crosses open ranch land, slips into a dim stable, and approaches a Clydesdale in a stall. The puppy sits and looks up at the horse, and the horse lowers its muzzle toward it.",
+   "audio": "The song lyrics begin: \u201cWell, you only need the light when it\u2019s burning low.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -26.2,
+    "loudness_db_max": -20.5,
+    "loud_jumps": [],
+    "n_words": 9,
+    "text": "\u266a Well you only need the light when it's"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 359,
+   "end_frame": 522,
+   "start_s": 14.973,
+   "end_s": 21.772,
+   "dur_s": 6.799,
+   "label": "The puppy is removed from the stable",
+   "description": "A ranch worker enters the stable, finds the puppy with the horse, lifts the puppy up from the stall area, and carries it away on his shoulder as the horse watches from the stall.",
+   "audio": "Lyrics continue: \u201cOnly miss the sun when it starts to snow\u2026 Only know you love her when you let her go.\u201d The music swells slightly around 17 seconds.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -26.4,
+    "loudness_db_max": -20,
+    "loud_jumps": [
+     16.708
+    ],
+    "n_words": 24,
+    "text": "burning low \u266a \u266a Only miss the sun when it starts to snow \u266a \u266a Only know you love her when you let her"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 5,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 522,
+   "end_frame": 601,
+   "start_s": 21.772,
+   "end_s": 25.067,
+   "dur_s": 3.295,
+   "label": "The puppy is handed over for adoption",
+   "description": "Outside the barn, the adoption worker and a man meet near a vehicle. The puppy is passed to the adopter while the adoption worker smiles.",
+   "audio": "The song continues softly with instrumental passages between lyric lines.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -27.3,
+    "loudness_db_max": -21,
+    "loud_jumps": [],
+    "n_words": 3,
+    "text": "go \u266a \u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 601,
+   "end_frame": 863,
+   "start_s": 25.067,
+   "end_s": 35.994,
+   "dur_s": 10.927,
+   "label": "Adoption montage separates the puppy from the ranch",
+   "description": "Inside and outside the ranch buildings, people prepare paperwork and handle the puppy. A woman picks the puppy up from the dirt, a man signs forms, and the puppy is placed in a car, suggesting the adoption is going forward.",
+   "audio": "Lyrics continue, including \u201cOnly know you\u2019ve been high when you\u2019re feeling low\u201d and \u201cOnly know you love her when you let her go,\u201d with a noticeable musical lift around 33 seconds.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -25.6,
+    "loudness_db_max": -18.8,
+    "loud_jumps": [
+     32.808
+    ],
+    "n_words": 33,
+    "text": "\u266a Only know you've been high when you're feeling low \u266a \u266a Only hate the road when you're missing home \u266a \u266a Only know you love her when you let her go \u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 8,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 863,
+   "end_frame": 933,
+   "start_s": 35.994,
+   "end_s": 38.914,
+   "dur_s": 2.92,
+   "label": "The puppy looks back from the car",
+   "description": "The puppy sits at the car window and looks out. Nearby, the Clydesdale is shown in the pasture, as if noticing the puppy leaving.",
+   "audio": "A brief instrumental/lyric transition continues, including the line \u201cAnd you let her go.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -27.6,
+    "loudness_db_max": -17.2,
+    "loud_jumps": [
+     36.808
+    ],
+    "n_words": 2,
+    "text": "\u266a \u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 933,
+   "end_frame": 1125,
+   "start_s": 38.914,
+   "end_s": 46.922,
+   "dur_s": 8.008,
+   "label": "The Clydesdales chase the car",
+   "description": "A Clydesdale gallops along the white-fenced ranch road, followed by other horses. The car drives down the dusty lane while the driver looks ahead and checks the mirror as the horses close in behind it.",
+   "audio": "The music grows louder and more urgent during the chase, with no dialogue.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -21.1,
+    "loudness_db_max": -17.8,
+    "loud_jumps": [],
+    "n_words": 5,
+    "text": "And you let her go"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 9,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 8,
+   "start_frame": 1125,
+   "end_frame": 1293,
+   "start_s": 46.922,
+   "end_s": 53.929,
+   "dur_s": 7.007,
+   "label": "The puppy returns to the ranch worker",
+   "description": "A ranch worker wearing a Budweiser cap turns from loading hay as the horses return with the puppy running in front of them. The puppy runs to him, and he kneels down, embraces it, and laughs as it licks his face.",
+   "audio": "The music remains warm and emotional, easing from the chase into a relieved resolution; no spoken dialogue.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -20.5,
+    "loudness_db_max": -18.4,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 7,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 9,
+   "start_frame": 1293,
+   "end_frame": 1380,
+   "start_s": 53.929,
+   "end_s": 57.558,
+   "dur_s": 3.629,
+   "label": "Puppy and horse together again",
+   "description": "The puppy plays in the grass and then the view widens to show the horse nearby in the pasture, with people by the fence watching the calm scene.",
+   "audio": "Soft music continues with faint sung notes and no dialogue.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -21,
+    "loudness_db_max": -18.3,
+    "loud_jumps": [],
+    "n_words": 2,
+    "text": "\u266a \u266a"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 10,
+   "start_frame": 1380,
+   "end_frame": 1440,
+   "start_s": 57.558,
+   "end_s": 60.06,
+   "dur_s": 2.502,
+   "label": "Budweiser #BestBuds end card",
+   "description": "A red end card displays the Budweiser bowtie logo, the hashtag \u201c#BestBuds,\u201d and small responsible drinking/copyright text.",
+   "audio": "Music fades quietly; no spoken words.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -24.2,
+    "loudness_db_max": -19.4,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 1138,
+   "end_frame": 1291,
+   "kind": "logo",
+   "what": "Budweiser logo patch on the ranch worker\u2019s navy baseball cap",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 47.464,
+   "end_s": 53.846
+  },
+  {
+   "start_frame": 1382,
+   "end_frame": 1440,
+   "kind": "logo",
+   "what": "Budweiser bowtie logo on red end card",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 57.641,
+   "end_s": 60.06
+  },
+  {
+   "start_frame": 1386,
+   "end_frame": 1440,
+   "kind": "brand_text",
+   "what": "Budweiser name in the end-card logo",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 57.808,
+   "end_s": 60.06
+  },
+  {
+   "start_frame": 1386,
+   "end_frame": 1440,
+   "kind": "tagline",
+   "what": "#BestBuds campaign hashtag",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 57.808,
+   "end_s": 60.06
+  },
+  {
+   "start_frame": 1386,
+   "end_frame": 1440,
+   "kind": "tagline",
+   "what": "Enjoy Responsibly",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 57.808,
+   "end_s": 60.06
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 61,
+   "reply": {
+    "brand": "Budweiser",
+    "product": "Budweiser beer / brand campaign",
+    "summary": "At a rural puppy adoption ranch, a golden puppy repeatedly wanders away from the adoption area to be with a Budweiser Clydesdale. The puppy is adopted and driven away, but the Clydesdale and other horses chase the car and bring the puppy back. The puppy reunites with the ranch worker and ends up playing happily near the horse before a Budweiser #BestBuds end card.",
+    "audio_summary": "A gentle emotional music track plays throughout, with Passenger\u2019s \u201cLet Her Go\u201d lyrics beginning as the puppy meets the horse and continuing through the separations. The music swells during the horse chase and then settles into a warm resolution before the quiet brand end card.",
+    "brand_spoken_forms": [
+     "Budweiser"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 2,
+      "label": "Puppy adoption sign establishes the ranch",
+      "description": "A roadside sign reads \u201cWarm Springs Puppy Adoption\u201d beside a rural property with hills in the background.",
+      "audio": "Soft instrumental music begins; no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 2,
+      "end_s": 8,
+      "label": "The puppy leaves the adoption pen",
+      "description": "At the adoption ranch, people handle golden puppies near a red barn. One puppy trots away from the group, squeezes along a fence, digs through dirt, and runs off across the property.",
+      "audio": "Gentle music continues with no dialogue; a light sung/music cue appears around 6 seconds.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 8,
+      "end_s": 15,
+      "label": "The puppy finds the stable and meets a horse",
+      "description": "The puppy crosses open ranch land, slips into a dim stable, and approaches a Clydesdale in a stall. The puppy sits and looks up at the horse, and the horse lowers its muzzle toward it.",
+      "audio": "The song lyrics begin: \u201cWell, you only need the light when it\u2019s burning low.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "label": "The puppy is removed from the stable",
+      "description": "A ranch worker enters the stable, finds the puppy with the horse, lifts the puppy up from the stall area, and carries it away on his shoulder as the horse watches from the stall.",
+      "audio": "Lyrics continue: \u201cOnly miss the sun when it starts to snow\u2026 Only know you love her when you let her go.\u201d The music swells slightly around 17 seconds.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 22,
+      "end_s": 26,
+      "label": "The puppy is handed over for adoption",
+      "description": "Outside the barn, the adoption worker and a man meet near a vehicle. The puppy is passed to the adopter while the adoption worker smiles.",
+      "audio": "The song continues softly with instrumental passages between lyric lines.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 26,
+      "end_s": 35,
+      "label": "Adoption montage separates the puppy from the ranch",
+      "description": "Inside and outside the ranch buildings, people prepare paperwork and handle the puppy. A woman picks the puppy up from the dirt, a man signs forms, and the puppy is placed in a car, suggesting the adoption is going forward.",
+      "audio": "Lyrics continue, including \u201cOnly know you\u2019ve been high when you\u2019re feeling low\u201d and \u201cOnly know you love her when you let her go,\u201d with a noticeable musical lift around 33 seconds.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 35,
+      "end_s": 39,
+      "label": "The puppy looks back from the car",
+      "description": "The puppy sits at the car window and looks out. Nearby, the Clydesdale is shown in the pasture, as if noticing the puppy leaving.",
+      "audio": "A brief instrumental/lyric transition continues, including the line \u201cAnd you let her go.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 39,
+      "end_s": 46,
+      "label": "The Clydesdales chase the car",
+      "description": "A Clydesdale gallops along the white-fenced ranch road, followed by other horses. The car drives down the dusty lane while the driver looks ahead and checks the mirror as the horses close in behind it.",
+      "audio": "The music grows louder and more urgent during the chase, with no dialogue.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 46,
+      "end_s": 54,
+      "label": "The puppy returns to the ranch worker",
+      "description": "A ranch worker wearing a Budweiser cap turns from loading hay as the horses return with the puppy running in front of them. The puppy runs to him, and he kneels down, embraces it, and laughs as it licks his face.",
+      "audio": "The music remains warm and emotional, easing from the chase into a relieved resolution; no spoken dialogue.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 54,
+      "end_s": 58,
+      "label": "Puppy and horse together again",
+      "description": "The puppy plays in the grass and then the view widens to show the horse nearby in the pasture, with people by the fence watching the calm scene.",
+      "audio": "Soft music continues with faint sung notes and no dialogue.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 58,
+      "end_s": 60.06,
+      "label": "Budweiser #BestBuds end card",
+      "description": "A red end card displays the Budweiser bowtie logo, the hashtag \u201c#BestBuds,\u201d and small responsible drinking/copyright text.",
+      "audio": "Music fades quietly; no spoken words.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 47.5,
+      "end_s": 53.5,
+      "kind": "logo",
+      "what": "Budweiser logo patch on the ranch worker\u2019s navy baseball cap"
+     },
+     {
+      "start_s": 58,
+      "end_s": 60.06,
+      "kind": "logo",
+      "what": "Budweiser bowtie logo on red end card"
+     },
+     {
+      "start_s": 58,
+      "end_s": 60.06,
+      "kind": "brand_text",
+      "what": "Budweiser name in the end-card logo"
+     },
+     {
+      "start_s": 58,
+      "end_s": 60.06,
+      "kind": "tagline",
+      "what": "#BestBuds campaign hashtag"
+     },
+     {
+      "start_s": 58,
+      "end_s": 60.06,
+      "kind": "tagline",
+      "what": "Enjoy Responsibly"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 7963,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2025,
+    "output_tokens_details": {
+     "reasoning_tokens": 754
+    },
+    "total_tokens": 9988
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 54,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "The ranch/adoption sign shot cuts to the puppy being handled at the adoption area, starting the puppy-leaves-pen sequence."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "The outdoor escape/running scene ends and the next shot is the stable door opening, beginning the stable encounter."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "The puppy-horse meeting shot cuts to the ranch worker inside the stable, starting the removal sequence."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "The worker carrying the puppy in the stable cuts to the adopter arriving outside, beginning the handover."
+     },
+     {
+      "boundary": 5,
+      "option": 1,
+      "reason": "The outdoor handover ends and cuts to the solitary indoor ranch-worker montage shot."
+     },
+     {
+      "boundary": 6,
+      "option": 2,
+      "reason": "The separating-from-ranch exterior car/fence shot cuts to the puppy looking out from the car."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "The puppy looking back through the car window cuts to the first Clydesdale shot, starting the chase."
+     },
+     {
+      "boundary": 8,
+      "option": 1,
+      "reason": "The car-and-horses chase scene ends and cuts to the ranch worker with hay, starting the puppy\u2019s return."
+     },
+     {
+      "boundary": 9,
+      "option": 0,
+      "reason": "The worker hugging the returned puppy cuts to the puppy outside with the horse again."
+     },
+     {
+      "boundary": 10,
+      "option": 0,
+      "reason": "The final puppy-and-horse ranch shot cuts to the Budweiser end card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4752,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1464,
+    "output_tokens_details": {
+     "reasoning_tokens": 1137
+    },
+    "total_tokens": 6216
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 150,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 1138,
+      "last_frame": 1290
+     },
+     {
+      "event": 1,
+      "first_frame": 1382,
+      "last_frame": 1436
+     },
+     {
+      "event": 2,
+      "first_frame": 1386,
+      "last_frame": 1436
+     },
+     {
+      "event": 3,
+      "first_frame": 1386,
+      "last_frame": 1436
+     },
+     {
+      "event": 4,
+      "first_frame": 1386,
+      "last_frame": 1436
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 8227,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1003,
+    "output_tokens_details": {
+     "reasoning_tokens": 909
+    },
+    "total_tokens": 9230
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T01:38:34",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:38:44",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:38:46",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-14T01:38:46"
+}

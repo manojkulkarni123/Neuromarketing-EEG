@@ -1,0 +1,542 @@
+{
+ "video": "ad03.mp4",
+ "fps": 25.0,
+ "n_frames": 2260,
+ "duration_s": 90.4,
+ "status": "reviewed",
+ "created": "2026-11-13T10:40:30",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Cadbury",
+  "product": "Cadbury Dairy Milk chocolate bar",
+  "summary": "A purple-screen title introduces a \u201cglass and a half full production.\u201d The ad slowly reveals a gorilla in a music studio listening intensely to Phil Collins\u2019 \u201cIn the Air Tonight.\u201d After a long, still build-up, the gorilla launches into the famous drum break, playing an oversized drum kit with energy. The spot ends on a purple product shot of Cadbury Dairy Milk with the line \u201cA glass and a half full of joy.\u201d",
+  "audio_summary": "The ad begins in silence, then uses the slow atmospheric build of Phil Collins\u2019 \u201cIn the Air Tonight.\u201d The lyrics and music gradually swell through the gorilla close-ups, leading to the sudden, iconic drum break around 59 seconds. The song continues over the product end card.",
+  "brand_spoken_forms": [
+   "Cadbury",
+   "Cadbury Dairy Milk",
+   "Dairy Milk"
+  ]
+ },
+ "audio_file": "ad03.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 12,
+   "start_s": 0.0,
+   "end_s": 0.48,
+   "dur_s": 0.48,
+   "label": "Black opening",
+   "description": "The screen is black before the ad begins.",
+   "audio": "Silence.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -98.1,
+    "loudness_db_max": -90.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 1,
+   "start_frame": 12,
+   "end_frame": 177,
+   "start_s": 0.48,
+   "end_s": 7.08,
+   "dur_s": 6.6,
+   "label": "Purple production card",
+   "description": "A flat purple background appears with centered white text reading \u201ca GLASS and a HALF FULL PRODUCTION,\u201d with a small glass-and-a-half icon above it.",
+   "audio": "Low, quiet atmospheric music begins; no spoken words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -41.4,
+    "loudness_db_max": -21.1,
+    "loud_jumps": [
+     1.46,
+     3.01,
+     5.56
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 177,
+   "end_frame": 443,
+   "start_s": 7.08,
+   "end_s": 17.72,
+   "dur_s": 10.64,
+   "label": "Extreme close-up reveal of a gorilla ",
+   "description": "Very tight, dark close-ups slowly reveal black fur, wrinkled skin, eyes, and the bridge of a gorilla\u2019s face against the purple background.",
+   "audio": "The song\u2019s slow instrumental build continues; the first lyric begins at the end with \u201cI.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -32.9,
+    "loudness_db_max": -20.8,
+    "loud_jumps": [
+     8.11
+    ],
+    "n_words": 1,
+    "text": "I"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 3,
+   "start_frame": 443,
+   "end_frame": 587,
+   "start_s": 17.72,
+   "end_s": 23.48,
+   "dur_s": 5.76,
+   "label": "Gorilla listening",
+   "description": "A medium close-up shows the gorilla facing forward, eyes partly closed, still and focused in front of the purple wall.",
+   "audio": "Lyrics: \u201cI can feel it coming in the air tonight.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -25,
+    "loudness_db_max": -18.5,
+    "loud_jumps": [],
+    "n_words": 8,
+    "text": "can feel it coming in the air tonight"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 4,
+   "start_frame": 587,
+   "end_frame": 767,
+   "start_s": 23.48,
+   "end_s": 30.68,
+   "dur_s": 7.2,
+   "label": "Intense face close-ups",
+   "description": "The camera returns to very close shots of the gorilla\u2019s nose and eyes as it remains motionless, looking serious.",
+   "audio": "Lyrics include \u201chold on\u201d and \u201cI\u2019ve been waiting for this moment.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -25.5,
+    "loudness_db_max": -18.5,
+    "loud_jumps": [],
+    "n_words": 5,
+    "text": "hold on I've been waiting"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 5,
+   "start_frame": 767,
+   "end_frame": 1390,
+   "start_s": 30.68,
+   "end_s": 55.6,
+   "dur_s": 24.92,
+   "label": "Waiting for the moment",
+   "description": "Medium shots show more of the gorilla in a studio-like room, still seated and listening. Parts of equipment and a wall are visible as the camera gradually shows more of the setting.",
+   "audio": "The song continues: \u201cfor all my life,\u201d then repeats \u201cI can feel it coming in the air tonight,\u201d building tension.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -26,
+    "loudness_db_max": -18,
+    "loud_jumps": [],
+    "n_words": 30,
+    "text": "for this moment for all my life hold on I can feel it coming in the air tonight hold on I've been waiting for this moment for all my life"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 6,
+   "start_frame": 1390,
+   "end_frame": 1487,
+   "start_s": 55.6,
+   "end_s": 59.48,
+   "dur_s": 3.88,
+   "label": "Drum kit revealed",
+   "description": "The gorilla leans back and the wider framing reveals it is seated at a large silver drum kit in a rehearsal room.",
+   "audio": "The music swells into \u201chold on,\u201d leading into the drum break.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -24,
+    "loudness_db_max": -15.8,
+    "loud_jumps": [
+     56.26
+    ],
+    "n_words": 2,
+    "text": "hold on"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 7,
+   "start_frame": 1487,
+   "end_frame": 2108,
+   "start_s": 59.48,
+   "end_s": 84.32,
+   "dur_s": 24.84,
+   "label": "Gorilla drum performance",
+   "description": "The gorilla strikes the famous drum break and then plays the full drum kit vigorously. The shots alternate between close-ups and wide views of the gorilla surrounded by cymbals, drums, speakers, and studio equipment.",
+   "audio": "The loud drum break hits, then the song continues with drums and repeated lyrics including \u201cI can feel it coming in the air tonight\u201d and \u201cI\u2019ve been waiting for this moment for all my life.\u201d",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -20.1,
+    "loudness_db_max": -15.5,
+    "loud_jumps": [
+     79.01
+    ],
+    "n_words": 28,
+    "text": "I can feel it coming in the air tonight hold on I've been waiting for this moment for all my life hold on I can feel it coming"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 4,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 8,
+   "start_frame": 2108,
+   "end_frame": 2260,
+   "start_s": 84.32,
+   "end_s": 90.4,
+   "dur_s": 6.08,
+   "label": "Cadbury Dairy Milk end card",
+   "description": "The scene cuts to a purple product end card. A Cadbury Dairy Milk 250g chocolate bar sits centered on a purple background, with the glass-and-a-half graphic on the wrapper. White text below reads \u201cA glass and a half full of joy.\u201d",
+   "audio": "The song continues over the pack shot with the lyric \u201cin the air tonight, hold on.\u201d",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -23.9,
+    "loudness_db_max": -16.1,
+    "loud_jumps": [],
+    "n_words": 6,
+    "text": "in the air tonight hold on"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": true
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 38,
+   "end_frame": 149,
+   "kind": "tagline",
+   "what": "White text on purple: \u201ca GLASS and a HALF FULL PRODUCTION,\u201d with glass-and-a-half icon.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 1.52,
+   "end_s": 5.96
+  },
+  {
+   "start_frame": 2122,
+   "end_frame": 2260,
+   "kind": "product",
+   "what": "Cadbury Dairy Milk 250g chocolate bar centered on purple end card.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 84.88,
+   "end_s": 90.4
+  },
+  {
+   "start_frame": 2164,
+   "end_frame": 2260,
+   "kind": "logo",
+   "what": "Cadbury script logo and Dairy Milk branding visible on the chocolate wrapper.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 86.56,
+   "end_s": 90.4
+  },
+  {
+   "start_frame": 2194,
+   "end_frame": 2260,
+   "kind": "tagline",
+   "what": "End-card line: \u201cA glass and a half full of joy.\u201d",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": true,
+   "start_s": 87.76,
+   "end_s": 90.4
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 75,
+   "reply": {
+    "brand": "Cadbury",
+    "product": "Cadbury Dairy Milk chocolate bar",
+    "summary": "A purple-screen title introduces a \u201cglass and a half full production.\u201d The ad slowly reveals a gorilla in a music studio listening intensely to Phil Collins\u2019 \u201cIn the Air Tonight.\u201d After a long, still build-up, the gorilla launches into the famous drum break, playing an oversized drum kit with energy. The spot ends on a purple product shot of Cadbury Dairy Milk with the line \u201cA glass and a half full of joy.\u201d",
+    "audio_summary": "The ad begins in silence, then uses the slow atmospheric build of Phil Collins\u2019 \u201cIn the Air Tonight.\u201d The lyrics and music gradually swell through the gorilla close-ups, leading to the sudden, iconic drum break around 59 seconds. The song continues over the product end card.",
+    "brand_spoken_forms": [
+     "Cadbury",
+     "Cadbury Dairy Milk",
+     "Dairy Milk"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 1.2,
+      "label": "Black opening",
+      "description": "The screen is black before the ad begins.",
+      "audio": "Silence.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 1.2,
+      "end_s": 6.5,
+      "label": "Purple production card",
+      "description": "A flat purple background appears with centered white text reading \u201ca GLASS and a HALF FULL PRODUCTION,\u201d with a small glass-and-a-half icon above it.",
+      "audio": "Low, quiet atmospheric music begins; no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 6.5,
+      "end_s": 17.5,
+      "label": "Extreme close-up reveal",
+      "description": "Very tight, dark close-ups slowly reveal black fur, wrinkled skin, eyes, and the bridge of a gorilla\u2019s face against the purple background.",
+      "audio": "The song\u2019s slow instrumental build continues; the first lyric begins at the end with \u201cI.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 17.5,
+      "end_s": 24.0,
+      "label": "Gorilla listening",
+      "description": "A medium close-up shows the gorilla facing forward, eyes partly closed, still and focused in front of the purple wall.",
+      "audio": "Lyrics: \u201cI can feel it coming in the air tonight.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 24.0,
+      "end_s": 31.5,
+      "label": "Intense face close-ups",
+      "description": "The camera returns to very close shots of the gorilla\u2019s nose and eyes as it remains motionless, looking serious.",
+      "audio": "Lyrics include \u201chold on\u201d and \u201cI\u2019ve been waiting for this moment.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 31.5,
+      "end_s": 54.5,
+      "label": "Waiting for the moment",
+      "description": "Medium shots show more of the gorilla in a studio-like room, still seated and listening. Parts of equipment and a wall are visible as the camera gradually shows more of the setting.",
+      "audio": "The song continues: \u201cfor all my life,\u201d then repeats \u201cI can feel it coming in the air tonight,\u201d building tension.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 54.5,
+      "end_s": 58.5,
+      "label": "Drum kit revealed",
+      "description": "The gorilla leans back and the wider framing reveals it is seated at a large silver drum kit in a rehearsal room.",
+      "audio": "The music swells into \u201chold on,\u201d leading into the drum break.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 58.5,
+      "end_s": 85.6,
+      "label": "Gorilla drum performance",
+      "description": "The gorilla strikes the famous drum break and then plays the full drum kit vigorously. The shots alternate between close-ups and wide views of the gorilla surrounded by cymbals, drums, speakers, and studio equipment.",
+      "audio": "The loud drum break hits, then the song continues with drums and repeated lyrics including \u201cI can feel it coming in the air tonight\u201d and \u201cI\u2019ve been waiting for this moment for all my life.\u201d",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 85.6,
+      "end_s": 90.4,
+      "label": "Cadbury Dairy Milk end card",
+      "description": "The scene cuts to a purple product end card. A Cadbury Dairy Milk 250g chocolate bar sits centered on a purple background, with the glass-and-a-half graphic on the wrapper. White text below reads \u201cA glass and a half full of joy.\u201d",
+      "audio": "The song continues over the pack shot with the lyric \u201cin the air tonight, hold on.\u201d",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 2.4,
+      "end_s": 6.0,
+      "kind": "tagline",
+      "what": "White text on purple: \u201ca GLASS and a HALF FULL PRODUCTION,\u201d with glass-and-a-half icon."
+     },
+     {
+      "start_s": 85.6,
+      "end_s": 90.4,
+      "kind": "product",
+      "what": "Cadbury Dairy Milk 250g chocolate bar centered on purple end card."
+     },
+     {
+      "start_s": 86.8,
+      "end_s": 90.4,
+      "kind": "logo",
+      "what": "Cadbury script logo and Dairy Milk branding visible on the chocolate wrapper."
+     },
+     {
+      "start_s": 88.0,
+      "end_s": 90.4,
+      "kind": "tagline",
+      "what": "End-card line: \u201cA glass and a half full of joy.\u201d"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 11772,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1886,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 13658
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 12,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 0,
+      "reason": "Cut from black screen to purple production card."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "Cut from the extreme close-up/reveal imagery to the gorilla in a listening pose against the purple background."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "Cut from the medium gorilla listening shot to an intense close-up of the face/nose."
+     },
+     {
+      "boundary": 5,
+      "option": 0,
+      "reason": "Cut from the intense face close-up to a calmer, wider waiting shot of the gorilla."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "Cut from the revealed drum kit/wider setup into the gorilla drum performance close-up."
+     },
+     {
+      "boundary": 8,
+      "option": -1,
+      "reason": "The two frames are essentially the same drum performance shot; there is no transition to the Cadbury Dairy Milk end card here."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 1560,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 403,
+    "output_tokens_details": {
+     "reasoning_tokens": 210
+    },
+    "total_tokens": 1963
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 125,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 38,
+      "last_frame": 148
+     },
+     {
+      "event": 1,
+      "first_frame": 2122,
+      "last_frame": 2258
+     },
+     {
+      "event": 2,
+      "first_frame": 2164,
+      "last_frame": 2258
+     },
+     {
+      "event": 3,
+      "first_frame": 2194,
+      "last_frame": 2258
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 7993,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1411,
+    "output_tokens_details": {
+     "reasoning_tokens": 1335
+    },
+    "total_tokens": 9404
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T01:36:00",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:36:57",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:37:03",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:37:07",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:37:14",
+   "approve": false
+  },
+  {
+   "saved": "2026-11-14T01:38:17",
+   "approve": true
+  },
+  {
+   "saved": "2026-11-14T01:38:20",
+   "approve": true
+  }
+ ],
+ "reviewed": "2026-11-14T01:38:20"
+}

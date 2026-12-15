@@ -1,0 +1,90 @@
+{
+ "video": "ad13.mp4",
+ "fps": 24.0,
+ "n_frames": 720,
+ "duration_s": 30.0,
+ "frame_size": [
+  1280,
+  720
+ ],
+ "time_convention": "time_s = frame / fps = start of that frame; candidate frame = first frame of the new shot",
+ "detector": {
+  "version": 1,
+  "small_size": [
+   160,
+   90
+  ],
+  "hist_bins": [
+   32,
+   16
+  ],
+  "neigh_frames": 8,
+  "cut_ratio": 2.5,
+  "cut_min_score": 0.2,
+  "cut_abs_score": 0.55,
+  "strong_ratio": 4.0,
+  "strong_score": 0.35,
+  "gradual_half": 6,
+  "gradual_min": 0.45,
+  "black_level": 0.06,
+  "min_gap_frames": 3
+ },
+ "n_candidates": 5,
+ "candidates": [
+  {
+   "frame": 80,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.497,
+   "span": [
+    74,
+    86
+   ],
+   "time_s": 3.333,
+   "span_s": [
+    3.083,
+    3.583
+   ]
+  },
+  {
+   "frame": 456,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.598,
+   "ratio": 8.55,
+   "hist": 0.615,
+   "edge": 0.582,
+   "time_s": 19.0
+  },
+  {
+   "frame": 525,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.709,
+   "ratio": 7.8,
+   "hist": 0.654,
+   "edge": 0.763,
+   "time_s": 21.875
+  },
+  {
+   "frame": 528,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.406,
+   "ratio": 5.56,
+   "hist": 0.126,
+   "edge": 0.686,
+   "time_s": 22.0
+  },
+  {
+   "frame": 555,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.733,
+   "ratio": 10.27,
+   "hist": 0.703,
+   "edge": 0.762,
+   "time_s": 23.125
+  }
+ ]
+}

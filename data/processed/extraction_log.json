@@ -1,0 +1,386 @@
+[
+  {
+    "subject": "01",
+    "run": "01",
+    "total": 158,
+    "kept": 158,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "01",
+    "run": "02",
+    "total": 159,
+    "kept": 159,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "02",
+    "run": "01",
+    "total": 150,
+    "kept": 150,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "02",
+    "run": "02",
+    "total": 151,
+    "kept": 151,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "03",
+    "run": "01",
+    "total": 157,
+    "kept": 157,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "03",
+    "run": "02",
+    "total": 155,
+    "kept": 155,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "04",
+    "run": "01",
+    "total": 158,
+    "kept": 148,
+    "skipped": 10,
+    "channels": 63
+  },
+  {
+    "subject": "04",
+    "run": "02",
+    "total": 160,
+    "kept": 152,
+    "skipped": 8,
+    "channels": 63
+  },
+  {
+    "subject": "05",
+    "run": "01",
+    "total": 153,
+    "kept": 153,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "05",
+    "run": "02",
+    "total": 153,
+    "kept": 153,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "06",
+    "run": "01",
+    "total": 156,
+    "kept": 156,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "06",
+    "run": "02",
+    "total": 157,
+    "kept": 157,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "07",
+    "run": "01",
+    "total": 152,
+    "kept": 152,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "07",
+    "run": "02",
+    "total": 154,
+    "kept": 154,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "08",
+    "run": "01",
+    "total": 158,
+    "kept": 158,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "08",
+    "run": "02",
+    "total": 156,
+    "kept": 156,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "09",
+    "run": "01",
+    "total": 144,
+    "kept": 144,
+    "skipped": 0,
+    "channels": 58
+  },
+  {
+    "subject": "09",
+    "run": "02",
+    "total": 146,
+    "kept": 145,
+    "skipped": 1,
+    "channels": 58
+  },
+  {
+    "subject": "10",
+    "run": "01",
+    "total": 156,
+    "kept": 156,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "10",
+    "run": "02",
+    "total": 153,
+    "kept": 153,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "11",
+    "run": "01",
+    "total": 158,
+    "kept": 154,
+    "skipped": 4,
+    "channels": 64
+  },
+  {
+    "subject": "11",
+    "run": "02",
+    "total": 160,
+    "kept": 148,
+    "skipped": 12,
+    "channels": 64
+  },
+  {
+    "subject": "12",
+    "run": "01",
+    "total": 155,
+    "kept": 155,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "12",
+    "run": "02",
+    "total": 154,
+    "kept": 154,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "13",
+    "run": "01",
+    "total": 147,
+    "kept": 147,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "13",
+    "run": "02",
+    "total": 154,
+    "kept": 154,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "14",
+    "run": "01",
+    "total": 146,
+    "kept": 146,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "14",
+    "run": "02",
+    "total": 154,
+    "kept": 154,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "15",
+    "run": "01",
+    "total": 149,
+    "kept": 149,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "15",
+    "run": "02",
+    "total": 158,
+    "kept": 158,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "16",
+    "run": "01",
+    "total": 147,
+    "kept": 147,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "16",
+    "run": "02",
+    "total": 150,
+    "kept": 150,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "17",
+    "run": "01",
+    "total": 152,
+    "kept": 152,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "17",
+    "run": "02",
+    "total": 151,
+    "kept": 151,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "18",
+    "run": "01",
+    "total": 148,
+    "kept": 148,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "18",
+    "run": "02",
+    "total": 143,
+    "kept": 143,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "19",
+    "run": "01",
+    "total": 148,
+    "kept": 148,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "19",
+    "run": "02",
+    "total": 153,
+    "kept": 153,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "20",
+    "run": "01",
+    "total": 149,
+    "kept": 149,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "20",
+    "run": "02",
+    "total": 153,
+    "kept": 153,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "21",
+    "run": "01",
+    "total": 158,
+    "kept": 158,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "21",
+    "run": "02",
+    "total": 160,
+    "kept": 160,
+    "skipped": 0,
+    "channels": 63
+  },
+  {
+    "subject": "22",
+    "run": "01",
+    "total": 159,
+    "kept": 158,
+    "skipped": 1,
+    "channels": 64
+  },
+  {
+    "subject": "22",
+    "run": "02",
+    "total": 159,
+    "kept": 159,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "23",
+    "run": "01",
+    "total": 153,
+    "kept": 153,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "23",
+    "run": "02",
+    "total": 157,
+    "kept": 157,
+    "skipped": 0,
+    "channels": 64
+  },
+  {
+    "subject": "24",
+    "run": "01",
+    "total": 157,
+    "kept": 157,
+    "skipped": 0,
+    "channels": 61
+  },
+  {
+    "subject": "24",
+    "run": "02",
+    "total": 159,
+    "kept": 159,
+    "skipped": 0,
+    "channels": 61
+  }
+]

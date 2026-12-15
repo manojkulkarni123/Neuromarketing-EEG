@@ -1,0 +1,376 @@
+{
+ "video": "ad07.mp4",
+ "fps": 25.0,
+ "n_frames": 375,
+ "duration_s": 15.0,
+ "status": "draft",
+ "created": "2026-11-13T17:33:20",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "Bosch",
+  "product": "Bosch dishwasher",
+  "summary": "In a bright kitchen, a house help looks into and loads an open dishwasher while explaining to the homeowner that it is a dishwasher: it washes, dries, and does not need dishes to be soaked or pre-washed first. After a comic reaction beat, the ad cuts to a clean product hero shot of a Bosch dishwasher with on-screen text emphasizing “PRE-WASH. WASH. DRY.”",
+  "audio_summary": "Hindi dialogue drives the story, with the house help explaining the dishwasher’s benefits to “madam.” There is a brief quiet reaction beat around 7 seconds, then a louder comic line, followed by the product shot with no spoken words and steady background audio.",
+  "brand_spoken_forms": [
+   "Bosch",
+   "Bosch dishwasher",
+   "बॉश",
+   "बॉश डिशवॉशर"
+  ]
+ },
+ "audio_file": "ad07.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 78,
+   "start_s": 0.0,
+   "end_s": 3.12,
+   "dur_s": 3.12,
+   "label": "Inside the dishwasher",
+   "description": "From a viewpoint inside an open dishwasher, dishes and racks frame the shot as the house help looks in and reaches toward the machine, explaining that it is a dish-washing machine, a dishwasher.",
+   "audio": "Hindi dialogue: “Madam… bartan dhone ki machine… haan, dishwasher hai.” Low kitchen/background sound.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -28.4,
+    "loudness_db_max": -14.2,
+    "loud_jumps": [
+     1.45
+    ],
+    "n_words": 6,
+    "text": "माड़म बर्तन दोने की मशीन हाँ"
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 1,
+   "start_frame": 78,
+   "end_frame": 218,
+   "start_s": 3.12,
+   "end_s": 8.72,
+   "dur_s": 5.6,
+   "label": "Explaining the convenience",
+   "description": "The view widens to the kitchen. The homeowner stands at the island while the house help stands by the open dishwasher, gesturing as she explains that it dries the dishes and that soaking/pre-washing first is not needed. The house help has a quiet reaction beat.",
+   "audio": "Hindi dialogue mentions drying and not needing to soak first; sound drops into a brief near-silence around 7 seconds.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -33.3,
+    "loudness_db_max": -14.4,
+    "loud_jumps": [
+     5.75,
+     7.85,
+     8.45
+    ],
+    "n_words": 16,
+    "text": "डिश वाशर है सुखा तभी है हूँ और पहले बिगाना भी नहीं पड़ता तो आज से"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 2,
+   "start_frame": 218,
+   "end_frame": 262,
+   "start_s": 8.72,
+   "end_s": 10.48,
+   "dur_s": 1.76,
+   "label": "Comic decision",
+   "description": "The house help turns and speaks animatedly, gesturing with her hand in front of the open dishwasher, delivering a punchline-like statement beginning with “from today…”",
+   "audio": "Sudden louder Hindi line: “Aaj se…” followed by “iski madam main…”; no words at the end of the beat.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -19.2,
+    "loudness_db_max": -10.5,
+    "loud_jumps": [],
+    "n_words": 3,
+    "text": "इसकी माड़म मैं"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "short (1.76 s < 3 s): keep only if it is a real story beat"
+   ],
+   "human_checked": false
+  },
+  {
+   "idx": 3,
+   "start_frame": 262,
+   "end_frame": 375,
+   "start_s": 10.48,
+   "end_s": 15.0,
+   "dur_s": 4.52,
+   "label": "Bosch dishwasher product end card",
+   "description": "A freestanding dishwasher is shown in a clean kitchen product shot. A Bosch logo appears at the top right. On the left, turquoise text builds line by line: “PRE-WASH.” then “WASH.” then “DRY.”",
+   "audio": "No spoken words; steady background music/audio continues.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -16.1,
+    "loudness_db_max": -7.1,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": false
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 37,
+   "end_frame": 133,
+   "kind": "product",
+   "what": "Open dishwasher visible in the kitchen as the house help uses and discusses it.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 1.48,
+   "end_s": 5.32
+  },
+  {
+   "start_frame": 264,
+   "end_frame": 350,
+   "kind": "product",
+   "what": "Bosch dishwasher shown as the main product hero shot.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 10.56,
+   "end_s": 14.0
+  },
+  {
+   "start_frame": 265,
+   "end_frame": 350,
+   "kind": "logo",
+   "what": "Bosch logo visible in the top-right corner.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 10.6,
+   "end_s": 14.0
+  },
+  {
+   "start_frame": 265,
+   "end_frame": 350,
+   "kind": "tagline",
+   "what": "Bosch tagline “Invented for life” appears with the logo.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 10.6,
+   "end_s": 14.0
+  },
+  {
+   "start_frame": 294,
+   "end_frame": 350,
+   "kind": "brand_text",
+   "what": "On-screen benefit text appears: “PRE-WASH. WASH. DRY.”",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 11.76,
+   "end_s": 14.0
+  },
+  {
+   "start_frame": 351,
+   "end_frame": 375,
+   "kind": "logo",
+   "what": "End card: large BOSCH logo + #IndianKitchenKaDishwasher on white (added: missed by the labeller; start = detector cut at frame 351)",
+   "precision_frames": 0,
+   "flags": [
+    "added by hand after frame check"
+   ],
+   "human_checked": false,
+   "start_s": 14.04,
+   "end_s": 15.0
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 15,
+   "reply": {
+    "brand": "Bosch",
+    "product": "Bosch dishwasher",
+    "summary": "In a bright kitchen, a house help looks into and loads an open dishwasher while explaining to the homeowner that it is a dishwasher: it washes, dries, and does not need dishes to be soaked or pre-washed first. After a comic reaction beat, the ad cuts to a clean product hero shot of a Bosch dishwasher with on-screen text emphasizing “PRE-WASH. WASH. DRY.”",
+    "audio_summary": "Hindi dialogue drives the story, with the house help explaining the dishwasher’s benefits to “madam.” There is a brief quiet reaction beat around 7 seconds, then a louder comic line, followed by the product shot with no spoken words and steady background audio.",
+    "brand_spoken_forms": [
+     "Bosch",
+     "Bosch dishwasher",
+     "बॉश",
+     "बॉश डिशवॉशर"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 4,
+      "label": "Inside the dishwasher",
+      "description": "From a viewpoint inside an open dishwasher, dishes and racks frame the shot as the house help looks in and reaches toward the machine, explaining that it is a dish-washing machine, a dishwasher.",
+      "audio": "Hindi dialogue: “Madam… bartan dhone ki machine… haan, dishwasher hai.” Low kitchen/background sound.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 4,
+      "end_s": 7.8,
+      "label": "Explaining the convenience",
+      "description": "The view widens to the kitchen. The homeowner stands at the island while the house help stands by the open dishwasher, gesturing as she explains that it dries the dishes and that soaking/pre-washing first is not needed. The house help has a quiet reaction beat.",
+      "audio": "Hindi dialogue mentions drying and not needing to soak first; sound drops into a brief near-silence around 7 seconds.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 7.8,
+      "end_s": 10.8,
+      "label": "Comic decision",
+      "description": "The house help turns and speaks animatedly, gesturing with her hand in front of the open dishwasher, delivering a punchline-like statement beginning with “from today…”",
+      "audio": "Sudden louder Hindi line: “Aaj se…” followed by “iski madam main…”; no words at the end of the beat.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 10.8,
+      "end_s": 15,
+      "label": "Bosch dishwasher product end card",
+      "description": "A freestanding dishwasher is shown in a clean kitchen product shot. A Bosch logo appears at the top right. On the left, turquoise text builds line by line: “PRE-WASH.” then “WASH.” then “DRY.”",
+      "audio": "No spoken words; steady background music/audio continues.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 3,
+      "end_s": 5.5,
+      "kind": "product",
+      "what": "Open dishwasher visible in the kitchen as the house help uses and discusses it."
+     },
+     {
+      "start_s": 10.8,
+      "end_s": 15,
+      "kind": "product",
+      "what": "Bosch dishwasher shown as the main product hero shot."
+     },
+     {
+      "start_s": 11,
+      "end_s": 15,
+      "kind": "logo",
+      "what": "Bosch logo visible in the top-right corner."
+     },
+     {
+      "start_s": 11,
+      "end_s": 15,
+      "kind": "tagline",
+      "what": "Bosch tagline “Invented for life” appears with the logo."
+     },
+     {
+      "start_s": 12,
+      "end_s": 15,
+      "kind": "brand_text",
+      "what": "On-screen benefit text appears: “PRE-WASH. WASH. DRY.”"
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 2511,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1248,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 3759
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 10,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": 1,
+      "reason": "This is the cut from the inside-the-dishwasher POV to the kitchen/explanation shot."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "This cut shifts from the explanatory kitchen moment to the maid's comic decision close-up."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "This is the cut from the comic character shot to the Bosch dishwasher product end card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 1039,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 264,
+    "output_tokens_details": {
+     "reasoning_tokens": 164
+    },
+    "total_tokens": 1303
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 154,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 37,
+      "last_frame": 132
+     },
+     {
+      "event": 1,
+      "first_frame": 264,
+      "last_frame": 349
+     },
+     {
+      "event": 2,
+      "first_frame": 265,
+      "last_frame": 349
+     },
+     {
+      "event": 3,
+      "first_frame": 265,
+      "last_frame": 349
+     },
+     {
+      "event": 4,
+      "first_frame": 294,
+      "last_frame": 349
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 8304,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 1433,
+    "output_tokens_details": {
+     "reasoning_tokens": 1349
+    },
+    "total_tokens": 9737
+   }
+  }
+ ]
+}

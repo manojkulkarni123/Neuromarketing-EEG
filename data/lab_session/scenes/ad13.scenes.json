@@ -1,0 +1,422 @@
+{
+ "video": "ad13.mp4",
+ "fps": 24.0,
+ "n_frames": 720,
+ "duration_s": 30.0,
+ "status": "draft",
+ "created": "2026-11-14T13:13:37",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "KitKat",
+  "product": "KitKat chocolate wafer bar",
+  "summary": "In a busy open-plan office, a man is buried under an ever-growing pile of paperwork as coworkers keep asking for more versions and more tasks. He finally pushes the stack aside, pulls a red KitKat from his desk drawer, breaks it, and eats it. When another coworker asks if he can take one more thing, he replies, \u201cAlready did,\u201d holding the KitKat.",
+  "audio_summary": "Mostly office ambience with soft paper-handling sounds and coworkers speaking off or on camera. Early dialogue asks for \u201cone more version,\u201d followed by apologetic work-related comments. Near the end, a coworker asks, \u201cCan you take one more thing,\u201d and the seated man answers, \u201cAlready did.\u201d No silence; several louder paper/action beats occur during the work pileup and snack reveal.",
+  "brand_spoken_forms": [
+   "KitKat",
+   "Kit Kat"
+  ]
+ },
+ "audio_file": "ad13.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 76,
+   "start_s": 0.0,
+   "end_s": 3.167,
+   "dur_s": 3.167,
+   "label": "Copies are gathered in the office",
+   "description": "A copier/printer feeds out a thick stack of documents. A person in a dark sweater collects and carries the heavy pile through an open-plan office.",
+   "audio": "Low office sound and paper/printer handling; no spoken words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -35.1,
+    "loudness_db_max": -26.6,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 1,
+   "start_frame": 76,
+   "end_frame": 299,
+   "start_s": 3.167,
+   "end_s": 12.458,
+   "dur_s": 9.292,
+   "label": "Paperwork lands on the worker\u2019s desk",
+   "description": "A curly-haired man sits at a desk with a laptop, mug, phone, and a tall pile of marked-up papers. He holds his temples while coworkers behind him review documents and another person adds to the stack.",
+   "audio": "Coworker dialogue includes \u201cCan we see one more version,\u201d then \u201cOh guys, I\u2019m sorry\u2026\u201d with more work-related comments; ambient office noise continues.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -31.1,
+    "loudness_db_max": -18.5,
+    "loud_jumps": [
+     4.55,
+     5.1,
+     11.8
+    ],
+    "n_words": 22,
+    "text": "Can we see one more version Oh guys I'm sorry We never had a relayse even to people First the night proves"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "model rejected all cut options"
+   ],
+   "human_checked": false
+  },
+  {
+   "idx": 2,
+   "start_frame": 299,
+   "end_frame": 456,
+   "start_s": 12.458,
+   "end_s": 19.0,
+   "dur_s": 6.542,
+   "label": "The revisions keep circulating",
+   "description": "The man lowers one hand, pulls a sheet from the pile, and papers are passed across the desk. A page with red markup rests on a clipboard beside the still-large stack.",
+   "audio": "Fragments of coworker speech continue, including unclear work-related lines; paper movement and office ambience.",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -37.8,
+    "loudness_db_max": -23.8,
+    "loud_jumps": [
+     14.7
+    ],
+    "n_words": 7,
+    "text": "work or I don't matter Sight new"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "no detector cut within 1.5 s (in-shot change?)"
+   ],
+   "human_checked": false
+  },
+  {
+   "idx": 3,
+   "start_frame": 456,
+   "end_frame": 555,
+   "start_s": 19.0,
+   "end_s": 23.125,
+   "dur_s": 4.125,
+   "label": "KitKat break at the desk",
+   "description": "From a low desk view, the man pushes papers aside, opens a desk drawer, and takes out a red KitKat wrapper. He opens it and breaks the chocolate wafer bar into pieces in close-up.",
+   "audio": "No words; soft handling sounds and a few louder action beats as the drawer/product are handled.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -33.4,
+    "loudness_db_max": -15.7,
+    "loud_jumps": [
+     19.0,
+     21.65
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 4,
+   "start_frame": 555,
+   "end_frame": 624,
+   "start_s": 23.125,
+   "end_s": 26.0,
+   "dur_s": 2.875,
+   "label": "He eats as another request arrives",
+   "description": "Close on the man\u2019s face as he eats the KitKat. A coworker in a brown shirt steps in beside him holding papers while the man leans back with the chocolate in his hands.",
+   "audio": "The coworker asks, \u201cCan you take one more thing.\u201d Office ambience continues.",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -33.0,
+    "loudness_db_max": -17.8,
+    "loud_jumps": [
+     23.75,
+     25.7
+    ],
+    "n_words": 4,
+    "text": "Can you take one"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "short (2.88 s < 3 s): keep only if it is a real story beat"
+   ],
+   "human_checked": false
+  },
+  {
+   "idx": 5,
+   "start_frame": 624,
+   "end_frame": 720,
+   "start_s": 26.0,
+   "end_s": 30.0,
+   "dur_s": 4.0,
+   "label": "Punchline response",
+   "description": "The seated man looks up at the coworker while holding the KitKat and responds with his mouth full. The coworker remains beside him with the papers.",
+   "audio": "The man replies, \u201cAlready did,\u201d followed by ambient office sound.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -31.9,
+    "loudness_db_max": -15.1,
+    "loud_jumps": [
+     28.2
+    ],
+    "n_words": 4,
+    "text": "more thing Already did"
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [
+    "no detector cut within 1.5 s (in-shot change?)"
+   ],
+   "human_checked": false
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 492,
+   "end_frame": 524,
+   "kind": "product",
+   "what": "A red wrapped KitKat bar is pulled from the desk drawer and held upright.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 20.5,
+   "end_s": 21.833
+  },
+  {
+   "start_frame": 492,
+   "end_frame": 524,
+   "kind": "brand_text",
+   "what": "The KitKat name is visible on the red wrapper.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 20.5,
+   "end_s": 21.833
+  },
+  {
+   "start_frame": 492,
+   "end_frame": 524,
+   "kind": "logo",
+   "what": "The KitKat oval logo is visible on the wrapper.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 20.5,
+   "end_s": 21.833
+  },
+  {
+   "start_frame": 528,
+   "end_frame": 617,
+   "kind": "product",
+   "what": "The unwrapped KitKat chocolate wafer fingers are shown being broken and eaten.",
+   "precision_frames": 3,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 22.0,
+   "end_s": 25.708
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 30,
+   "reply": {
+    "brand": "KitKat",
+    "product": "KitKat chocolate wafer bar",
+    "summary": "In a busy open-plan office, a man is buried under an ever-growing pile of paperwork as coworkers keep asking for more versions and more tasks. He finally pushes the stack aside, pulls a red KitKat from his desk drawer, breaks it, and eats it. When another coworker asks if he can take one more thing, he replies, \u201cAlready did,\u201d holding the KitKat.",
+    "audio_summary": "Mostly office ambience with soft paper-handling sounds and coworkers speaking off or on camera. Early dialogue asks for \u201cone more version,\u201d followed by apologetic work-related comments. Near the end, a coworker asks, \u201cCan you take one more thing,\u201d and the seated man answers, \u201cAlready did.\u201d No silence; several louder paper/action beats occur during the work pileup and snack reveal.",
+    "brand_spoken_forms": [
+     "KitKat",
+     "Kit Kat"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 3.5,
+      "label": "Copies are gathered in the office",
+      "description": "A copier/printer feeds out a thick stack of documents. A person in a dark sweater collects and carries the heavy pile through an open-plan office.",
+      "audio": "Low office sound and paper/printer handling; no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 3.5,
+      "end_s": 12.5,
+      "label": "Paperwork lands on the worker\u2019s desk",
+      "description": "A curly-haired man sits at a desk with a laptop, mug, phone, and a tall pile of marked-up papers. He holds his temples while coworkers behind him review documents and another person adds to the stack.",
+      "audio": "Coworker dialogue includes \u201cCan we see one more version,\u201d then \u201cOh guys, I\u2019m sorry\u2026\u201d with more work-related comments; ambient office noise continues.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 12.5,
+      "end_s": 18.5,
+      "label": "The revisions keep circulating",
+      "description": "The man lowers one hand, pulls a sheet from the pile, and papers are passed across the desk. A page with red markup rests on a clipboard beside the still-large stack.",
+      "audio": "Fragments of coworker speech continue, including unclear work-related lines; paper movement and office ambience.",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 18.5,
+      "end_s": 23.5,
+      "label": "KitKat break at the desk",
+      "description": "From a low desk view, the man pushes papers aside, opens a desk drawer, and takes out a red KitKat wrapper. He opens it and breaks the chocolate wafer bar into pieces in close-up.",
+      "audio": "No words; soft handling sounds and a few louder action beats as the drawer/product are handled.",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 23.5,
+      "end_s": 27.5,
+      "label": "He eats as another request arrives",
+      "description": "Close on the man\u2019s face as he eats the KitKat. A coworker in a brown shirt steps in beside him holding papers while the man leans back with the chocolate in his hands.",
+      "audio": "The coworker asks, \u201cCan you take one more thing.\u201d Office ambience continues.",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 27.5,
+      "end_s": 30,
+      "label": "Punchline response",
+      "description": "The seated man looks up at the coworker while holding the KitKat and responds with his mouth full. The coworker remains beside him with the papers.",
+      "audio": "The man replies, \u201cAlready did,\u201d followed by ambient office sound.",
+      "story_role": "resolution"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 21,
+      "end_s": 21.8,
+      "kind": "product",
+      "what": "A red wrapped KitKat bar is pulled from the desk drawer and held upright."
+     },
+     {
+      "start_s": 21,
+      "end_s": 21.8,
+      "kind": "brand_text",
+      "what": "The KitKat name is visible on the red wrapper."
+     },
+     {
+      "start_s": 21,
+      "end_s": 21.8,
+      "kind": "logo",
+      "what": "The KitKat oval logo is visible on the wrapper."
+     },
+     {
+      "start_s": 22,
+      "end_s": 25.5,
+      "kind": "product",
+      "what": "The unwrapped KitKat chocolate wafer fingers are shown being broken and eaten."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 4308,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     }
+    },
+    "output_tokens": 1664,
+    "output_tokens_details": {
+     "reasoning_tokens": 804
+    },
+    "total_tokens": 5972
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 8,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": -1,
+      "reason": "The two frames are continuous motion in the same office shot, not the transition to paperwork landing on the desk."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "It cuts from the circulating revision paperwork/desk pile to a new desk-level shot beginning the break sequence."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "It cuts from the KitKat close-up to the worker at his desk holding it, starting the next action where he eats as another request arrives."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 896,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     }
+    },
+    "output_tokens": 525,
+    "output_tokens_details": {
+     "reasoning_tokens": 405
+    },
+    "total_tokens": 1421
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 152,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 492,
+      "last_frame": 523
+     },
+     {
+      "event": 1,
+      "first_frame": 492,
+      "last_frame": 523
+     },
+     {
+      "event": 2,
+      "first_frame": 492,
+      "last_frame": 523
+     },
+     {
+      "event": 3,
+      "first_frame": 528,
+      "last_frame": 616
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 8172,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     }
+    },
+    "output_tokens": 2714,
+    "output_tokens_details": {
+     "reasoning_tokens": 2644
+    },
+    "total_tokens": 10886
+   }
+  }
+ ]
+}

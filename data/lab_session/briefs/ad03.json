@@ -1,0 +1,89 @@
+{
+ "answer": "What the ad is:\nCadbury Dairy Milk, 90.4 s: a slow “In the Air Tonight” gorilla build-up that turns into a drum performance, ending on a purple pack shot [t=84.32].\nScenes are still draft, not human-reviewed.\n\nWhat held attention:\nThe clean standout was the Cadbury Dairy Milk end card [t=84.32]: attention +54.8%, above rest, 13.7 points above the ad’s typical clean scene.\nThe early extreme close-up reveal [t=7.08] also showed attention +41.1%, above rest, but exactly 0.0 points vs the ad’s typical clean scene.\n\nWhere attention dipped:\nAmong clean scenes, “Drum kit revealed” [t=55.6] was 18.0 points below the ad’s typical clean scene, but attention +23.2% was within rest range, so the data cannot tell it apart from ordinary resting wobble.\nThe big drum performance itself [t=59.48] was too noisy to judge.\n\nThe brand moment:\nBranding appears first as “a GLASS and a HALF FULL PRODUCTION” [t=1.52], then the product pack appears [t=84.88], logo [t=86.56], and “A glass and a half full of joy” [t=87.76].\nThe end card’s attention result is the strongest usable brand evidence: attention +54.8%, above rest.\n\nRatings vs brain:\nThe one EEG viewer rated liking 8.0 and purchase intent 8.0, with seen_before 0.0.\nWhole-ad brain values were too noisy to quote; usable scene-level evidence supports attention at the end card, but effort was within rest range in all clean scenes.\n\nWhat we would change (hypotheses):\nKeep the end card: the pack shot on purple appears to work visually, possibly helped by high brightness and clear product framing [t=90.4].\nIf shortening, be careful around the long build-up: many build-up and climax scenes were too noisy to judge, so we cannot prove which parts are carrying the payoff.\n\nHow sure we are:\nVery low certainty: this rests on 1 viewer with EEG, so everything is a hypothesis.\nSeveral scenes, including the famous drum performance, were too noisy to judge; effort at the key clean moments was within rest range.\n\nTo settle this:\nCompare the current cut vs a shorter build-up cut, measuring attention and effort at the reveal, drum break, and end card, with about 30-40 viewers for a reliable group result, per van Diepen et al. 2025.",
+ "actions": [],
+ "tool_calls": [
+  {
+   "tool": "get_ad_overview",
+   "args": {
+    "ad": "ad03"
+   },
+   "result_chars": 2235
+  },
+  {
+   "tool": "get_scenes",
+   "args": {
+    "ad": "ad03",
+    "session": null
+   },
+   "result_chars": 7122
+  },
+  {
+   "tool": "get_brand_moments",
+   "args": {
+    "ad": "ad03",
+    "session": null
+   },
+   "result_chars": 911
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad03",
+    "measure": "attention",
+    "session": null
+   },
+   "result_chars": 1062
+  },
+  {
+   "tool": "find_moments",
+   "args": {
+    "ad": "ad03",
+    "measure": "effort",
+    "session": null
+   },
+   "result_chars": 1081
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad03",
+    "start_s": 84.32,
+    "end_s": 90.4,
+    "n": 2
+   },
+   "result_chars": 37
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad03",
+    "start_s": 55.6,
+    "end_s": 59.48,
+    "n": 2
+   },
+   "result_chars": 37
+  },
+  {
+   "tool": "look_at_frames",
+   "args": {
+    "ad": "ad03",
+    "start_s": 7.08,
+    "end_s": 17.72,
+    "n": 1
+   },
+   "result_chars": 30
+  }
+ ],
+ "unverified_numbers": [],
+ "model": "gpt-5.5",
+ "seconds": 16.9,
+ "ad": "ad03",
+ "created": "2026-11-13T13:46:34",
+ "stamp": {
+  "sessions": [
+   "p01"
+  ],
+  "scenes_status": "draft",
+  "db_built": "2026-11-13T13:44:36"
+ }
+}

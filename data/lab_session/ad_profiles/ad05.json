@@ -1,0 +1,12 @@
+{
+ "ad": "ad05",
+ "brand": "Google",
+ "recall_options": [
+  "Google",
+  "Bing",
+  "Yahoo",
+  "Microsoft"
+ ],
+ "recall_note": "The Google search screen is visible through most of the ad, so the still frame may show the brand -- treat recall for this ad as a check, not a result.",
+ "recall_frame_s": null
+}

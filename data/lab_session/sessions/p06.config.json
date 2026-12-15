@@ -1,0 +1,38 @@
+{
+ "participant_id": "p06",
+ "order": "random",
+ "viewings": 2,
+ "baseline": true,
+ "notes": "",
+ "ads": [
+  {
+   "file": "ad12.mp4",
+   "questions": [
+    "liking",
+    "purchase_intent"
+   ]
+  },
+  {
+   "file": "ad13.mp4",
+   "questions": [
+    "liking",
+    "purchase_intent"
+   ]
+  }
+ ],
+ "questions": {
+  "liking": {
+   "id": "liking",
+   "text": "How much did you like this ad?",
+   "type": "scale9",
+   "anchors": "1 = not at all   ...   9 = very much"
+  },
+  "purchase_intent": {
+   "id": "purchase_intent",
+   "text": "How likely would you be to buy this product?",
+   "type": "scale9",
+   "anchors": "1 = very unlikely   ...   9 = very likely"
+  }
+ },
+ "created": "2026-11-14T14:15:35"
+}

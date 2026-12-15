@@ -1,0 +1,53 @@
+{
+ "stamp": {
+  "sessions": [
+   "p06"
+  ],
+  "instructions": "5cb4746dcf",
+  "scenes_status": "reviewed",
+  "db_built": "2026-11-14T14:23:44"
+ },
+ "qa": {
+  "How did this viewer respond to this ad compared with the other ads they watched?": {
+   "answer": "This viewer responded more strongly to ad12 in Engagement and Mental effort, but more strongly to ad13 in Visual attention: ad12 was liking 9/9 and purchase intent 9/9 with Visual attention +20.8%, Engagement +12.7%, Mental effort -1.7 dB, while ad13 was liking 1/9 and purchase intent 4/9 with Visual attention +43.0%, Engagement +7.6%, Mental effort -1.9 dB (p06, 2 viewings).  \nIn ad12, the repeated standout scene was the build-up “She reaches for a KitKat” for Engagement [t=5.71]; the climax “She points out the approval” was the low point for Engagement and the high point for Mental effort [t=12.5].  \nIn ad13, no scene repeated as a standout for any measure.",
+   "tool_calls": [
+    {
+     "tool": "list_ads",
+     "args": {},
+     "result_chars": 2478
+    },
+    {
+     "tool": "compare_viewer_ads",
+     "args": {
+      "session": "p06",
+      "ads": [
+       "ad12",
+       "ad13"
+      ]
+     },
+     "result_chars": 3935
+    }
+   ],
+   "actions": [],
+   "unverified_numbers": [],
+   "seconds": 8.0,
+   "model": "gpt-5.4-mini"
+  },
+  "What held viewers in this ad?": {
+   "answer": "“She reaches for a KitKat” held Visual attention and Engagement, and “KitKat break” drew viewers in with Approach rising (p06, both viewings). “She reaches for a KitKat” was above this ad’s typical scene by 9.5 points in Visual attention and 94.3 points in Engagement. “KitKat break” was above this ad’s typical scene by 0.9 points in Approach.",
+   "tool_calls": [
+    {
+     "tool": "get_insights",
+     "args": {
+      "ad": "ad12"
+     },
+     "result_chars": 5277
+    }
+   ],
+   "actions": [],
+   "unverified_numbers": [],
+   "seconds": 4.9,
+   "model": "gpt-5.4-mini"
+  }
+ }
+}

@@ -1,0 +1,637 @@
+{
+ "video": "ad09.mp4",
+ "fps": 30.0,
+ "n_frames": 2169,
+ "duration_s": 72.3,
+ "status": "draft",
+ "created": "2026-11-13T18:33:02",
+ "model": "gpt-5.5",
+ "time_convention": "frames are 0-based; end_frame is exclusive; seconds = frame / fps",
+ "rule": "boundaries are detector frames (method 'cut') or locally refined frames (method 'refined_no_cut', always flagged); never model-typed times",
+ "story": {
+  "brand": "adidas",
+  "product": "Impossible Is Nothing campaign / athletic sportswear",
+  "summary": "After an initial production slate, the ad shows Muhammad Ali and a group of runners on a quiet rural road. A reflective voice-over says that rare people listen to themselves rather than to critics, and that they remind others it is okay to believe there is no \u201ccan't,\u201d \u201cwon't,\u201d or \u201cimpossible.\u201d The group runs together in a muted, documentary-like style. The slogan \u201cIMPOSSIBLE IS NOTHING\u201d appears over Ali running, followed by a final adidas logo on black.",
+  "audio_summary": "The first several seconds are silent over black and a production slate. The ad then uses low, restrained sound with a reflective voice-over: \u201cSome people listen to themselves rather than listen to what others say\u2026\u201d building to \u201cit\u2019s okay to believe impossible is nothing.\u201d After the slogan, the final moments are mostly wordless with sound fading toward silence.",
+  "brand_spoken_forms": [
+   "adidas"
+  ]
+ },
+ "audio_file": "ad09.audio.json",
+ "scenes": [
+  {
+   "idx": 0,
+   "start_frame": 0,
+   "end_frame": 329,
+   "start_s": 0.0,
+   "end_s": 10.967,
+   "dur_s": 10.967,
+   "label": "Black and production slate",
+   "description": "The screen is black, then a production slate appears listing the client as adidas, the campaign as \u201cImpossible is Nothing,\u201d and other production details, with an adidas logo at lower right. It returns to black.",
+   "audio": "Silence.",
+   "story_role": "other",
+   "audio_measures": {
+    "loudness_db_mean": -112.5,
+    "loudness_db_max": -21.2,
+    "loud_jumps": [
+     9.5
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "start",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 1,
+   "start_frame": 329,
+   "end_frame": 504,
+   "start_s": 10.967,
+   "end_s": 16.8,
+   "dur_s": 5.833,
+   "label": "Runners gather on an empty road",
+   "description": "A dim image fades in to several athletes standing and warming up on a quiet, open roadside under a pale sky. They adjust clothing and stretch, preparing to run.",
+   "audio": "Low ambient sound begins; no spoken words.",
+   "story_role": "setup",
+   "audio_measures": {
+    "loudness_db_mean": -47.6,
+    "loudness_db_max": -31.1,
+    "loud_jumps": [
+     12.95
+    ],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": true
+  },
+  {
+   "idx": 2,
+   "start_frame": 504,
+   "end_frame": 732,
+   "start_s": 16.8,
+   "end_s": 24.4,
+   "dur_s": 7.6,
+   "label": "Ali looks down the road and the group starts",
+   "description": "Muhammad Ali stands near the road, looking out across the flat landscape. A wider view shows the runners gathering, then beginning to jog away together along the road.",
+   "audio": "Voice-over begins: \u201cSome people listen to themselves rather than listen to what others say.\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -35.3,
+    "loudness_db_max": -21.1,
+    "loud_jumps": [
+     18.95,
+     22.9,
+     23.45
+    ],
+    "n_words": 12,
+    "text": "Some people listen to themselves rather than listen to what others say"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 3,
+   "start_frame": 732,
+   "end_frame": 934,
+   "start_s": 24.4,
+   "end_s": 31.133,
+   "dur_s": 6.733,
+   "label": "Ali joins the runners",
+   "description": "A close-up shows Ali moving forward with focus. The runners form around him and begin jogging as a group along the rural road.",
+   "audio": "Voice-over: \u201cThese people don\u2019t come along very often, but when they do\u2026\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -31.9,
+    "loudness_db_max": -20.7,
+    "loud_jumps": [
+     26.5,
+     30.35
+    ],
+    "n_words": 11,
+    "text": "These people don't come along very often but when they do"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 2,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 4,
+   "start_frame": 934,
+   "end_frame": 1225,
+   "start_s": 31.133,
+   "end_s": 40.833,
+   "dur_s": 9.7,
+   "label": "The pack runs together",
+   "description": "Close shots show different runners in athletic tops jogging side by side with Ali. The group continues steadily through the muted landscape.",
+   "audio": "Voice-over: \u201c...they remind us that once you set out on a path, even though critics may doubt you\u2026\u201d",
+   "story_role": "build_up",
+   "audio_measures": {
+    "loudness_db_mean": -33.2,
+    "loudness_db_max": -20,
+    "loud_jumps": [
+     32.9,
+     35.65
+    ],
+    "n_words": 15,
+    "text": "they remind us that once you set out on a path even though critics may"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 5,
+   "start_frame": 1225,
+   "end_frame": 1486,
+   "start_s": 40.833,
+   "end_s": 49.533,
+   "dur_s": 8.7,
+   "label": "No can't, won't, or impossible",
+   "description": "The runners are seen from behind on the road, then in close-up as individuals pass through frame. Ali remains among them while the group keeps pace.",
+   "audio": "Voice-over: \u201c...it\u2019s okay to believe that there is no can\u2019t, won\u2019t or impossible.\u201d",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -27.6,
+    "loudness_db_max": -18.6,
+    "loud_jumps": [
+     42
+    ],
+    "n_words": 14,
+    "text": "doubt you it's okay to believe that there is no can't won't or impossible"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 6,
+   "start_frame": 1486,
+   "end_frame": 1705,
+   "start_s": 49.533,
+   "end_s": 56.833,
+   "dur_s": 7.3,
+   "label": "Believing impossible is nothing",
+   "description": "More runners pass in close-up, then the camera returns to a wider front view of the group running toward camera with Ali near the center.",
+   "audio": "Voice-over: \u201cThey remind us that it\u2019s okay to believe impossible\u2026\u201d",
+   "story_role": "climax",
+   "audio_measures": {
+    "loudness_db_mean": -28.6,
+    "loudness_db_max": -20.1,
+    "loud_jumps": [
+     52.65
+    ],
+    "n_words": 9,
+    "text": "They remind us that it's okay to believe impossible"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 1,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 7,
+   "start_frame": 1705,
+   "end_frame": 1845,
+   "start_s": 56.833,
+   "end_s": 61.5,
+   "dur_s": 4.667,
+   "label": "Slogan over Ali",
+   "description": "A close-up of Ali running fills the frame while white text appears across the center: \u201cIMPOSSIBLE IS NOTHING.\u201d",
+   "audio": "Voice-over completes the line: \u201c...is nothing.\u201d",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -27,
+    "loudness_db_max": -19.3,
+    "loud_jumps": [],
+    "n_words": 2,
+    "text": "is nothing"
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 8,
+   "start_frame": 1845,
+   "end_frame": 2045,
+   "start_s": 61.5,
+   "end_s": 68.167,
+   "dur_s": 6.667,
+   "label": "Ali shadowboxes on the road",
+   "description": "Ali is shown closer to camera, moving his arms in a boxing rhythm on the roadside. The low sun is visible in the hazy sky. He turns and faces another runner near a vehicle on the road.",
+   "audio": "No spoken words; restrained background sound continues.",
+   "story_role": "resolution",
+   "audio_measures": {
+    "loudness_db_mean": -24.8,
+    "loudness_db_max": -17.9,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "cut",
+   "n_cut_candidates_inside": 0,
+   "flags": [],
+   "human_checked": false
+  },
+  {
+   "idx": 9,
+   "start_frame": 2045,
+   "end_frame": 2169,
+   "start_s": 68.167,
+   "end_s": 72.3,
+   "dur_s": 4.133,
+   "label": "adidas end card",
+   "description": "Cut to a black screen with the white adidas three-stripe logo and wordmark centered. The image fades to black at the end.",
+   "audio": "No words; sound drops into near silence.",
+   "story_role": "brand",
+   "audio_measures": {
+    "loudness_db_mean": -41.7,
+    "loudness_db_max": -19.4,
+    "loud_jumps": [],
+    "n_words": 0,
+    "text": ""
+   },
+   "boundary_method": "refined_no_cut",
+   "n_cut_candidates_inside": 3,
+   "flags": [
+    "model rejected all cut options"
+   ],
+   "human_checked": false
+  }
+ ],
+ "brand_events": [
+  {
+   "start_frame": 35,
+   "end_frame": 256,
+   "kind": "brand_text",
+   "what": "Production slate text includes \u201cClient adidas\u201d and campaign \u201cImpossible is Nothing.\u201d",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 1.167,
+   "end_s": 8.533
+  },
+  {
+   "start_frame": 35,
+   "end_frame": 256,
+   "kind": "logo",
+   "what": "adidas logo visible on the lower right of the production slate.",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 1.167,
+   "end_s": 8.533
+  },
+  {
+   "start_frame": 935,
+   "end_frame": 1021,
+   "kind": "logo",
+   "what": "Small adidas logo visible on the orange-and-black runner\u2019s top.",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 31.167,
+   "end_s": 34.033
+  },
+  {
+   "start_frame": 1135,
+   "end_frame": 1231,
+   "kind": "logo",
+   "what": "Small adidas logo visible on a dark/navy running shirt.",
+   "precision_frames": 4,
+   "flags": [
+    "end not found in strip (rough time kept)"
+   ],
+   "human_checked": false,
+   "start_s": 37.833,
+   "end_s": 41.033
+  },
+  {
+   "start_frame": 1300,
+   "end_frame": 1456,
+   "kind": "logo",
+   "what": "adidas apparel markings/logos visible on runners\u2019 tops in close-up.",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 43.333,
+   "end_s": 48.533
+  },
+  {
+   "start_frame": 1710,
+   "end_frame": 1841,
+   "kind": "tagline",
+   "what": "White on-screen slogan: \u201cIMPOSSIBLE IS NOTHING.\u201d",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 57.0,
+   "end_s": 61.367
+  },
+  {
+   "start_frame": 2064,
+   "end_frame": 2131,
+   "kind": "logo",
+   "what": "Centered white adidas logo and wordmark on black end card.",
+   "precision_frames": 4,
+   "flags": [],
+   "human_checked": false,
+   "start_s": 68.8,
+   "end_s": 71.033
+  }
+ ],
+ "problems": [],
+ "model_log": [
+  {
+   "stage": "story",
+   "n_images": 73,
+   "reply": {
+    "brand": "adidas",
+    "product": "Impossible Is Nothing campaign / athletic sportswear",
+    "summary": "After an initial production slate, the ad shows Muhammad Ali and a group of runners on a quiet rural road. A reflective voice-over says that rare people listen to themselves rather than to critics, and that they remind others it is okay to believe there is no \u201ccan't,\u201d \u201cwon't,\u201d or \u201cimpossible.\u201d The group runs together in a muted, documentary-like style. The slogan \u201cIMPOSSIBLE IS NOTHING\u201d appears over Ali running, followed by a final adidas logo on black.",
+    "audio_summary": "The first several seconds are silent over black and a production slate. The ad then uses low, restrained sound with a reflective voice-over: \u201cSome people listen to themselves rather than listen to what others say\u2026\u201d building to \u201cit\u2019s okay to believe impossible is nothing.\u201d After the slogan, the final moments are mostly wordless with sound fading toward silence.",
+    "brand_spoken_forms": [
+     "adidas"
+    ],
+    "scenes": [
+     {
+      "start_s": 0.0,
+      "end_s": 9.5,
+      "label": "Black and production slate",
+      "description": "The screen is black, then a production slate appears listing the client as adidas, the campaign as \u201cImpossible is Nothing,\u201d and other production details, with an adidas logo at lower right. It returns to black.",
+      "audio": "Silence.",
+      "story_role": "other"
+     },
+     {
+      "start_s": 9.5,
+      "end_s": 17.5,
+      "label": "Runners gather on an empty road",
+      "description": "A dim image fades in to several athletes standing and warming up on a quiet, open roadside under a pale sky. They adjust clothing and stretch, preparing to run.",
+      "audio": "Low ambient sound begins; no spoken words.",
+      "story_role": "setup"
+     },
+     {
+      "start_s": 17.5,
+      "end_s": 24.5,
+      "label": "Ali looks down the road and the group starts",
+      "description": "Muhammad Ali stands near the road, looking out across the flat landscape. A wider view shows the runners gathering, then beginning to jog away together along the road.",
+      "audio": "Voice-over begins: \u201cSome people listen to themselves rather than listen to what others say.\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 24.5,
+      "end_s": 31.5,
+      "label": "Ali joins the runners",
+      "description": "A close-up shows Ali moving forward with focus. The runners form around him and begin jogging as a group along the rural road.",
+      "audio": "Voice-over: \u201cThese people don\u2019t come along very often, but when they do\u2026\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 31.5,
+      "end_s": 41.5,
+      "label": "The pack runs together",
+      "description": "Close shots show different runners in athletic tops jogging side by side with Ali. The group continues steadily through the muted landscape.",
+      "audio": "Voice-over: \u201c...they remind us that once you set out on a path, even though critics may doubt you\u2026\u201d",
+      "story_role": "build_up"
+     },
+     {
+      "start_s": 41.5,
+      "end_s": 50.5,
+      "label": "No can't, won't, or impossible",
+      "description": "The runners are seen from behind on the road, then in close-up as individuals pass through frame. Ali remains among them while the group keeps pace.",
+      "audio": "Voice-over: \u201c...it\u2019s okay to believe that there is no can\u2019t, won\u2019t or impossible.\u201d",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 50.5,
+      "end_s": 57,
+      "label": "Believing impossible is nothing",
+      "description": "More runners pass in close-up, then the camera returns to a wider front view of the group running toward camera with Ali near the center.",
+      "audio": "Voice-over: \u201cThey remind us that it\u2019s okay to believe impossible\u2026\u201d",
+      "story_role": "climax"
+     },
+     {
+      "start_s": 57,
+      "end_s": 62,
+      "label": "Slogan over Ali",
+      "description": "A close-up of Ali running fills the frame while white text appears across the center: \u201cIMPOSSIBLE IS NOTHING.\u201d",
+      "audio": "Voice-over completes the line: \u201c...is nothing.\u201d",
+      "story_role": "brand"
+     },
+     {
+      "start_s": 62,
+      "end_s": 68.8,
+      "label": "Ali shadowboxes on the road",
+      "description": "Ali is shown closer to camera, moving his arms in a boxing rhythm on the roadside. The low sun is visible in the hazy sky. He turns and faces another runner near a vehicle on the road.",
+      "audio": "No spoken words; restrained background sound continues.",
+      "story_role": "resolution"
+     },
+     {
+      "start_s": 68.8,
+      "end_s": 72.3,
+      "label": "adidas end card",
+      "description": "Cut to a black screen with the white adidas three-stripe logo and wordmark centered. The image fades to black at the end.",
+      "audio": "No words; sound drops into near silence.",
+      "story_role": "brand"
+     }
+    ],
+    "brand_events": [
+     {
+      "start_s": 2,
+      "end_s": 8.5,
+      "kind": "brand_text",
+      "what": "Production slate text includes \u201cClient adidas\u201d and campaign \u201cImpossible is Nothing.\u201d"
+     },
+     {
+      "start_s": 2,
+      "end_s": 8.5,
+      "kind": "logo",
+      "what": "adidas logo visible on the lower right of the production slate."
+     },
+     {
+      "start_s": 32,
+      "end_s": 34,
+      "kind": "logo",
+      "what": "Small adidas logo visible on the orange-and-black runner\u2019s top."
+     },
+     {
+      "start_s": 38,
+      "end_s": 41,
+      "kind": "logo",
+      "what": "Small adidas logo visible on a dark/navy running shirt."
+     },
+     {
+      "start_s": 44,
+      "end_s": 48,
+      "kind": "logo",
+      "what": "adidas apparel markings/logos visible on runners\u2019 tops in close-up."
+     },
+     {
+      "start_s": 57,
+      "end_s": 62,
+      "kind": "tagline",
+      "what": "White on-screen slogan: \u201cIMPOSSIBLE IS NOTHING.\u201d"
+     },
+     {
+      "start_s": 68.8,
+      "end_s": 71.5,
+      "kind": "logo",
+      "what": "Centered white adidas logo and wordmark on black end card."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 12624,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 2118,
+    "output_tokens_details": {
+     "reasoning_tokens": 916
+    },
+    "total_tokens": 14742
+   }
+  },
+  {
+   "stage": "snap",
+   "n_images": 22,
+   "reply": {
+    "choices": [
+     {
+      "boundary": 1,
+      "option": -1,
+      "reason": "The option goes from a countdown/slate frame to black, not from the slate/black into the runners on the road."
+     },
+     {
+      "boundary": 2,
+      "option": 0,
+      "reason": "It cuts from the gathered runners on the empty road to Ali looking down the road."
+     },
+     {
+      "boundary": 3,
+      "option": 0,
+      "reason": "It cuts from the group starting/running away down the road to a closer shot of Ali running, beginning the scene where he joins."
+     },
+     {
+      "boundary": 4,
+      "option": 0,
+      "reason": "It changes from Ali running with the group to a side view of the pack running together."
+     },
+     {
+      "boundary": 5,
+      "option": 0,
+      "reason": "It cuts from the pack running together in close side view to the next wide rear shot of the runners."
+     },
+     {
+      "boundary": 6,
+      "option": 0,
+      "reason": "It cuts from the close shot of Ali running to a different runner/pack shot, matching the transition into the next segment."
+     },
+     {
+      "boundary": 7,
+      "option": 0,
+      "reason": "It cuts from the group running toward camera to a close shot of Ali, setting up the slogan-over-Ali scene."
+     },
+     {
+      "boundary": 8,
+      "option": 0,
+      "reason": "It cuts from Ali with the 'IMPOSSIBLE IS NOTHING' slogan overlaid to Ali shadowboxing on the road."
+     },
+     {
+      "boundary": 9,
+      "option": -1,
+      "reason": "Neither option shows the actual cut from Ali shadowboxing to the adidas end card; option 0 is already within the end card and option 1 stays within the dark road shot."
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 2684,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 848,
+    "output_tokens_details": {
+     "reasoning_tokens": 516
+    },
+    "total_tokens": 3532
+   }
+  },
+  {
+   "stage": "brand",
+   "n_images": 261,
+   "reply": {
+    "events": [
+     {
+      "event": 0,
+      "first_frame": 35,
+      "last_frame": 255
+     },
+     {
+      "event": 1,
+      "first_frame": 35,
+      "last_frame": 255
+     },
+     {
+      "event": 2,
+      "first_frame": 935,
+      "last_frame": 1020
+     },
+     {
+      "event": 3,
+      "first_frame": 1135,
+      "last_frame": -1
+     },
+     {
+      "event": 4,
+      "first_frame": 1300,
+      "last_frame": 1455
+     },
+     {
+      "event": 5,
+      "first_frame": 1710,
+      "last_frame": 1840
+     },
+     {
+      "event": 6,
+      "first_frame": 2064,
+      "last_frame": 2130
+     }
+    ]
+   },
+   "usage": {
+    "input_tokens": 19050,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cached_tokens": 0,
+     "cache_write_tokens_details": null
+    },
+    "output_tokens": 4982,
+    "output_tokens_details": {
+     "reasoning_tokens": 4861
+    },
+    "total_tokens": 24032
+   }
+  }
+ ],
+ "edit_history": [
+  {
+   "saved": "2026-11-14T09:00:44",
+   "approve": false
+  }
+ ]
+}

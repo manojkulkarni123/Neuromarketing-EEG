@@ -1,0 +1,618 @@
+{
+ "video": "ad10.mp4",
+ "fps": 25.0,
+ "n_frames": 2101,
+ "duration_s": 84.04,
+ "frame_size": [
+  1280,
+  720
+ ],
+ "time_convention": "time_s = frame / fps = start of that frame; candidate frame = first frame of the new shot",
+ "detector": {
+  "version": 1,
+  "small_size": [
+   160,
+   90
+  ],
+  "hist_bins": [
+   32,
+   16
+  ],
+  "neigh_frames": 8,
+  "cut_ratio": 2.5,
+  "cut_min_score": 0.2,
+  "cut_abs_score": 0.55,
+  "strong_ratio": 4.0,
+  "strong_score": 0.35,
+  "gradual_half": 6,
+  "gradual_min": 0.45,
+  "black_level": 0.06,
+  "min_gap_frames": 3
+ },
+ "n_candidates": 57,
+ "candidates": [
+  {
+   "frame": 67,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.524,
+   "ratio": 14.07,
+   "hist": 0.073,
+   "edge": 0.974,
+   "time_s": 2.68
+  },
+  {
+   "frame": 71,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.897,
+   "ratio": 22.4,
+   "hist": 0.795,
+   "edge": 1.0,
+   "time_s": 2.84
+  },
+  {
+   "frame": 166,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.576,
+   "ratio": 15.74,
+   "hist": 0.678,
+   "edge": 0.474,
+   "time_s": 6.64
+  },
+  {
+   "frame": 219,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.802,
+   "ratio": 1.74,
+   "hist": 0.617,
+   "edge": 0.986,
+   "time_s": 8.76
+  },
+  {
+   "frame": 224,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.992,
+   "ratio": 2.07,
+   "hist": 0.985,
+   "edge": 1.0,
+   "time_s": 8.96
+  },
+  {
+   "frame": 239,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.277,
+   "ratio": 2.99,
+   "hist": 0.11,
+   "edge": 0.444,
+   "time_s": 9.56
+  },
+  {
+   "frame": 248,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.751,
+   "ratio": 7.57,
+   "hist": 0.746,
+   "edge": 0.755,
+   "time_s": 9.92
+  },
+  {
+   "frame": 258,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.739,
+   "ratio": 9.78,
+   "hist": 0.727,
+   "edge": 0.751,
+   "time_s": 10.32
+  },
+  {
+   "frame": 282,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.337,
+   "ratio": 4.63,
+   "hist": 0.226,
+   "edge": 0.448,
+   "time_s": 11.28
+  },
+  {
+   "frame": 297,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.809,
+   "ratio": 7.66,
+   "hist": 0.756,
+   "edge": 0.862,
+   "time_s": 11.88
+  },
+  {
+   "frame": 301,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.425,
+   "ratio": 4.06,
+   "hist": 0.193,
+   "edge": 0.658,
+   "time_s": 12.04
+  },
+  {
+   "frame": 312,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.701,
+   "ratio": 4.93,
+   "hist": 0.506,
+   "edge": 0.896,
+   "time_s": 12.48
+  },
+  {
+   "frame": 332,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.788,
+   "ratio": 4.09,
+   "hist": 0.576,
+   "edge": 1.0,
+   "time_s": 13.28
+  },
+  {
+   "frame": 340,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.922,
+   "ratio": 5.45,
+   "hist": 0.844,
+   "edge": 1.0,
+   "time_s": 13.6
+  },
+  {
+   "frame": 361,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.542,
+   "ratio": 11.37,
+   "hist": 0.516,
+   "edge": 0.568,
+   "time_s": 14.44
+  },
+  {
+   "frame": 381,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.668,
+   "ratio": 12.4,
+   "hist": 0.696,
+   "edge": 0.641,
+   "time_s": 15.24
+  },
+  {
+   "frame": 417,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.638,
+   "ratio": 10.82,
+   "hist": 0.727,
+   "edge": 0.548,
+   "time_s": 16.68
+  },
+  {
+   "frame": 459,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.558,
+   "ratio": 11.24,
+   "hist": 0.496,
+   "edge": 0.621,
+   "time_s": 18.36
+  },
+  {
+   "frame": 484,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.364,
+   "ratio": 6.62,
+   "hist": 0.42,
+   "edge": 0.309,
+   "time_s": 19.36
+  },
+  {
+   "frame": 505,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.473,
+   "ratio": 8.73,
+   "hist": 0.592,
+   "edge": 0.354,
+   "time_s": 20.2
+  },
+  {
+   "frame": 539,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.919,
+   "ratio": 2.73,
+   "hist": 0.859,
+   "edge": 0.979,
+   "time_s": 21.56
+  },
+  {
+   "frame": 575,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.764,
+   "ratio": 3.37,
+   "hist": 0.546,
+   "edge": 0.982,
+   "time_s": 23.0
+  },
+  {
+   "frame": 578,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.999,
+   "ratio": 2.79,
+   "hist": 0.997,
+   "edge": 1.0,
+   "time_s": 23.12
+  },
+  {
+   "frame": 613,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.478,
+   "ratio": 7.18,
+   "hist": 0.582,
+   "edge": 0.374,
+   "time_s": 24.52
+  },
+  {
+   "frame": 633,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.3,
+   "ratio": 5.17,
+   "hist": 0.315,
+   "edge": 0.285,
+   "time_s": 25.32
+  },
+  {
+   "frame": 657,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.527,
+   "ratio": 7.63,
+   "hist": 0.559,
+   "edge": 0.496,
+   "time_s": 26.28
+  },
+  {
+   "frame": 692,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.754,
+   "ratio": 8.05,
+   "hist": 0.748,
+   "edge": 0.76,
+   "time_s": 27.68
+  },
+  {
+   "frame": 710,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.614,
+   "ratio": 5.84,
+   "hist": 0.557,
+   "edge": 0.67,
+   "time_s": 28.4
+  },
+  {
+   "frame": 723,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.591,
+   "ratio": 6.92,
+   "hist": 0.559,
+   "edge": 0.622,
+   "time_s": 28.92
+  },
+  {
+   "frame": 739,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.474,
+   "ratio": 4.47,
+   "hist": 0.582,
+   "edge": 0.367,
+   "time_s": 29.56
+  },
+  {
+   "frame": 743,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.59,
+   "ratio": 8.73,
+   "hist": 0.734,
+   "edge": 0.447,
+   "time_s": 29.72
+  },
+  {
+   "frame": 775,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.522,
+   "ratio": 7.36,
+   "hist": 0.621,
+   "edge": 0.424,
+   "time_s": 31.0
+  },
+  {
+   "frame": 807,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.542,
+   "ratio": 9.86,
+   "hist": 0.501,
+   "edge": 0.583,
+   "time_s": 32.28
+  },
+  {
+   "frame": 842,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.49,
+   "span": [
+    836,
+    848
+   ],
+   "time_s": 33.68,
+   "span_s": [
+    33.44,
+    33.92
+   ]
+  },
+  {
+   "frame": 860,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.47,
+   "ratio": 8.35,
+   "hist": 0.532,
+   "edge": 0.408,
+   "time_s": 34.4
+  },
+  {
+   "frame": 887,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.499,
+   "ratio": 11.48,
+   "hist": 0.58,
+   "edge": 0.419,
+   "time_s": 35.48
+  },
+  {
+   "frame": 913,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.493,
+   "ratio": 13.39,
+   "hist": 0.584,
+   "edge": 0.403,
+   "time_s": 36.52
+  },
+  {
+   "frame": 937,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.559,
+   "ratio": 10.95,
+   "hist": 0.578,
+   "edge": 0.541,
+   "time_s": 37.48
+  },
+  {
+   "frame": 1004,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.513,
+   "ratio": 6.8,
+   "hist": 0.633,
+   "edge": 0.393,
+   "time_s": 40.16
+  },
+  {
+   "frame": 1032,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.218,
+   "ratio": 3.4,
+   "hist": 0.197,
+   "edge": 0.238,
+   "time_s": 41.28
+  },
+  {
+   "frame": 1059,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.354,
+   "ratio": 5.32,
+   "hist": 0.477,
+   "edge": 0.231,
+   "time_s": 42.36
+  },
+  {
+   "frame": 1135,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.491,
+   "span": [
+    1129,
+    1141
+   ],
+   "time_s": 45.4,
+   "span_s": [
+    45.16,
+    45.64
+   ]
+  },
+  {
+   "frame": 1170,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.675,
+   "ratio": 5.23,
+   "hist": 0.661,
+   "edge": 0.69,
+   "time_s": 46.8
+  },
+  {
+   "frame": 1189,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.284,
+   "ratio": 3.12,
+   "hist": 0.325,
+   "edge": 0.243,
+   "time_s": 47.56
+  },
+  {
+   "frame": 1210,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.707,
+   "ratio": 7.79,
+   "hist": 0.804,
+   "edge": 0.61,
+   "time_s": 48.4
+  },
+  {
+   "frame": 1240,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.614,
+   "ratio": 13.62,
+   "hist": 0.671,
+   "edge": 0.557,
+   "time_s": 49.6
+  },
+  {
+   "frame": 1279,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.51,
+   "ratio": 9.47,
+   "hist": 0.597,
+   "edge": 0.422,
+   "time_s": 51.16
+  },
+  {
+   "frame": 1307,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.433,
+   "ratio": 7.75,
+   "hist": 0.61,
+   "edge": 0.257,
+   "time_s": 52.28
+  },
+  {
+   "frame": 1324,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.511,
+   "ratio": 5.87,
+   "hist": 0.54,
+   "edge": 0.481,
+   "time_s": 52.96
+  },
+  {
+   "frame": 1506,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.51,
+   "ratio": 10.7,
+   "hist": 0.499,
+   "edge": 0.522,
+   "time_s": 60.24
+  },
+  {
+   "frame": 1546,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.256,
+   "ratio": 4.31,
+   "hist": 0.255,
+   "edge": 0.257,
+   "time_s": 61.84
+  },
+  {
+   "frame": 1585,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.289,
+   "ratio": 5.49,
+   "hist": 0.234,
+   "edge": 0.344,
+   "time_s": 63.4
+  },
+  {
+   "frame": 1649,
+   "kind": "cut",
+   "strength": "weak",
+   "score": 0.294,
+   "ratio": 6.97,
+   "hist": 0.278,
+   "edge": 0.31,
+   "time_s": 65.96
+  },
+  {
+   "frame": 1739,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.846,
+   "ratio": 20.22,
+   "hist": 0.987,
+   "edge": 0.705,
+   "time_s": 69.56
+  },
+  {
+   "frame": 1781,
+   "kind": "gradual",
+   "strength": "weak",
+   "score": 0.99,
+   "span": [
+    1775,
+    1787
+   ],
+   "time_s": 71.24,
+   "span_s": [
+    71.0,
+    71.48
+   ]
+  },
+  {
+   "frame": 1850,
+   "kind": "cut",
+   "strength": "strong",
+   "score": 0.512,
+   "ratio": 25.59,
+   "hist": 0.173,
+   "edge": 0.85,
+   "time_s": 74.0
+  },
+  {
+   "frame": 2100,
+   "kind": "fade",
+   "strength": "strong",
+   "score": 0.985,
+   "into_black": true,
+   "time_s": 84.0
+  }
+ ]
+}

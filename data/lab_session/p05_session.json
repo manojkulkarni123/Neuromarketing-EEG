@@ -1,0 +1,70 @@
+{
+ "participant_id": "p05",
+ "config_file": "C:\\Users\\manoj kulkarni\\OneDrive\\Desktop\\Major_Project\\data\\lab_session\\sessions\\p05.config.json",
+ "config": {
+  "participant_id": "p05",
+  "order": "random",
+  "viewings": 2,
+  "baseline": true,
+  "notes": "",
+  "ads": [
+   {
+    "file": "ad11.mp4",
+    "questions": [
+     "liking",
+     "purchase_intent",
+     "seen_before",
+     "feeling_valence",
+     "feeling_arousal"
+    ]
+   }
+  ],
+  "questions": {
+   "feeling_arousal": {
+    "id": "feeling_arousal",
+    "text": "How calm or excited did this ad make you feel?",
+    "type": "scale9",
+    "anchors": "1 = very calm   ...   9 = very excited"
+   },
+   "feeling_valence": {
+    "id": "feeling_valence",
+    "text": "How did this ad make you feel?",
+    "type": "scale9",
+    "anchors": "1 = very unpleasant   ...   9 = very pleasant"
+   },
+   "liking": {
+    "id": "liking",
+    "text": "How much did you like this ad?",
+    "type": "scale9",
+    "anchors": "1 = not at all   ...   9 = very much"
+   },
+   "purchase_intent": {
+    "id": "purchase_intent",
+    "text": "How likely would you be to buy this product?",
+    "type": "scale9",
+    "anchors": "1 = very unlikely   ...   9 = very likely"
+   },
+   "seen_before": {
+    "id": "seen_before",
+    "text": "Had you seen this ad before today?",
+    "type": "yesno",
+    "anchors": "Y = yes        N = no"
+   }
+  },
+  "created": "2026-11-14T10:42:13"
+ },
+ "auto_test_mode": false,
+ "baseline": true,
+ "viewings": 2,
+ "order_shown": [
+  "ad11.mp4",
+  "ad11.mp4#2"
+ ],
+ "completed_ads": 2,
+ "planned_ads": 2,
+ "started_unix": 1794633154.1415977,
+ "distinct_video_frames_shown": {
+  "ad11.mp4": 2384,
+  "ad11.mp4#2": 2418
+ }
+}
