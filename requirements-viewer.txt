@@ -1,0 +1,7 @@
+# Light install: explore the included study in the app (results, scene editor,
+# takeaways, copilot). No EEG recording or new analysis -- for that use
+# requirements-tested.txt (install.bat option 2).
+numpy
+opencv-python   # video frames and thumbnails
+av              # PyAV: audio for the scene labeller
+openai          # Ask copilot and AI labelling (needs OPENAI_API_KEY; optional)

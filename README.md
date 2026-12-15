@@ -1,188 +1,172 @@
-# EEG Neuromarketing — Ad Engagement
+# Ad Copilot: EEG Neuromarketing with AI
 
-BMS College of Engineering, CSE major project. Guide: Prof. Amith Pradhaan.
+Ad Copilot shows, second by second, how a viewer's brain responds to a video ad.
+It records EEG with a low-cost 19-channel dry cap while someone watches ads, links
+every moment of the signal to the scene on screen, and shows the result in a local
+web app with an AI copilot that answers questions about the data.
+
+BMS College of Engineering, CSE major project (Group 4), 2026–27.
 Team: Siddhant Sawhney, Manoj Kulkarni, Pranav Easwar, Padma Deepak.
-Industry collaboration: the EEG amplifier and cap were provided by ITIE Knowledge Solutions.
+Guide: Prof. Amith Pradhaan.
+The Mitsar EEG amplifier, SmartDRY cap and EEGStudio software were provided by
+**ITIE Knowledge Solutions** as an industry collaboration.
 
-## What we did, in one paragraph
+---
 
-We record a person's brain activity (EEG) while they watch real TV ads, and
-turn it into a second-by-second picture of how engaged they were. After each
-ad they also tell us how much they liked it and how likely they are to buy
-the product. The research question is whether the brain signals track those
-answers, and where in the ad engagement rises or falls, which a questionnaire
-alone cannot show. Everything runs on a low-cost 19-channel dry-electrode cap
-and our own Python software.
+## Run it on your computer (Windows, about 2 minutes)
 
-The stimuli are **five existing real TV ads** (32–90 s). We did not use any
-AI-generated ads, A/B ad versions, or end-of-session memory/choice tests.
+No EEG equipment is needed to explore the study that comes with this repository.
 
-## How we got here
+1. **Get the code.** On GitHub click **Code → Download ZIP** and unzip it anywhere,
+   or run `git clone https://github.com/manojkulkarni123/Neuromarketing-EEG.git`.
+2. **Double-click `start_app.bat`.** The first time, it asks one question:
+   press **Enter** (option 1, "explore the study"). It installs Python 3.11 if you
+   don't have it, then the few packages the app needs.
+3. **Your browser opens** at `http://127.0.0.1:8765`. Click **Results**, pick an ad
+   and press play.
 
-1. **Review 1 — decoding decisions.** We rebuilt a published EEG study
-   (OpenNeuro ds002739, 24 people choosing the direction of moving dots).
-   Brain activity just before the response predicted the upcoming choice
-   (AUC 0.563 in our rebuild vs 0.558 in the paper draft). A deep network
-   (EEGNet) did *worse* than a simple linear decoder (0.544 vs 0.563,
-   p = 0.019): with ~150 trials per person, extra model capacity overfits.
-2. **Lesson carried forward.** EEG does contain decision information, but
-   with small lab datasets simple, well-understood measures beat complex models.
-3. **Review 2 — a real-world decision with our own data.** Instead of dots,
-   real ads; instead of a public dataset, our own recordings; instead of a
-   black-box decoder, four established EEG measures.
+Keep the black window open while you use the app; close it to stop the app.
+Next time, `start_app.bat` opens the app straight away.
 
-## The core concepts
+**Optional: the AI features.** The **Ask** copilot and AI labelling of new ads use
+the OpenAI API. To turn them on, run this once in Command Prompt with your own key,
+then restart the app:
 
-### 1. What the brain signals mean
-EEG measures tiny voltage rhythms on the scalp. Different rhythms (frequency
-bands) go up or down with different mental states. We track four:
+```
+setx OPENAI_API_KEY "sk-..."
+```
 
-| Measure | Where on the head | Idea | Higher means |
-|---|---|---|---|
-| **Frontal alpha asymmetry** | Fp1 vs Fp2 (front, left vs right) | Alpha is an "idling" rhythm, so *less* alpha = *more* activity. Relatively more left-frontal activity is linked to approach / wanting (Davidson). | Wanting / approach |
-| **Engagement index** | Cz, Fz (top / front centre) | Beta (13–25 Hz) rises with focus, alpha with idling, so beta ÷ alpha tracks how switched-on someone is. | More alert, engaged |
-| **Frontal theta** | Fz | Theta (4–8 Hz) at the front midline rises with mental effort and memory encoding. | More processing |
-| **Posterior alpha suppression** | Back of head (O1/O2/Pz, else P3/P4) | When the eyes take in something interesting, back-of-head alpha drops (the reverse of closing your eyes). | More visual attention |
+Without a key everything else works, and **Ask** gives offline answers built from
+the takeaways. The key is stored in your Windows account, never in the project files.
 
-Asymmetry and engagement are different things: asymmetry is *direction*
-(want vs avoid), engagement is *intensity* (how switched-on). A disturbing ad
-can be highly engaging and still produce avoidance.
+### Mac or Linux (explore only, not tested)
 
-### 2. Why we compare against a baseline
-Raw EEG power differs hugely between people (skull, hair, electrode contact).
-So we never interpret a raw number. Each session starts with 60 s of resting
-with eyes open, and every measure is reported as a change from that person's
-own rest. Theta is given in decibels: 10 × log10(ad ÷ rest), so +3 dB ≈ double,
-−3 dB ≈ half. A ratio makes different people comparable.
+```
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-viewer.txt
+.venv/bin/python app/server.py
+```
 
-A second 60 s block with eyes **closed** checks the cap: closing the eyes
-should raise back-of-head alpha by at least 1.3×. If it doesn't, those
-electrodes aren't really touching the scalp.
+Recording new viewers works only on Windows, because EEGStudio is Windows software.
 
-### 3. Why the session has buffers around each ad
-Each ad is shown as: **fixation cross (4 s) → ad → gray screen (3 s) → two ratings.**
-- The **cross** gives the head time to settle after the last key press. In our
-  first test the first ~5 s of the ad were ruined by that movement.
-- The **gray screen** catches the brain's delayed reaction to the ending and logo.
-- Buffers are padding only. The numbers for an ad come only from while it plays.
+---
 
-We decided against a "neutral video" baseline because no clip is truly
-neutral. The difference between resting on a cross and watching any video is
-the same for every ad, so it cancels when ads are compared with each other.
+## What to look at first
 
-### 4. How brain data and ad timing line up
-EEGStudio streams the EEG over Lab Streaming Layer (LSL); our task stamps
-"ad started / ad ended" markers on the **same LSL clock**. Both live in one
-file, so "the ad started at 191.3 s" and "this EEG sample is at 191.3 s" mean
-the same moment, with no manual alignment needed. Measured accuracy is ~0.1 s.
-We also use the amplifier's *measured* rate (~252.6 Hz), not the nominal
-250 Hz, which would drift markers by ~6%.
-
-### 5. How a graph point is computed
-The brain signal is cut into **3-second windows, moved 1 s at a time**. Each
-window's frequency content gives one point on each graph, so a point at 14 s
-summarises about 12.5–15.5 s. Shorter windows were too noisy (±0.8 dB at 1 s
-vs ±0.35 dB at 3 s); published work uses 2–4 s. One number per ad is the
-**median** of the windows inside the ad, so a short artefact (a cough, a jaw
-clench) barely moves it (<1% for a 2 s burst).
-
-### 6. Cleaning the signal
-- **Dead electrodes are detected automatically.** An electrode is rejected if
-  it copies an unconnected input (it's picking up room noise) or its signal is
-  implausibly large (>150 µV). On our cap, F3 and F8 are permanently dead,
-  which is why asymmetry uses Fp1/Fp2.
-- **Blinks are removed with ICA**, which splits the signal into independent
-  sources and drops the one that looks like a blink. We match on the slow
-  (<4 Hz) band only, because blinks are slow and alpha is 8–13 Hz. That way
-  we remove blinks without removing the alpha we want to measure at Fp1/Fp2.
-
-### 7. How we know the software is right
-Before trusting real data, we fed the pipeline synthetic EEG with known
-effects planted in it:
-
-| Planted | Pipeline found |
+| Page | What you see |
 |---|---|
-| Blink of 127 µV | Reduced to 21 µV, asymmetry left intact |
-| 50% alpha drop | 49.4% |
-| +3.0 dB theta | +2.87 dB |
-| Beta doubled (+100%) | +92% engagement |
+| **Results** | The ad video above a chart of the brain response, with one playhead. Tabs switch between the four measures. ▲/▼ mark scenes that stood out and repeated on the second viewing. **Takeaways** lists what held viewers and ideas to test. **Ask** opens the copilot; time stamps in its answers jump the video. |
+| **Ads** | The 13 ads, their AI scene labels and review status. **Edit scenes** opens the scene editor (film strip, scene and brand lanes). |
+| **Record** | Session setup, cap-contact check and the list of recorded viewers (needs the hardware to record). |
+| **Home** | Overview and the next step. |
 
-The same tests exposed a real limit: with ~30 s of data, noise alone moves
-asymmetry by about ±0.18. Real effects are 0.1–0.3. So asymmetry is only
-meaningful averaged over a group, never for one person and one ad.
+Good examples: **ad07** (Bosch, two viewers, each watched twice), **ad06** (SAP),
+and **ad12 / ad13**, two versions of one Kit Kat ad that we made with AI and tested
+on the same viewer.
 
-### 8. What the first real recording showed
-Test run `test1` (19-10-2026, one participant, ad04, Budweiser):
-10 of 19 electrodes usable; cap check passed (1.35×). During the ad, compared
-with rest: posterior alpha suppression 45%, engagement +14.5%, theta −1.1 dB,
-asymmetry +0.06 (inside the noise range). Ratings: liking 8, purchase intent 4,
-a reminder that liking an ad and wanting the product are different, which is
-why we ask both. One person proves the system works, not a scientific claim.
+---
 
-### 9. What comes next
-A full five-ad session, better contact on the back electrodes, consent forms,
-about 20 participants, then group statistics: do the four measures rise and
-fall with liking and purchase intent across people? Later: an
-opening-seconds "hook" score and inter-subject correlation (how similarly
-different brains respond to the same ad).
+## Recording new viewers (needs the EEG hardware)
 
-## Using the code
+1. Install the full version: run `install.bat full` (about 15 minutes; it adds
+   PsychoPy, MNE and Lab Streaming Layer).
+2. Connect the Mitsar amplifier and SmartDRY 19-channel cap, start **EEGStudio
+   Acquisition**, and turn on **Settings → Plug-ins → LSL Outlet** with
+   **"Data type to transmit" = "Raw data (in uV)"**.
+3. In the app, open **Record**: enter a viewer code (never a name), pick the ads and
+   questions, run the cap-contact check, and press **Start recording**.
+4. When the session ends, click **Analyse & view results**.
 
-**Hardware:** Mitsar amplifier + SmartDRY 19-channel dry cap; EEGStudio with
-LSL Outlet on and *Settings → Plug-ins → Data type to transmit* = **Raw data (in uV)**.
+Step-by-step details and troubleshooting: [INSTALL.md](INSTALL.md).
 
-**Setup** (Windows, Python 3.11):
-```
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+---
 
-**Run a session** (ads go in `data/lab_session/ads/` with simple names like `ad01.mp4`):
-```
-.venv\Scripts\python.exe lab_task_psychopy\ad_viewing_task.py --id p01          # baselines + all ads
-.venv\Scripts\python.exe lab_task_psychopy\ad_viewing_task.py --id test1 --one  # quick test, one ad
-```
-Options: `--no-baseline`, `--overwrite`. Saves `data/lab_session/<id>_raw.fif`
-(EEG + markers) and `<id>_ratings.csv`, even if stopped with ESC.
+## How it works
 
-**Analyse:**
-```
-.venv\Scripts\python.exe pipeline\extract_neuromarketing_features.py data\lab_session\<id>_raw.fif
-.venv\Scripts\python.exe pipeline\build_replay.py data\lab_session\<id>_raw.fif
-```
-The first prints the quality check and per-ad numbers and saves the timeline
-plot. The second writes `<id>_raw_replay.html`: the ad plays next to the four
-graphs with a moving cursor, and clicking a graph seeks the video.
+1. **Record.** EEGStudio streams the EEG over Lab Streaming Layer. Our PsychoPy task
+   shows a 60 s eyes-open and 60 s eyes-closed rest, then each ad twice (fixation
+   cross → ad → grey screen → rating questions). Every video frame shown is logged on
+   the same clock as the EEG, so each scene maps to its exact EEG samples.
+2. **Clean.** The pipeline repairs a noisy shared reference, drops electrodes with no
+   scalp contact, checks the attention electrodes with the eyes-closed alpha rise,
+   filters 1–40 Hz and removes eye blinks with ICA.
+3. **Measure.** Four established EEG measures are computed for every scene, every ad
+   and as a timeline, each relative to the viewer's own rest:
 
-| Path | Purpose |
+   | Measure | Electrodes | Higher means |
+   |---|---|---|
+   | Visual attention | back of the head (O1, O2, Pz; else P3, P4) | alpha dropped: eyes and brain on the screen |
+   | Engagement | top centre (Cz, Fz) | beta/alpha rose: more alert, emotional intensity |
+   | Mental effort | front centre (Fz) | theta rose: working harder to follow |
+   | Approach | left vs right front (F3/F4, else F7/F8 or Fp1/Fp2) | more left-frontal activity: drawn in |
+
+4. **Label the ad with AI.** A cut detector finds every camera cut to the exact frame,
+   Whisper transcribes the audio, and a vision-language model splits the ad into story
+   scenes and finds the brand moments. *The model decides what a scene means; the
+   detector decides when it starts.* A person reviews and approves the labels.
+5. **Explain.** The app reports a scene as a finding only when every clean viewing
+   agrees. The copilot reads the data only through 14 fixed database tools, and a
+   checker flags any number in its answer that is not in the data.
+
+The full method, equations and results are in
+[Neuromarketing_EEG_Project_Report.pdf](Neuromarketing_EEG_Project_Report.pdf).
+
+### What we found
+
+- Whole-ad levels were stable between a viewer's two viewings (r = 0.62–0.89), and
+  mental effort was below rest for every clean ad.
+- Scene-by-scene changes of a single viewer repeated no more often than chance
+  (21.8 % against 27.0 %). Saying *which moment* of an ad worked needs a group of
+  viewers; that group study is the next step.
+- **Kit Kat A/B case:** the viewer rated version A 9/9 and version B 1/9 for liking,
+  yet watched B at least as closely. What differed was the ad itself: the brand
+  appeared earlier and stayed on screen longer in A.
+- **Phase one** (reanalysis of the public OpenNeuro dataset ds002739): pre-response
+  EEG predicted the upcoming choice, and a simple shrinkage-LDA decoder beat the EEGNet
+  deep network on this small dataset. This work is under review as a journal paper
+  at IJIES.
+
+---
+
+## Repository map
+
+| Path | Contents |
 |---|---|
-| `lab_task_psychopy/ad_viewing_task.py` | The session: baselines, ads, buffers, ratings, markers |
-| `lab_task_psychopy/lsl_recorder.py` | Records the LSL stream, applies channel map, saves `.fif` |
-| `lab_task_psychopy/calibrate_channels.py`, `channel_map.json` | Recovers channel labels (the stream has none) |
-| `lab_task_psychopy/blink_test.py`, `tap_test.py`, `lsl_stream_watch.py` | Lab diagnostics |
-| `pipeline/preprocess_mne.py` | Loading, quality check, filtering, ICA |
-| `pipeline/extract_neuromarketing_features.py` | Four measures, baseline comparison, plots |
-| `pipeline/build_replay.py` | Offline video + graphs replay page |
-| `lab_task/` | Older manual-marker fallback tasks |
-| `Neuromarketing_EEG_Project_Report.pdf`, `IndustryPanel_Neuromarketing_EEG.pptx` | Final report, final presentation |
-| `INSTALL.md`, `install.bat`, `start_app.bat` | Installation and start-up |
+| `start_app.bat`, `install.bat` | One-click start and install (Windows) |
+| `app/` | Local web app: `server.py`, `copilot.py` (AI copilot), `insights.py` (takeaways), `static/` (pages) |
+| `lab_task_psychopy/` | Recording: `ad_viewing_task.py` (PsychoPy task), `lsl_recorder.py`, `contact_check.py`, `channel_map.json` |
+| `pipeline/` | Analysis: `preprocess_mne.py` (cleaning), `scene_values.py` (measures and database), `label_scenes.py` + `scene_detector.py` + `ad_audio.py` (AI labeller) |
+| `pipeline/download_and_epoch.py`, `decode_lda.py`, `decode_eegnet.py` | Phase one: decoding on OpenNeuro ds002739 (needs PyTorch and the AWS CLI) |
+| `data/lab_session/` | The study: ad videos, recordings, scene labels, `neuro.db` |
+| `poster/`, `submission/` | Final poster, report, presentation and the submission set |
+| `requirements-viewer.txt` | Packages for exploring the study (option 1) |
+| `requirements-tested.txt`, `requirements.txt` | Full install with tested versions, or unpinned |
 
-## Known limitations
-- The LSL stream has no channel labels; order was recovered by calibrating
-  against EEGStudio's labelled EDF export (rerun if the data mode changes).
-- F3 and F8 are dead, so asymmetry is frontal-pole (Fp1/Fp2); disclose this.
-- Back-of-head contact is weak, so posterior alpha may rely on P3 alone.
-- EEGStudio's LSL Inlet never worked; we record its Outlet instead.
-- Real ads differ in length (32–90 s) and some may be familiar to participants.
+---
 
 ## Data in this repo
-- `data/lab_session/ads/`: the 13 ad videos used as stimuli. ad01–ad11 are
-  existing commercials, included for research reproducibility only; all rights
-  belong to their owners. **ad12 and ad13 are two Kit Kat versions generated by
-  our team with AI and edited by hand. They are student-made test ads, not
-  Nestlé advertising.**
-- `data/lab_session/`: the EEG recordings (`*_raw.fif`), frame logs, ratings and
-  the study database (`neuro.db`). Viewers appear only as codes (p01–p07).
+
+- `data/lab_session/ads/`: the 13 ad videos used as stimuli. ad01–ad11 are existing
+  commercials, included for research reproducibility only; all rights belong to their
+  owners. **ad12 and ad13 are two Kit Kat versions generated by our team with AI and
+  edited by hand. They are student-made test ads, not Nestlé advertising.**
+- `data/lab_session/`: EEG recordings (`*_raw.fif`), frame logs, ratings, scene labels
+  and the study database `neuro.db`. Viewers appear only as codes (p01–p07; p03 is
+  excluded because every electrode lost contact).
 - `data/processed/`: phase-one decoding results. The epochs file
   (`eeg_epochs_compact.npz`, 113 MB) is too large for GitHub; rebuild it from the
-  public OpenNeuro dataset ds002739 with `pipeline/download_and_epoch.py`.
+  public dataset with `pipeline/download_and_epoch.py`.
+
+To rebuild the database from the recordings (full install):
+`.venv\Scripts\python.exe pipeline\scene_values.py`
+
+---
+
+## Limitations
+
+- Pilot data: each viewer is reported on their own; results are not population estimates.
+- The dry cap kept 10–14 of 19 electrodes per session; measures fall back to other
+  electrodes or are marked "not measurable".
+- The rest baseline is a still fixation cross, so visual attention for any video sits
+  above rest. Compare scenes within an ad instead.
+- Frontal asymmetry (Approach) for one person and one ad is close to its noise floor.

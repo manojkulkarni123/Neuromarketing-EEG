@@ -13,8 +13,8 @@ Ad Copilot is a local web app. It runs entirely on one Windows laptop and opens 
 | Item | Needed for | Notes |
 |---|---|---|
 | Windows 10 or 11, 64-bit | everything | tested on Windows 11 |
-| Python **3.11** (64-bit) | everything | python.org → Downloads → Python 3.11.x. Tick **"Add python.exe to PATH"** during setup |
-| About 3 GB free disk space | everything | Python packages ~2 GB |
+| Python **3.11** (64-bit) | everything | installed automatically by `install.bat` (via winget) if missing; or python.org → Python 3.11.x with **"Add python.exe to PATH"** ticked |
+| Free disk space | everything | about 500 MB for option 1 (explore), about 3 GB for option 2 (full) |
 | Internet connection | installation, AI features | not needed for recording or analysis |
 | Mitsar EEG amplifier + SmartDRY 19-ch cap + **EEGStudio Acquisition** | recording new viewers | EEGStudio must have the **LSL Outlet** plug-in turned on (Section 4) |
 | OpenAI API key | AI scene labelling and the Ask copilot | optional: without it the app still records, analyses and shows results; Ask falls back to offline answers |
@@ -25,10 +25,16 @@ Ad Copilot is a local web app. It runs entirely on one Windows laptop and opens 
 
 1. Unzip the project folder anywhere, for example `C:\AdCopilot`.
    Avoid paths with non-English characters.
-2. Double-click **`install.bat`**.
-   It creates a private Python environment in the `.venv` folder, installs the exact package versions
-   from `requirements-tested.txt` (first time: 5–15 minutes), creates the data folders and checks that
-   every package imports. The window ends with **"Installation complete"**.
+2. Double-click **`start_app.bat`** (or `install.bat`). The first time, it asks which install you want:
+   - **1 = Explore** (press Enter): the app with the study included in this folder: results, scene
+     editor, takeaways, copilot. Installs `requirements-viewer.txt`, about 2 minutes.
+   - **2 = Full**: also record and analyse new viewers with the EEG cap. Installs the exact tested
+     versions from `requirements-tested.txt`, 5–15 minutes.
+
+   It finds Python 3.11 (or installs it with winget), creates a private environment in `.venv`,
+   creates the data folders and checks that every package imports. The window ends with
+   **"Installation complete"**. To skip the question: `install.bat viewer` or `install.bat full`.
+   To switch from option 1 to 2 later, run `install.bat full`.
 3. *(Optional, for the AI features)* open **Command Prompt** and run, with your own key:
 
    ```
@@ -38,7 +44,7 @@ Ad Copilot is a local web app. It runs entirely on one Windows laptop and opens 
    Close and reopen any terminal afterwards. The key is stored only in your Windows user account,
    never in the project files.
 
-**Manual install** (same result as `install.bat`):
+**Manual install** (same result as `install.bat`; use `requirements-viewer.txt` for option 1):
 
 ```
 cd C:\AdCopilot
@@ -138,7 +144,8 @@ and computed numbers. No raw EEG and no names. Requests use `store=False`.
 
 | Problem | Fix |
 |---|---|
-| `install.bat`: "Python 3.11 was not found" | Install Python 3.11 (64-bit) with "Add to PATH", reopen, run again |
+| `install.bat`: "Could not install Python automatically" | Install Python 3.11 (64-bit) from python.org with "Add to PATH", reopen, run again |
+| Record page: recording or analysis fails right away | You installed option 1 (explore). Run `install.bat full` |
 | Browser shows "can't connect" | `start_app.bat` window must stay open. If port 8765 is busy: `set NM_PORT=8800` then start |
 | Record page: no EEG stream | EEGStudio acquisition running? LSL Outlet on? Firewall allowing EEGStudio? |
 | Contact check: many electrodes bad | Reseat the cap, part the hair under each electrode, check the reference electrode |
